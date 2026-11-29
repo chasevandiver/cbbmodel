@@ -126228,16 +126228,152 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401917551",
+      "date": "2026-11-29T03:00Z",
+      "home_team": "UC San Diego Tritons",
+      "away_team": "Loyola Marymount Lions",
+      "home_abbr": "UCSD",
+      "away_abbr": "LMU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "3-3",
+      "away_record": "5-3",
+      "home_location": "UC San Diego",
+      "away_location": "Loyola Marymount",
+      "home_rating_team": "UC San Diego",
+      "away_rating_team": "Loyola Marymount",
+      "home_adj_em": -3.44,
+      "away_adj_em": 1.86,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "LionTree Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": -0.9,
+      "predicted_total": 157.2,
+      "home_projected_score": 78.2,
+      "away_projected_score": 79.1,
+      "home_win_prob": 46.7,
+      "away_win_prob": 53.3,
+      "confidence": 65.6,
+      "pick": "Loyola Marymount Lions",
+      "pick_abbr": "LMU",
+      "is_home_pick": false,
+      "projected_tempo": 68.8,
+      "factors": {
+        "efficiency_margin": -3.65,
+        "home_court": 2.75
+      },
+      "market": {
+        "spread": -1.5,
+        "over_under": 154.5,
+        "spread_holder": "UCSD -1.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.4,
+      "model_vs_market": {
+        "spread_edge": 2.4,
+        "total_edge": 2.7
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 1.5,
+      "clv": null,
+      "actual_home_score": 84,
+      "actual_away_score": 77,
+      "actual_margin": 7,
+      "actual_total": 161,
+      "actual_winner": "UC San Diego Tritons",
+      "model_correct_winner": false,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401920536",
+      "date": "2026-11-29T03:30Z",
+      "home_team": "Creighton Bluejays",
+      "away_team": "Louisville Cardinals",
+      "home_abbr": "CREI",
+      "away_abbr": "LOU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+      "home_rank": 99,
+      "away_rank": 25,
+      "home_record": "7-1",
+      "away_record": "6-1",
+      "home_location": "Creighton",
+      "away_location": "Louisville",
+      "home_rating_team": "Creighton",
+      "away_rating_team": "Louisville",
+      "home_adj_em": 20.35,
+      "away_adj_em": 25.62,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Michelob ULTRA Arena",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "ESPN",
+      "predicted_spread": -3.7,
+      "predicted_total": 159.9,
+      "home_projected_score": 78.1,
+      "away_projected_score": 81.8,
+      "home_win_prob": 36.9,
+      "away_win_prob": 63.1,
+      "confidence": 68.3,
+      "pick": "Louisville Cardinals",
+      "pick_abbr": "LOU",
+      "is_home_pick": false,
+      "projected_tempo": 69.8,
+      "factors": {
+        "efficiency_margin": -3.68,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": 6.5,
+        "over_under": 158.5,
+        "spread_holder": "LOU -6.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.8,
+      "model_vs_market": {
+        "spread_edge": -2.8,
+        "total_edge": 1.4
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -6.5,
+      "clv": null,
+      "actual_home_score": 69,
+      "actual_away_score": 96,
+      "actual_margin": -27,
+      "actual_total": 165,
+      "actual_winner": "Louisville Cardinals",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1076,
-      "model_mae": 9.89,
-      "market_mae": 9.65,
-      "intercept": -0.76,
-      "model_weight": 0.115,
-      "market_weight": 0.901,
+      "n": 1078,
+      "model_mae": 9.9,
+      "market_mae": 9.66,
+      "intercept": -0.78,
+      "model_weight": 0.11,
+      "market_weight": 0.907,
       "ats_by_edge": {
         "0-2": {
           "w": 211,
@@ -126246,8 +126382,8 @@
         },
         "2-4": {
           "w": 157,
-          "l": 139,
-          "pct": 53.0
+          "l": 141,
+          "pct": 52.7
         },
         "4-7": {
           "w": 100,
@@ -126284,26 +126420,26 @@
         "n": 0
       }
     },
-    "total_graded": 1096,
-    "ats_graded": 920,
+    "total_graded": 1098,
+    "ats_graded": 922,
     "ats": {
       "w": 511,
-      "l": 409,
+      "l": 411,
       "p": 0,
-      "pct": 55.5
+      "pct": 55.4
     },
     "su": {
-      "correct": 820,
-      "total": 1096,
+      "correct": 821,
+      "total": 1098,
       "pct": 74.8
     },
     "ou": {
-      "over": 517,
+      "over": 519,
       "under": 559,
       "push": 0,
-      "model_correct": 539,
-      "model_gradeable": 1076,
-      "model_pct": 50.1
+      "model_correct": 541,
+      "model_gradeable": 1078,
+      "model_pct": 50.2
     },
     "by_confidence": {
       "high": {
@@ -126314,9 +126450,9 @@
       },
       "medium": {
         "w": 465,
-        "l": 367,
+        "l": 369,
         "p": 0,
-        "pct": 55.9
+        "pct": 55.8
       },
       "low": {
         "w": 0,
@@ -126341,12 +126477,12 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 1784,
-        "model_mae": 10.28,
-        "market_mae": 9.36,
-        "intercept": -0.16,
+        "n": 1786,
+        "model_mae": 10.29,
+        "market_mae": 9.37,
+        "intercept": -0.18,
         "model_weight": -0.001,
-        "market_weight": 0.977,
+        "market_weight": 0.978,
         "ats_by_edge": {
           "0-2": {
             "w": 325,
@@ -126355,8 +126491,8 @@
           },
           "2-4": {
             "w": 252,
-            "l": 219,
-            "pct": 53.5
+            "l": 221,
+            "pct": 53.3
           },
           "4-7": {
             "w": 138,
@@ -126393,26 +126529,26 @@
           "n": 0
         }
       },
-      "total_graded": 1814,
-      "ats_graded": 1526,
+      "total_graded": 1816,
+      "ats_graded": 1528,
       "ats": {
         "w": 819,
-        "l": 707,
+        "l": 709,
         "p": 0,
-        "pct": 53.7
+        "pct": 53.6
       },
       "su": {
-        "correct": 1288,
-        "total": 1814,
+        "correct": 1289,
+        "total": 1816,
         "pct": 71.0
       },
       "ou": {
-        "over": 867,
+        "over": 869,
         "under": 917,
         "push": 0,
-        "model_correct": 896,
-        "model_gradeable": 1784,
-        "model_pct": 50.2
+        "model_correct": 898,
+        "model_gradeable": 1786,
+        "model_pct": 50.3
       },
       "by_confidence": {
         "high": {
@@ -126423,9 +126559,9 @@
         },
         "medium": {
           "w": 632,
-          "l": 513,
+          "l": 515,
           "p": 0,
-          "pct": 55.2
+          "pct": 55.1
         },
         "low": {
           "w": 41,
@@ -126448,5 +126584,5 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:54:06.415884-05:00"
+  "generated_at": "2026-11-29T02:55:43.057757-05:00"
 }
