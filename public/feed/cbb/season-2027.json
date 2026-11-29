@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-11-29T17:19:20.420699-05:00",
+ "generated_at": "2026-11-29T18:52:24.450608-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -93387,7 +93387,7 @@
    "game_id": "401911255",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
@@ -93440,7 +93440,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 87,
+    "margin_home": -3,
+    "total": 171,
+    "winner": "South Florida Bulls",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -93455,7 +93467,7 @@
    "game_id": "401912215",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "American University Eagles",
     "abbr": "AMER",
@@ -93508,7 +93520,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 61,
+    "margin_home": 17,
+    "total": 139,
+    "winner": "American University Eagles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -93521,7 +93545,7 @@
    "game_id": "401917552",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Stanford Cardinal",
     "abbr": "STAN",
@@ -93574,7 +93598,19 @@
     "side": "away",
     "cover_line": 16.5
    },
-   "result": null,
+   "result": {
+    "home_score": 81,
+    "away_score": 60,
+    "margin_home": 21,
+    "total": 141,
+    "winner": "Stanford Cardinal",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -93591,7 +93627,7 @@
    "game_id": "401918456",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "James Madison Dukes",
     "abbr": "JMU",
@@ -93644,7 +93680,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 86,
+    "margin_home": 4,
+    "total": 176,
+    "winner": "James Madison Dukes",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -93657,7 +93705,7 @@
    "game_id": "401920965",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
@@ -93710,7 +93758,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 81,
+    "away_score": 77,
+    "margin_home": 4,
+    "total": 158,
+    "winner": "East Tennessee State Buccaneers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -93723,7 +93783,7 @@
    "game_id": "401921192",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
@@ -93776,7 +93836,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 72,
+    "margin_home": 11,
+    "total": 155,
+    "winner": "Bryant Bulldogs",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -93789,7 +93861,7 @@
    "game_id": "401922232",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Houston Cougars",
     "abbr": "HOU",
@@ -93842,7 +93914,19 @@
     "side": "away",
     "cover_line": 36.5
    },
-   "result": null,
+   "result": {
+    "home_score": 95,
+    "away_score": 60,
+    "margin_home": 35,
+    "total": 155,
+    "winner": "Houston Cougars",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -93859,7 +93943,7 @@
    "game_id": "401925831",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Boise State Broncos",
     "abbr": "BOIS",
@@ -93912,7 +93996,19 @@
     "side": "none",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 97,
+    "away_score": 73,
+    "margin_home": 24,
+    "total": 170,
+    "winner": "Boise State Broncos",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -93927,7 +94023,7 @@
    "game_id": "401926145",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
@@ -93980,7 +94076,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 81,
+    "away_score": 65,
+    "margin_home": 16,
+    "total": 146,
+    "winner": "SIU Edwardsville Cougars",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -93993,7 +94101,7 @@
    "game_id": "401928390",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
@@ -94046,7 +94154,19 @@
     "side": "none",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 59,
+    "away_score": 70,
+    "margin_home": -11,
+    "total": 129,
+    "winner": "Grambling Tigers",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -94059,7 +94179,7 @@
    "game_id": "401929368",
    "game_id_source": "espn",
    "start_time": "2026-11-29T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
@@ -94112,7 +94232,19 @@
     "side": "home",
     "cover_line": -6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 55,
+    "away_score": 76,
+    "margin_home": -21,
+    "total": 131,
+    "winner": "Tarleton State Texans",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {

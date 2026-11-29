@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:19:19.984031-05:00",
+  "generated_at": "2026-11-29T18:52:23.994980-05:00",
   "date": "20261130",
   "total_games": 10,
   "model_version": "4.1.0",
@@ -91,7 +91,7 @@
       "away_projected_score": 64.4,
       "home_win_prob": 93.7,
       "away_win_prob": 6.3,
-      "confidence": 68.7,
+      "confidence": 70.0,
       "pick": "Arizona State Sun Devils",
       "pick_abbr": "ASU",
       "is_home_pick": true,
@@ -101,17 +101,17 @@
         "home_court": 3.42
       },
       "market": {
-        "spread": -22.5,
+        "spread": -23.5,
         "over_under": 142.5,
-        "spread_holder": "ASU -22.5",
+        "spread_holder": "ASU -23.5",
         "bookmaker": "espn"
       },
-      "value_rating": 5.7,
+      "value_rating": 6.7,
       "model_vs_market": {
-        "spread_edge": -5.7,
+        "spread_edge": -6.7,
         "total_edge": 3.0
       },
-      "is_best_bet": true,
+      "is_best_bet": false,
       "is_tournament_game": false
     },
     {
@@ -169,6 +169,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401927383",
+      "date": "2026-12-01T01:00Z",
+      "home_team": "Murray State Racers",
+      "away_team": "Washington State Cougars",
+      "home_abbr": "MUR",
+      "away_abbr": "WSU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-1",
+      "away_record": "4-4",
+      "home_location": "Murray State",
+      "away_location": "Washington State",
+      "home_rating_team": "Murray St.",
+      "away_rating_team": "Washington St.",
+      "home_adj_em": 11.16,
+      "away_adj_em": 2.88,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "CFSB Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 9.0,
+      "predicted_total": 152.1,
+      "home_projected_score": 80.5,
+      "away_projected_score": 71.5,
+      "home_win_prob": 79.4,
+      "away_win_prob": 20.6,
+      "confidence": 66.9,
+      "pick": "Murray State Racers",
+      "pick_abbr": "MUR",
+      "is_home_pick": true,
+      "projected_tempo": 70.4,
+      "factors": {
+        "efficiency_margin": 5.83,
+        "home_court": 3.2
+      },
+      "market": {
+        "spread": -11.5,
+        "over_under": 155.5,
+        "spread_holder": "MUR -11.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.5,
+      "model_vs_market": {
+        "spread_edge": -2.5,
+        "total_edge": -3.4
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401926789",
       "date": "2026-12-01T00:00Z",
       "home_team": "Kennesaw State Owls",
@@ -210,14 +264,14 @@
       },
       "market": {
         "spread": -24.5,
-        "over_under": 153.5,
+        "over_under": 151.5,
         "spread_holder": "KENN -24.5",
         "bookmaker": "espn"
       },
       "value_rating": 4.8,
       "model_vs_market": {
         "spread_edge": -4.8,
-        "total_edge": -7.6
+        "total_edge": -5.6
       },
       "is_best_bet": true,
       "is_tournament_game": false
@@ -253,7 +307,7 @@
       "away_projected_score": 64.3,
       "home_win_prob": 83.9,
       "away_win_prob": 16.1,
-      "confidence": 65.5,
+      "confidence": 61.5,
       "pick": "Houston Christian Huskies",
       "pick_abbr": "HCU",
       "is_home_pick": true,
@@ -263,123 +317,15 @@
         "home_court": 3.22
       },
       "market": {
-        "spread": -14.5,
-        "over_under": 134.5,
-        "spread_holder": "HCU -14.5",
+        "spread": -13.5,
+        "over_under": 135.5,
+        "spread_holder": "HCU -13.5",
         "bookmaker": "espn"
       },
-      "value_rating": 3.6,
+      "value_rating": 2.6,
       "model_vs_market": {
-        "spread_edge": -3.6,
-        "total_edge": 5.0
-      },
-      "is_best_bet": true,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401927383",
-      "date": "2026-12-01T01:00Z",
-      "home_team": "Murray State Racers",
-      "away_team": "Washington State Cougars",
-      "home_abbr": "MUR",
-      "away_abbr": "WSU",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "6-1",
-      "away_record": "4-4",
-      "home_location": "Murray State",
-      "away_location": "Washington State",
-      "home_rating_team": "Murray St.",
-      "away_rating_team": "Washington St.",
-      "home_adj_em": 11.16,
-      "away_adj_em": 2.88,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "CFSB Center",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": 9.0,
-      "predicted_total": 152.1,
-      "home_projected_score": 80.5,
-      "away_projected_score": 71.5,
-      "home_win_prob": 79.4,
-      "away_win_prob": 20.6,
-      "confidence": 62.9,
-      "pick": "Murray State Racers",
-      "pick_abbr": "MUR",
-      "is_home_pick": true,
-      "projected_tempo": 70.4,
-      "factors": {
-        "efficiency_margin": 5.83,
-        "home_court": 3.2
-      },
-      "market": {
-        "spread": -10.5,
-        "over_under": 155.5,
-        "spread_holder": "MUR -10.5",
-        "bookmaker": "espn"
-      },
-      "value_rating": 1.5,
-      "model_vs_market": {
-        "spread_edge": -1.5,
-        "total_edge": -3.4
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401919737",
-      "date": "2026-12-01T01:00Z",
-      "home_team": "Evansville Purple Aces",
-      "away_team": "Chicago State Cougars",
-      "home_abbr": "EVAN",
-      "away_abbr": "CHST",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "3-4",
-      "away_record": "3-6",
-      "home_location": "Evansville",
-      "away_location": "Chicago State",
-      "home_rating_team": "Evansville",
-      "away_rating_team": "Chicago St.",
-      "home_adj_em": -7.22,
-      "away_adj_em": -15.3,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Ford Center",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": 8.8,
-      "predicted_total": 139.5,
-      "home_projected_score": 74.2,
-      "away_projected_score": 65.3,
-      "home_win_prob": 78.9,
-      "away_win_prob": 21.1,
-      "confidence": 62.4,
-      "pick": "Evansville Purple Aces",
-      "pick_abbr": "EVAN",
-      "is_home_pick": true,
-      "projected_tempo": 66.1,
-      "factors": {
-        "efficiency_margin": 5.34,
-        "home_court": 3.5
-      },
-      "market": {
-        "spread": -7.5,
-        "over_under": 132.5,
-        "spread_holder": "EVAN -7.5",
-        "bookmaker": "espn"
-      },
-      "value_rating": 1.3,
-      "model_vs_market": {
-        "spread_edge": 1.3,
-        "total_edge": 7.0
+        "spread_edge": -2.6,
+        "total_edge": 4.0
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -493,6 +439,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401919737",
+      "date": "2026-12-01T01:00Z",
+      "home_team": "Evansville Purple Aces",
+      "away_team": "Chicago State Cougars",
+      "home_abbr": "EVAN",
+      "away_abbr": "CHST",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "3-4",
+      "away_record": "3-6",
+      "home_location": "Evansville",
+      "away_location": "Chicago State",
+      "home_rating_team": "Evansville",
+      "away_rating_team": "Chicago St.",
+      "home_adj_em": -7.22,
+      "away_adj_em": -15.3,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Ford Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 8.8,
+      "predicted_total": 139.5,
+      "home_projected_score": 74.2,
+      "away_projected_score": 65.3,
+      "home_win_prob": 78.9,
+      "away_win_prob": 21.1,
+      "confidence": 58.4,
+      "pick": "Evansville Purple Aces",
+      "pick_abbr": "EVAN",
+      "is_home_pick": true,
+      "projected_tempo": 66.1,
+      "factors": {
+        "efficiency_margin": 5.34,
+        "home_court": 3.5
+      },
+      "market": {
+        "spread": -8.5,
+        "over_under": 132.5,
+        "spread_holder": "EVAN -8.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 0.3,
+      "model_vs_market": {
+        "spread_edge": 0.3,
+        "total_edge": 7.0
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401919034",
       "date": "2026-12-01T00:30Z",
       "home_team": "Wichita State Shockers",
@@ -523,7 +523,7 @@
       "away_projected_score": 65.2,
       "home_win_prob": 96.9,
       "away_win_prob": 3.1,
-      "confidence": 48.3,
+      "confidence": 52.3,
       "pick": "Wichita State Shockers",
       "pick_abbr": "WICH",
       "is_home_pick": true,
@@ -533,15 +533,15 @@
         "home_court": 3.13
       },
       "market": {
-        "spread": -20.5,
-        "over_under": 150.5,
-        "spread_holder": "WICH -20.5",
+        "spread": -19.5,
+        "over_under": 149.5,
+        "spread_holder": "WICH -19.5",
         "bookmaker": "espn"
       },
-      "value_rating": 0.1,
+      "value_rating": 1.1,
       "model_vs_market": {
-        "spread_edge": 0.1,
-        "total_edge": 0.6
+        "spread_edge": 1.1,
+        "total_edge": 1.6
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -549,12 +549,12 @@
   ],
   "summary": {
     "total_games": 10,
-    "high_confidence": 1,
-    "medium_confidence": 9,
+    "high_confidence": 2,
+    "medium_confidence": 8,
     "low_confidence": 0,
-    "avg_confidence": 63.2,
-    "value_plays": 4,
-    "best_bets": 3,
+    "avg_confidence": 63.3,
+    "value_plays": 3,
+    "best_bets": 1,
     "with_market_line": 10,
     "tournament_games": 0
   },
