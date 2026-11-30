@@ -129356,15 +129356,83 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401911348",
+      "date": "2026-11-30T01:00Z",
+      "home_team": "Grand Canyon Lopes",
+      "away_team": "Incarnate Word Cardinals",
+      "home_abbr": "GCU",
+      "away_abbr": "UIW",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-0",
+      "away_record": "1-6",
+      "home_location": "Grand Canyon",
+      "away_location": "Incarnate Word",
+      "home_rating_team": "Grand Canyon",
+      "away_rating_team": "Incarnate Word",
+      "home_adj_em": 16.19,
+      "away_adj_em": -16.91,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Global Credit Union Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "MW+",
+      "predicted_spread": 27.0,
+      "predicted_total": 147.5,
+      "home_projected_score": 87.2,
+      "away_projected_score": 60.2,
+      "home_win_prob": 99.3,
+      "away_win_prob": 0.7,
+      "confidence": 67.9,
+      "pick": "Grand Canyon Lopes",
+      "pick_abbr": "GCU",
+      "is_home_pick": true,
+      "projected_tempo": 70.8,
+      "factors": {
+        "efficiency_margin": 23.42,
+        "home_court": 3.59
+      },
+      "market": {
+        "spread": -32.5,
+        "over_under": 154.5,
+        "spread_holder": "GCU -32.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 5.5,
+      "model_vs_market": {
+        "spread_edge": -5.5,
+        "total_edge": -7.0
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 32.5,
+      "clv": null,
+      "actual_home_score": 91,
+      "actual_away_score": 71,
+      "actual_margin": 20,
+      "actual_total": 162,
+      "actual_winner": "Grand Canyon Lopes",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1122,
-      "model_mae": 9.87,
-      "market_mae": 9.62,
-      "intercept": -0.71,
-      "model_weight": 0.087,
+      "n": 1123,
+      "model_mae": 9.86,
+      "market_mae": 9.63,
+      "intercept": -0.7,
+      "model_weight": 0.086,
       "market_weight": 0.921,
       "ats_by_edge": {
         "0-2": {
@@ -129378,9 +129446,9 @@
           "pct": 52.9
         },
         "4-7": {
-          "w": 103,
+          "w": 104,
           "l": 84,
-          "pct": 55.1
+          "pct": 55.3
         },
         "7+": {
           "w": 43,
@@ -129412,25 +129480,25 @@
         "n": 0
       }
     },
-    "total_graded": 1142,
-    "ats_graded": 955,
+    "total_graded": 1143,
+    "ats_graded": 956,
     "ats": {
-      "w": 525,
+      "w": 526,
       "l": 430,
       "p": 0,
       "pct": 55.0
     },
     "su": {
-      "correct": 855,
-      "total": 1142,
+      "correct": 856,
+      "total": 1143,
       "pct": 74.9
     },
     "ou": {
-      "over": 545,
+      "over": 546,
       "under": 577,
       "push": 0,
       "model_correct": 561,
-      "model_gradeable": 1122,
+      "model_gradeable": 1123,
       "model_pct": 50.0
     },
     "by_confidence": {
@@ -129441,7 +129509,7 @@
         "pct": 53.3
       },
       "medium": {
-        "w": 476,
+        "w": 477,
         "l": 387,
         "p": 0,
         "pct": 55.2
@@ -129454,27 +129522,27 @@
       }
     },
     "value_plays": {
-      "w": 214,
+      "w": 215,
       "l": 178,
       "p": 0,
-      "pct": 54.6
+      "pct": 54.7
     },
     "best_bets": {
-      "w": 137,
+      "w": 138,
       "l": 120,
       "p": 0,
-      "pct": 53.3
+      "pct": 53.5
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 1830,
+        "n": 1831,
         "model_mae": 10.26,
         "market_mae": 9.35,
         "intercept": -0.15,
         "model_weight": -0.004,
-        "market_weight": 0.978,
+        "market_weight": 0.977,
         "ats_by_edge": {
           "0-2": {
             "w": 330,
@@ -129487,9 +129555,9 @@
             "pct": 53.4
           },
           "4-7": {
-            "w": 141,
+            "w": 142,
             "l": 118,
-            "pct": 54.4
+            "pct": 54.6
           },
           "7+": {
             "w": 104,
@@ -129521,26 +129589,26 @@
           "n": 0
         }
       },
-      "total_graded": 1860,
-      "ats_graded": 1561,
+      "total_graded": 1861,
+      "ats_graded": 1562,
       "ats": {
-        "w": 833,
+        "w": 834,
         "l": 728,
         "p": 0,
         "pct": 53.4
       },
       "su": {
-        "correct": 1323,
-        "total": 1860,
+        "correct": 1324,
+        "total": 1861,
         "pct": 71.1
       },
       "ou": {
-        "over": 895,
+        "over": 896,
         "under": 935,
         "push": 0,
         "model_correct": 918,
-        "model_gradeable": 1830,
-        "model_pct": 50.2
+        "model_gradeable": 1831,
+        "model_pct": 50.1
       },
       "by_confidence": {
         "high": {
@@ -129550,7 +129618,7 @@
           "pct": 50.2
         },
         "medium": {
-          "w": 643,
+          "w": 644,
           "l": 533,
           "p": 0,
           "pct": 54.7
@@ -129563,18 +129631,18 @@
         }
       },
       "value_plays": {
-        "w": 359,
+        "w": 360,
         "l": 308,
         "p": 0,
-        "pct": 53.8
+        "pct": 53.9
       },
       "best_bets": {
-        "w": 174,
+        "w": 175,
         "l": 151,
         "p": 0,
-        "pct": 53.5
+        "pct": 53.7
       }
     }
   },
-  "generated_at": "2026-11-29T22:00:20.468694-05:00"
+  "generated_at": "2026-11-29T23:26:56.294606-05:00"
 }
