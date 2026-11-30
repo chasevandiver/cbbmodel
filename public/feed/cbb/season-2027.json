@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-11-29T18:52:24.450608-05:00",
+ "generated_at": "2026-11-29T19:44:33.350756-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -94257,7 +94257,7 @@
    "game_id": "401922213",
    "game_id_source": "espn",
    "start_time": "2026-11-29T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
@@ -94310,7 +94310,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 95,
+    "margin_home": -9,
+    "total": 181,
+    "winner": "Florida Gulf Coast Eagles",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -94323,7 +94335,7 @@
    "game_id": "401925067",
    "game_id_source": "espn",
    "start_time": "2026-11-29T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Texas State Bobcats",
     "abbr": "TXST",
@@ -94376,7 +94388,19 @@
     "side": "away",
     "cover_line": 19.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 61,
+    "margin_home": 21,
+    "total": 143,
+    "winner": "Texas State Bobcats",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -94389,7 +94413,7 @@
    "game_id": "401916320",
    "game_id_source": "espn",
    "start_time": "2026-11-29T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ohio State Buckeyes",
     "abbr": "OSU",
@@ -94442,7 +94466,19 @@
     "side": "away",
     "cover_line": 24.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 71,
+    "margin_home": 22,
+    "total": 164,
+    "winner": "Ohio State Buckeyes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
