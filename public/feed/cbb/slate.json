@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-11-29T20:50:35.280480-05:00",
+ "generated_at": "2026-11-29T22:00:20.601574-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-11-29",
@@ -3425,7 +3425,7 @@
    "game_id": "401925898",
    "game_id_source": "espn",
    "start_time": "2026-11-30T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Washington Huskies",
     "abbr": "WASH",
@@ -3478,7 +3478,19 @@
     "side": "none",
     "cover_line": 23.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 59,
+    "margin_home": 9,
+    "total": 127,
+    "winner": "Washington Huskies",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
