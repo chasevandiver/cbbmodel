@@ -130104,21 +130104,96 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401917906",
+      "date": "2026-12-01T16:00Z",
+      "home_team": "West Georgia Wolves",
+      "away_team": "Southern Indiana Screaming Eagles",
+      "home_abbr": "WGA",
+      "away_abbr": "USI",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "2-6",
+      "away_record": "2-7",
+      "home_location": "West Georgia",
+      "away_location": "Southern Indiana",
+      "home_rating_team": "West Georgia",
+      "away_rating_team": "Southern Indiana",
+      "home_adj_em": -16.95,
+      "away_adj_em": -14.57,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "The Coliseum",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 1.4,
+      "predicted_total": 143.9,
+      "home_projected_score": 72.6,
+      "away_projected_score": 71.3,
+      "home_win_prob": 55.0,
+      "away_win_prob": 45.0,
+      "confidence": 62.4,
+      "pick": "West Georgia Wolves",
+      "pick_abbr": "WGA",
+      "is_home_pick": true,
+      "projected_tempo": 70.4,
+      "factors": {
+        "efficiency_margin": -1.67,
+        "home_court": 3.06
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 147.5,
+        "spread_holder": "West Georgia Wolves",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 1.1,
+      "model_vs_market": {
+        "spread_edge": -1.1,
+        "total_edge": -3.6
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -2.5,
+        "over_under": 147.5,
+        "spread_holder": "West Georgia Wolves",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-01T07:02:25.952516-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 2.5,
+      "clv": 0.0,
+      "actual_home_score": 84,
+      "actual_away_score": 68,
+      "actual_margin": 16,
+      "actual_total": 152,
+      "actual_winner": "West Georgia Wolves",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1133,
+      "n": 1134,
       "model_mae": 9.85,
       "market_mae": 9.62,
-      "intercept": -0.76,
-      "model_weight": 0.099,
-      "market_weight": 0.912,
+      "intercept": -0.74,
+      "model_weight": 0.097,
+      "market_weight": 0.914,
       "ats_by_edge": {
         "0-2": {
           "w": 219,
-          "l": 162,
-          "pct": 57.5
+          "l": 163,
+          "pct": 57.3
         },
         "2-4": {
           "w": 164,
@@ -130138,9 +130213,9 @@
       }
     },
     "clv": {
-      "n": 568,
+      "n": 569,
       "avg": 0.27,
-      "beat_close_pct": 36.3,
+      "beat_close_pct": 36.2,
       "beat_or_matched_pct": 78.2
     },
     "clv_by_confidence": {
@@ -130151,7 +130226,7 @@
         "beat_or_matched_pct": 85.7
       },
       "medium": {
-        "n": 519,
+        "n": 520,
         "avg": 0.26,
         "beat_close_pct": 35.8,
         "beat_or_matched_pct": 77.5
@@ -130160,25 +130235,25 @@
         "n": 0
       }
     },
-    "total_graded": 1153,
-    "ats_graded": 965,
+    "total_graded": 1154,
+    "ats_graded": 966,
     "ats": {
       "w": 532,
-      "l": 433,
+      "l": 434,
       "p": 0,
       "pct": 55.1
     },
     "su": {
-      "correct": 865,
-      "total": 1153,
+      "correct": 866,
+      "total": 1154,
       "pct": 75.0
     },
     "ou": {
-      "over": 553,
+      "over": 554,
       "under": 580,
       "push": 0,
       "model_correct": 569,
-      "model_gradeable": 1133,
+      "model_gradeable": 1134,
       "model_pct": 50.2
     },
     "by_confidence": {
@@ -130190,9 +130265,9 @@
       },
       "medium": {
         "w": 481,
-        "l": 389,
+        "l": 390,
         "p": 0,
-        "pct": 55.3
+        "pct": 55.2
       },
       "low": {
         "w": 0,
@@ -130217,17 +130292,17 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 1841,
+        "n": 1842,
         "model_mae": 10.25,
         "market_mae": 9.35,
-        "intercept": -0.18,
-        "model_weight": -0.002,
+        "intercept": -0.17,
+        "model_weight": -0.003,
         "market_weight": 0.976,
         "ats_by_edge": {
           "0-2": {
             "w": 333,
-            "l": 284,
-            "pct": 54.0
+            "l": 285,
+            "pct": 53.9
           },
           "2-4": {
             "w": 259,
@@ -130247,9 +130322,9 @@
         }
       },
       "clv": {
-        "n": 568,
+        "n": 569,
         "avg": 0.27,
-        "beat_close_pct": 36.3,
+        "beat_close_pct": 36.2,
         "beat_or_matched_pct": 78.2
       },
       "clv_by_confidence": {
@@ -130260,7 +130335,7 @@
           "beat_or_matched_pct": 85.7
         },
         "medium": {
-          "n": 519,
+          "n": 520,
           "avg": 0.26,
           "beat_close_pct": 35.8,
           "beat_or_matched_pct": 77.5
@@ -130269,25 +130344,25 @@
           "n": 0
         }
       },
-      "total_graded": 1871,
-      "ats_graded": 1571,
+      "total_graded": 1872,
+      "ats_graded": 1572,
       "ats": {
         "w": 840,
-        "l": 731,
+        "l": 732,
         "p": 0,
-        "pct": 53.5
+        "pct": 53.4
       },
       "su": {
-        "correct": 1333,
-        "total": 1871,
-        "pct": 71.2
+        "correct": 1334,
+        "total": 1872,
+        "pct": 71.3
       },
       "ou": {
-        "over": 903,
+        "over": 904,
         "under": 938,
         "push": 0,
         "model_correct": 926,
-        "model_gradeable": 1841,
+        "model_gradeable": 1842,
         "model_pct": 50.3
       },
       "by_confidence": {
@@ -130299,9 +130374,9 @@
         },
         "medium": {
           "w": 648,
-          "l": 535,
+          "l": 536,
           "p": 0,
-          "pct": 54.8
+          "pct": 54.7
         },
         "low": {
           "w": 41,
@@ -130324,5 +130399,5 @@
       }
     }
   },
-  "generated_at": "2026-12-01T06:41:22.152292-05:00"
+  "generated_at": "2026-12-01T14:41:04.735860-05:00"
 }
