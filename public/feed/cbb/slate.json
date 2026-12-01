@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-11-30T23:39:40.199642-05:00",
+ "generated_at": "2026-12-01T01:15:32.365672-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-11-30",
@@ -23,7 +23,7 @@
    "game_id": "401920687",
    "game_id_source": "espn",
    "start_time": "2026-11-30T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UConn Huskies",
     "abbr": "CONN",
@@ -76,7 +76,19 @@
     "side": "away",
     "cover_line": 45.5
    },
-   "result": null,
+   "result": {
+    "home_score": 103,
+    "away_score": 49,
+    "margin_home": 54,
+    "total": 152,
+    "winner": "UConn Huskies",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -92,7 +104,7 @@
    "game_id": "401911280",
    "game_id_source": "espn",
    "start_time": "2026-12-01T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
@@ -145,7 +157,19 @@
     "side": "away",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 70,
+    "margin_home": 6,
+    "total": 146,
+    "winner": "Fairleigh Dickinson Knights",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -158,7 +182,7 @@
    "game_id": "401926789",
    "game_id_source": "espn",
    "start_time": "2026-12-01T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
@@ -211,7 +235,19 @@
     "side": "away",
     "cover_line": 26.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 54,
+    "margin_home": 16,
+    "total": 124,
+    "winner": "Kennesaw State Owls",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -227,7 +263,7 @@
    "game_id": "401919034",
    "game_id_source": "espn",
    "start_time": "2026-12-01T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Wichita State Shockers",
     "abbr": "WICH",
@@ -280,7 +316,19 @@
     "side": "home",
     "cover_line": 19.5
    },
-   "result": null,
+   "result": {
+    "home_score": 97,
+    "away_score": 70,
+    "margin_home": 27,
+    "total": 167,
+    "winner": "Wichita State Shockers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -293,7 +341,7 @@
    "game_id": "401919737",
    "game_id_source": "espn",
    "start_time": "2026-12-01T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
@@ -346,7 +394,19 @@
     "side": "none",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 81,
+    "margin_home": 4,
+    "total": 166,
+    "winner": "Evansville Purple Aces",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -359,7 +419,7 @@
    "game_id": "401924954",
    "game_id_source": "espn",
    "start_time": "2026-12-01T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
@@ -412,7 +472,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 65,
+    "margin_home": 15,
+    "total": 145,
+    "winner": "Houston Christian Huskies",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -425,7 +497,7 @@
    "game_id": "401925881",
    "game_id_source": "espn",
    "start_time": "2026-12-01T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
@@ -478,7 +550,19 @@
     "side": "away",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 84,
+    "margin_home": -12,
+    "total": 156,
+    "winner": "Montana State Bobcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -491,7 +575,7 @@
    "game_id": "401927383",
    "game_id_source": "espn",
    "start_time": "2026-12-01T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Murray State Racers",
     "abbr": "MUR",
@@ -544,7 +628,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 72,
+    "margin_home": 4,
+    "total": 148,
+    "winner": "Murray State Racers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -557,7 +653,7 @@
    "game_id": "401928625",
    "game_id_source": "espn",
    "start_time": "2026-12-01T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Missouri State Bears",
     "abbr": "MOST",
@@ -610,7 +706,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 61,
+    "away_score": 84,
+    "margin_home": -23,
+    "total": 145,
+    "winner": "Lindenwood Lions",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -623,7 +731,7 @@
    "game_id": "401921735",
    "game_id_source": "espn",
    "start_time": "2026-12-01T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Arizona State Sun Devils",
     "abbr": "ASU",
@@ -676,7 +784,19 @@
     "side": "away",
     "cover_line": 23.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 57,
+    "margin_home": 15,
+    "total": 129,
+    "winner": "Arizona State Sun Devils",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
