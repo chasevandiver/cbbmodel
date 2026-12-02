@@ -133976,21 +133976,96 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401912233",
+      "date": "2026-12-02T16:00Z",
+      "home_team": "Army Black Knights",
+      "away_team": "UMBC Retrievers",
+      "home_abbr": "ARMY",
+      "away_abbr": "UMBC",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "4-5",
+      "away_record": "4-6",
+      "home_location": "Army",
+      "away_location": "UMBC",
+      "home_rating_team": "Army",
+      "away_rating_team": "UMBC",
+      "home_adj_em": -16.5,
+      "away_adj_em": -14.43,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Christl Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 1.0,
+      "predicted_total": 141.3,
+      "home_projected_score": 71.2,
+      "away_projected_score": 70.1,
+      "home_win_prob": 53.8,
+      "away_win_prob": 46.2,
+      "confidence": 64.5,
+      "pick": "Army Black Knights",
+      "pick_abbr": "ARMY",
+      "is_home_pick": true,
+      "projected_tempo": 68.9,
+      "factors": {
+        "efficiency_margin": -1.42,
+        "home_court": 2.47
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 144.5,
+        "spread_holder": "Army Knights",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 1.4,
+      "model_vs_market": {
+        "spread_edge": -1.4,
+        "total_edge": -3.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -2.5,
+        "over_under": 146.5,
+        "spread_holder": "Army Knights",
+        "bookmaker": "draftkings",
+        "captured_at": "2026-12-02T10:58:38.188550-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 2.5,
+      "clv": 0.0,
+      "actual_home_score": 58,
+      "actual_away_score": 72,
+      "actual_margin": -14,
+      "actual_total": 130,
+      "actual_winner": "UMBC Retrievers",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1185,
-      "model_mae": 9.8,
+      "n": 1186,
+      "model_mae": 9.81,
       "market_mae": 9.59,
-      "intercept": -0.8,
-      "model_weight": 0.124,
-      "market_weight": 0.891,
+      "intercept": -0.82,
+      "model_weight": 0.128,
+      "market_weight": 0.889,
       "ats_by_edge": {
         "0-2": {
-          "w": 232,
+          "w": 233,
           "l": 170,
-          "pct": 57.7
+          "pct": 57.8
         },
         "2-4": {
           "w": 171,
@@ -134010,10 +134085,10 @@
       }
     },
     "clv": {
-      "n": 610,
+      "n": 611,
       "avg": 0.26,
       "beat_close_pct": 35.2,
-      "beat_or_matched_pct": 78.5
+      "beat_or_matched_pct": 78.6
     },
     "clv_by_confidence": {
       "high": {
@@ -134023,34 +134098,34 @@
         "beat_or_matched_pct": 84.5
       },
       "medium": {
-        "n": 552,
+        "n": 553,
         "avg": 0.25,
-        "beat_close_pct": 35.0,
+        "beat_close_pct": 34.9,
         "beat_or_matched_pct": 77.9
       },
       "low": {
         "n": 0
       }
     },
-    "total_graded": 1205,
-    "ats_graded": 1010,
+    "total_graded": 1206,
+    "ats_graded": 1011,
     "ats": {
-      "w": 557,
+      "w": 558,
       "l": 453,
       "p": 0,
-      "pct": 55.1
+      "pct": 55.2
     },
     "su": {
       "correct": 904,
-      "total": 1205,
+      "total": 1206,
       "pct": 75.0
     },
     "ou": {
       "over": 576,
-      "under": 609,
+      "under": 610,
       "push": 0,
-      "model_correct": 592,
-      "model_gradeable": 1185,
+      "model_correct": 593,
+      "model_gradeable": 1186,
       "model_pct": 50.0
     },
     "by_confidence": {
@@ -134061,10 +134136,10 @@
         "pct": 52.9
       },
       "medium": {
-        "w": 502,
+        "w": 503,
         "l": 404,
         "p": 0,
-        "pct": 55.4
+        "pct": 55.5
       },
       "low": {
         "w": 0,
@@ -134089,17 +134164,17 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 1893,
+        "n": 1894,
         "model_mae": 10.21,
         "market_mae": 9.34,
-        "intercept": -0.2,
-        "model_weight": 0.0,
+        "intercept": -0.21,
+        "model_weight": 0.001,
         "market_weight": 0.973,
         "ats_by_edge": {
           "0-2": {
-            "w": 346,
+            "w": 347,
             "l": 292,
-            "pct": 54.2
+            "pct": 54.3
           },
           "2-4": {
             "w": 266,
@@ -134119,10 +134194,10 @@
         }
       },
       "clv": {
-        "n": 610,
+        "n": 611,
         "avg": 0.26,
         "beat_close_pct": 35.2,
-        "beat_or_matched_pct": 78.5
+        "beat_or_matched_pct": 78.6
       },
       "clv_by_confidence": {
         "high": {
@@ -134132,35 +134207,35 @@
           "beat_or_matched_pct": 84.5
         },
         "medium": {
-          "n": 552,
+          "n": 553,
           "avg": 0.25,
-          "beat_close_pct": 35.0,
+          "beat_close_pct": 34.9,
           "beat_or_matched_pct": 77.9
         },
         "low": {
           "n": 0
         }
       },
-      "total_graded": 1923,
-      "ats_graded": 1616,
+      "total_graded": 1924,
+      "ats_graded": 1617,
       "ats": {
-        "w": 865,
+        "w": 866,
         "l": 751,
         "p": 0,
-        "pct": 53.5
+        "pct": 53.6
       },
       "su": {
         "correct": 1372,
-        "total": 1923,
+        "total": 1924,
         "pct": 71.3
       },
       "ou": {
         "over": 926,
-        "under": 967,
+        "under": 968,
         "push": 0,
-        "model_correct": 949,
-        "model_gradeable": 1893,
-        "model_pct": 50.1
+        "model_correct": 950,
+        "model_gradeable": 1894,
+        "model_pct": 50.2
       },
       "by_confidence": {
         "high": {
@@ -134170,7 +134245,7 @@
           "pct": 50.2
         },
         "medium": {
-          "w": 669,
+          "w": 670,
           "l": 550,
           "p": 0,
           "pct": 54.9
@@ -134196,5 +134271,5 @@
       }
     }
   },
-  "generated_at": "2026-12-02T07:25:35.657801-05:00"
+  "generated_at": "2026-12-02T13:25:31.834594-05:00"
 }
