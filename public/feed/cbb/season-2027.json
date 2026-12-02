@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-02T13:25:31.982540-05:00",
+ "generated_at": "2026-12-02T16:59:26.317051-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -100149,7 +100149,7 @@
    "game_id": "401918989",
    "game_id_source": "espn",
    "start_time": "2026-12-02T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Memphis Tigers",
     "abbr": "MEM",
@@ -100208,7 +100208,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 57,
+    "margin_home": 26,
+    "total": 140,
+    "winner": "Memphis Tigers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 2.0
+   },
    "tags": [
     "value",
     "high_confidence"
