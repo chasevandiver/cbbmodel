@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-03T12:35:13.092644-05:00",
+ "generated_at": "2026-12-03T14:25:34.889223-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-04",
@@ -294,29 +294,38 @@
     "home_score": 83.9,
     "away_score": 58.3,
     "home_win_prob": 99.0,
-    "confidence": 38.0,
+    "confidence": 72.0,
     "tempo": 67.4,
-    "confidence_tier": "low",
+    "confidence_tier": "high",
     "pick": {
      "team": "Duke Blue Devils",
      "abbr": "DUKE",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -32.5,
+    "total": 143.5,
+    "favorite": "Duke Blue Devils",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -6.9,
+    "total": -1.3,
+    "value_rating": 6.9,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 32.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "value",
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401909801",
@@ -354,7 +363,7 @@
     "home_score": 76.5,
     "away_score": 67.2,
     "home_win_prob": 80.3,
-    "confidence": 48.0,
+    "confidence": 58.5,
     "tempo": 68.7,
     "confidence_tier": "medium",
     "pick": {
@@ -363,17 +372,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -9.5,
+    "total": 146.5,
+    "favorite": "Seton Hall Pirates",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.1,
+    "total": -2.8,
+    "value_rating": 0.1,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 9.5
    },
    "result": null,
    "tags": []
@@ -414,7 +429,7 @@
     "home_score": 83.3,
     "away_score": 78.1,
     "home_win_prob": 68.2,
-    "confidence": 58.2,
+    "confidence": 59.8,
     "tempo": 70.3,
     "confidence_tier": "medium",
     "pick": {
@@ -424,22 +439,22 @@
     }
    },
    "market": {
-    "spread_home": -5.5,
-    "total": 159.5,
+    "spread_home": -4.5,
+    "total": 160.5,
     "favorite": "Illinois Fighting Illini",
     "bookmaker": "draftkings",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -0.3,
-    "total": 1.8,
-    "value_rating": 0.3,
+    "spread": 0.7,
+    "total": 0.8,
+    "value_rating": 0.7,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": 5.5
+    "side": "home",
+    "cover_line": 4.5
    },
    "result": null,
    "tags": [
@@ -542,29 +557,38 @@
     "home_score": 77.5,
     "away_score": 70.8,
     "home_win_prob": 73.0,
-    "confidence": 49.0,
+    "confidence": 71.9,
     "tempo": 67.5,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Canisius Golden Griffins",
      "abbr": "CAN",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -3.5,
+    "total": 140.5,
+    "favorite": "Canisius Golden Griffins",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": 3.2,
+    "total": 7.8,
+    "value_rating": 3.2,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 3.5
    },
    "result": null,
    "tags": [
+    "best_bet",
+    "value",
+    "high_confidence",
     "conference"
    ]
   },
@@ -664,7 +688,7 @@
     "home_score": 69.9,
     "away_score": 66.1,
     "home_win_prob": 63.3,
-    "confidence": 48.0,
+    "confidence": 58.9,
     "tempo": 66.8,
     "confidence_tier": "medium",
     "pick": {
@@ -673,17 +697,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -3.5,
+    "total": 132.5,
+    "favorite": "Iona Gaels",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.2,
+    "total": 3.5,
+    "value_rating": 0.2,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 3.5
    },
    "result": null,
    "tags": [
@@ -726,7 +756,7 @@
     "home_score": 74.9,
     "away_score": 66.2,
     "home_win_prob": 78.6,
-    "confidence": 48.0,
+    "confidence": 58.9,
     "tempo": 68.0,
     "confidence_tier": "medium",
     "pick": {
@@ -735,17 +765,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -8.5,
+    "total": 140.5,
+    "favorite": "Fairfield Stags",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.2,
+    "total": 0.6,
+    "value_rating": 0.2,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 8.5
    },
    "result": null,
    "tags": [
@@ -788,7 +824,7 @@
     "home_score": 77.1,
     "away_score": 71.2,
     "home_win_prob": 70.4,
-    "confidence": 47.0,
+    "confidence": 66.6,
     "tempo": 67.5,
     "confidence_tier": "medium",
     "pick": {
@@ -797,17 +833,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -3.5,
+    "total": 143.5,
+    "favorite": "Marist Red Foxes",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 2.4,
+    "total": 4.8,
+    "value_rating": 2.4,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 3.5
    },
    "result": null,
    "tags": [
@@ -850,7 +892,7 @@
     "home_score": 78.2,
     "away_score": 73.8,
     "home_win_prob": 65.5,
-    "confidence": 48.0,
+    "confidence": 61.5,
     "tempo": 69.5,
     "confidence_tier": "medium",
     "pick": {
@@ -859,17 +901,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -3.5,
+    "total": 149.5,
+    "favorite": "Siena Saints",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.9,
+    "total": 2.5,
+    "value_rating": 0.9,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 3.5
    },
    "result": null,
    "tags": [
@@ -912,7 +960,7 @@
     "home_score": 74.8,
     "away_score": 77.0,
     "home_win_prob": 42.1,
-    "confidence": 48.0,
+    "confidence": 60.8,
     "tempo": 70.6,
     "confidence_tier": "medium",
     "pick": {
@@ -921,17 +969,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 1.5,
+    "total": 156.5,
+    "favorite": "Sam Houston St Bearkats",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.7,
+    "total": -4.7,
+    "value_rating": 0.7,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": -1.5
    },
    "result": null,
    "tags": []
@@ -972,7 +1026,7 @@
     "home_score": 70.1,
     "away_score": 60.5,
     "home_win_prob": 81.0,
-    "confidence": 48.0,
+    "confidence": 58.6,
     "tempo": 66.2,
     "confidence_tier": "medium",
     "pick": {
@@ -981,17 +1035,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -9.5,
+    "total": 131.5,
+    "favorite": "North Texas Mean Green",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.1,
+    "total": -0.9,
+    "value_rating": 0.1,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 9.5
    },
    "result": null,
    "tags": []
@@ -1094,7 +1154,7 @@
     "home_score": 76.4,
     "away_score": 70.9,
     "home_win_prob": 69.2,
-    "confidence": 47.0,
+    "confidence": 61.1,
     "tempo": 68.6,
     "confidence_tier": "medium",
     "pick": {
@@ -1103,17 +1163,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -4.5,
+    "total": 143.5,
+    "favorite": "Loyola Marymount Lions",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.0,
+    "total": 3.9,
+    "value_rating": 1.0,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 4.5
    },
    "result": null,
    "tags": []
