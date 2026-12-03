@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-03T14:25:34.889223-05:00",
+ "generated_at": "2026-12-03T15:28:08.745730-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-04",
@@ -232,7 +232,7 @@
     "home_score": 75.2,
     "away_score": 72.2,
     "home_win_prob": 60.5,
-    "confidence": 47.0,
+    "confidence": 58.8,
     "tempo": 69.1,
     "confidence_tier": "medium",
     "pick": {
@@ -241,17 +241,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -2.5,
+    "total": 143.5,
+    "favorite": "NIA -2.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.4,
+    "total": 3.9,
+    "value_rating": 0.4,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 2.5
    },
    "result": null,
    "tags": [
@@ -305,7 +311,7 @@
    },
    "market": {
     "spread_home": -32.5,
-    "total": 143.5,
+    "total": 141.5,
     "favorite": "Duke Blue Devils",
     "bookmaker": "fanduel",
     "captured_at": null
@@ -313,7 +319,7 @@
    "closing": null,
    "edge": {
     "spread": -6.9,
-    "total": -1.3,
+    "total": 0.7,
     "value_rating": 6.9,
     "is_best_bet": false
    },
@@ -767,7 +773,7 @@
    },
    "market": {
     "spread_home": -8.5,
-    "total": 140.5,
+    "total": 141.5,
     "favorite": "Fairfield Stags",
     "bookmaker": "fanduel",
     "captured_at": null
@@ -775,7 +781,7 @@
    "closing": null,
    "edge": {
     "spread": 0.2,
-    "total": 0.6,
+    "total": -0.4,
     "value_rating": 0.2,
     "is_best_bet": false
    },
@@ -971,7 +977,7 @@
    },
    "market": {
     "spread_home": 1.5,
-    "total": 156.5,
+    "total": 157.5,
     "favorite": "Sam Houston St Bearkats",
     "bookmaker": "fanduel",
     "captured_at": null
@@ -979,7 +985,7 @@
    "closing": null,
    "edge": {
     "spread": -0.7,
-    "total": -4.7,
+    "total": -5.7,
     "value_rating": 0.7,
     "is_best_bet": false
    },
@@ -1165,7 +1171,7 @@
    },
    "market": {
     "spread_home": -4.5,
-    "total": 143.5,
+    "total": 144.5,
     "favorite": "Loyola Marymount Lions",
     "bookmaker": "fanduel",
     "captured_at": null
@@ -1173,7 +1179,7 @@
    "closing": null,
    "edge": {
     "spread": 1.0,
-    "total": 3.9,
+    "total": 2.9,
     "value_rating": 1.0,
     "is_best_bet": false
    },
