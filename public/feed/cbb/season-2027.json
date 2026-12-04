@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-03T17:15:25.223069-05:00",
+ "generated_at": "2026-12-03T20:26:48.427609-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -105422,7 +105422,7 @@
    "game_id": "401916292",
    "game_id_source": "espn",
    "start_time": "2026-12-03T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Indiana Hoosiers",
     "abbr": "IU",
@@ -105481,7 +105481,19 @@
     "side": "away",
     "cover_line": 37.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 57,
+    "margin_home": 31,
+    "total": 145,
+    "winner": "Indiana Hoosiers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -105497,7 +105509,7 @@
    "game_id": "401920696",
    "game_id_source": "espn",
    "start_time": "2026-12-03T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Vermont Catamounts",
     "abbr": "UVM",
@@ -105556,7 +105568,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 78,
+    "margin_home": -5,
+    "total": 151,
+    "winner": "Princeton Tigers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -2.0
+   },
    "tags": []
   },
   {
