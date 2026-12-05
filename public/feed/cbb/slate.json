@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-04T20:19:53.117985-05:00",
+ "generated_at": "2026-12-04T21:19:44.880000-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-04",
@@ -271,7 +271,7 @@
    "game_id": "401920925",
    "game_id_source": "espn",
    "start_time": "2026-12-04T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
@@ -324,7 +324,19 @@
     "side": "none",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 64,
+    "margin_home": 7,
+    "total": 135,
+    "winner": "Niagara Purple Eagles",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -339,7 +351,7 @@
    "game_id": "401909569",
    "game_id_source": "espn",
    "start_time": "2026-12-05T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Duke Blue Devils",
     "abbr": "DUKE",
@@ -398,7 +410,19 @@
     "side": "away",
     "cover_line": 32.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 46,
+    "margin_home": 32,
+    "total": 124,
+    "winner": "Duke Blue Devils",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -414,7 +438,7 @@
    "game_id": "401909801",
    "game_id_source": "espn",
    "start_time": "2026-12-05T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Seton Hall Pirates",
     "abbr": "HALL",
@@ -473,7 +497,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 57,
+    "margin_home": 15,
+    "total": 129,
+    "winner": "Seton Hall Pirates",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -632,7 +668,7 @@
    "game_id": "401920281",
    "game_id_source": "espn",
    "start_time": "2026-12-05T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
@@ -691,7 +727,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 59,
+    "away_score": 70,
+    "margin_home": -11,
+    "total": 129,
+    "winner": "Rider Broncs",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -709,7 +757,7 @@
    "game_id": "401920416",
    "game_id_source": "espn",
    "start_time": "2026-12-05T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "High Point Panthers",
     "abbr": "HPU",
@@ -768,7 +816,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 46,
+    "margin_home": 33,
+    "total": 125,
+    "winner": "High Point Panthers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 2.0
+   },
    "tags": []
   },
   {
@@ -929,7 +989,7 @@
    "game_id": "401924797",
    "game_id_source": "espn",
    "start_time": "2026-12-05T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Marist Red Foxes",
     "abbr": "MRST",
@@ -988,7 +1048,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 54,
+    "away_score": 63,
+    "margin_home": -9,
+    "total": 117,
+    "winner": "Sacred Heart Pioneers",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "conference"
    ]
@@ -1003,7 +1075,7 @@
    "game_id": "401924812",
    "game_id_source": "espn",
    "start_time": "2026-12-05T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Siena Saints",
     "abbr": "SIE",
@@ -1062,7 +1134,19 @@
     "side": "none",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 75,
+    "margin_home": 3,
+    "total": 153,
+    "winner": "Siena Saints",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1345,7 +1429,7 @@
     "total": 144.5,
     "favorite": "Loyola Marymount Lions",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-04T19:47:03.266998-05:00"
+    "captured_at": "2026-12-04T21:19:29.625905-05:00"
    },
    "edge": {
     "spread": 3.0,
