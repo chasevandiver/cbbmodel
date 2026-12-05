@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:44:39.351283-05:00",
+  "generated_at": "2026-12-05T05:58:58.032758-05:00",
   "date": "20261205",
   "total_games": 113,
   "model_version": "4.1.0",
@@ -434,6 +434,60 @@
       "model_vs_market": {
         "spread_edge": 4.0,
         "total_edge": 4.0
+      },
+      "is_best_bet": true,
+      "is_tournament_game": true
+    },
+    {
+      "game_id": "401911709",
+      "date": "2026-12-05T23:00Z",
+      "home_team": "Florida A&M Rattlers",
+      "away_team": "Tennessee State Tigers",
+      "home_abbr": "FAMU",
+      "away_abbr": "TNST",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "0-9",
+      "away_record": "3-4",
+      "home_location": "Florida A&M",
+      "away_location": "Tennessee State",
+      "home_rating_team": "Florida A&M",
+      "away_rating_team": "Tennessee St.",
+      "home_adj_em": -22.2,
+      "away_adj_em": -2.56,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "CareFirst Arena",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": -13.9,
+      "predicted_total": 146.1,
+      "home_projected_score": 66.1,
+      "away_projected_score": 80.0,
+      "home_win_prob": 10.3,
+      "away_win_prob": 89.7,
+      "confidence": 73.4,
+      "pick": "Tennessee State Tigers",
+      "pick_abbr": "TNST",
+      "is_home_pick": false,
+      "projected_tempo": 70.8,
+      "factors": {
+        "efficiency_margin": -13.91,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": 19.5,
+        "over_under": 150.5,
+        "spread_holder": "Tennessee St Tigers",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 5.6,
+      "model_vs_market": {
+        "spread_edge": -5.6,
+        "total_edge": -4.4
       },
       "is_best_bet": true,
       "is_tournament_game": true
@@ -1193,60 +1247,6 @@
       },
       "is_best_bet": false,
       "is_tournament_game": false
-    },
-    {
-      "game_id": "401911709",
-      "date": "2026-12-05T23:00Z",
-      "home_team": "Florida A&M Rattlers",
-      "away_team": "Tennessee State Tigers",
-      "home_abbr": "FAMU",
-      "away_abbr": "TNST",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "0-9",
-      "away_record": "3-4",
-      "home_location": "Florida A&M",
-      "away_location": "Tennessee State",
-      "home_rating_team": "Florida A&M",
-      "away_rating_team": "Tennessee St.",
-      "home_adj_em": -22.2,
-      "away_adj_em": -2.56,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "CareFirst Arena",
-      "neutral_site": true,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": -13.9,
-      "predicted_total": 146.1,
-      "home_projected_score": 66.1,
-      "away_projected_score": 80.0,
-      "home_win_prob": 10.3,
-      "away_win_prob": 89.7,
-      "confidence": 69.4,
-      "pick": "Tennessee State Tigers",
-      "pick_abbr": "TNST",
-      "is_home_pick": false,
-      "projected_tempo": 70.8,
-      "factors": {
-        "efficiency_margin": -13.91,
-        "home_court": 0.0
-      },
-      "market": {
-        "spread": 18.5,
-        "over_under": 151.5,
-        "spread_holder": "Tennessee St Tigers",
-        "bookmaker": "draftkings"
-      },
-      "value_rating": 4.6,
-      "model_vs_market": {
-        "spread_edge": -4.6,
-        "total_edge": -5.4
-      },
-      "is_best_bet": true,
-      "is_tournament_game": true
     },
     {
       "game_id": "401920861",
@@ -3072,14 +3072,14 @@
       },
       "market": {
         "spread": 2.5,
-        "over_under": 145.5,
+        "over_under": 146.5,
         "spread_holder": "Seattle Redhawks",
         "bookmaker": "draftkings"
       },
       "value_rating": 1.3,
       "model_vs_market": {
         "spread_edge": -1.3,
-        "total_edge": 3.7
+        "total_edge": 2.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -5826,14 +5826,14 @@
       },
       "market": {
         "spread": -12.5,
-        "over_under": 157.5,
+        "over_under": 158.5,
         "spread_holder": "UC Santa Barbara Gauchos",
         "bookmaker": "draftkings"
       },
       "value_rating": 1.2,
       "model_vs_market": {
         "spread_edge": 1.2,
-        "total_edge": -2.1
+        "total_edge": -3.1
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -5934,14 +5934,14 @@
       },
       "market": {
         "spread": -11.5,
-        "over_under": 156.5,
+        "over_under": 157.5,
         "spread_holder": "Fresno St Bulldogs",
         "bookmaker": "betmgm"
       },
       "value_rating": 0.2,
       "model_vs_market": {
         "spread_edge": 0.2,
-        "total_edge": -4.1
+        "total_edge": -5.1
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -6111,8 +6111,8 @@
   ],
   "summary": {
     "total_games": 113,
-    "high_confidence": 19,
-    "medium_confidence": 94,
+    "high_confidence": 20,
+    "medium_confidence": 93,
     "low_confidence": 0,
     "avg_confidence": 64.3,
     "value_plays": 26,
