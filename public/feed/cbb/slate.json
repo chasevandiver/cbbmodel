@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-04T22:12:05.526849-05:00",
+ "generated_at": "2026-12-04T23:39:33.132575-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-04",
@@ -1377,7 +1377,7 @@
    "game_id": "401925899",
    "game_id_source": "espn",
    "start_time": "2026-12-05T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
@@ -1436,7 +1436,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 59,
+    "margin_home": 11,
+    "total": 129,
+    "winner": "Norfolk State Spartans",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -2.0
+   },
    "tags": [
     "best_bet",
     "value",

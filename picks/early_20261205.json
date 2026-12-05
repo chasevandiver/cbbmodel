@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:12:05.058320-05:00",
+  "generated_at": "2026-12-04T23:39:32.752485-05:00",
   "date": "20261205",
   "total_games": 113,
   "model_version": "4.1.0",
@@ -48,14 +48,14 @@
       },
       "market": {
         "spread": 1.5,
-        "over_under": 146.5,
+        "over_under": 147.5,
         "spread_holder": "Omaha Mavericks",
         "bookmaker": "fanduel"
       },
       "value_rating": 6.1,
       "model_vs_market": {
         "spread_edge": 6.1,
-        "total_edge": -5.2
+        "total_edge": -6.2
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -102,14 +102,14 @@
       },
       "market": {
         "spread": -17.5,
-        "over_under": 132.5,
+        "over_under": 133.5,
         "spread_holder": "Boston College Eagles",
         "bookmaker": "betmgm"
       },
       "value_rating": 6.0,
       "model_vs_market": {
         "spread_edge": -6.0,
-        "total_edge": 6.2
+        "total_edge": 5.2
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -156,14 +156,14 @@
       },
       "market": {
         "spread": 4.5,
-        "over_under": 153.5,
+        "over_under": 152.5,
         "spread_holder": "USC Trojans",
         "bookmaker": "draftkings"
       },
       "value_rating": 4.9,
       "model_vs_market": {
         "spread_edge": 4.9,
-        "total_edge": 0.8
+        "total_edge": 1.8
       },
       "is_best_bet": true,
       "is_tournament_game": false
@@ -223,60 +223,6 @@
       "is_tournament_game": true
     },
     {
-      "game_id": "401923403",
-      "date": "2026-12-05T21:30Z",
-      "home_team": "Boston University Terriers",
-      "away_team": "New Hampshire Wildcats",
-      "home_abbr": "BU",
-      "away_abbr": "UNH",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "6-3",
-      "away_record": "6-4",
-      "home_location": "Boston University",
-      "away_location": "New Hampshire",
-      "home_rating_team": "Boston University",
-      "away_rating_team": "New Hampshire",
-      "home_adj_em": -6.14,
-      "away_adj_em": -9.07,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Case Gym",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": 5.4,
-      "predicted_total": 133.1,
-      "home_projected_score": 69.2,
-      "away_projected_score": 63.8,
-      "home_win_prob": 68.8,
-      "away_win_prob": 31.2,
-      "confidence": 75.4,
-      "pick": "Boston University Terriers",
-      "pick_abbr": "BU",
-      "is_home_pick": true,
-      "projected_tempo": 68.4,
-      "factors": {
-        "efficiency_margin": 2.0,
-        "home_court": 3.39
-      },
-      "market": {
-        "spread": -9.5,
-        "over_under": 134.5,
-        "spread_holder": "BU -9.5",
-        "bookmaker": "espn"
-      },
-      "value_rating": 4.1,
-      "model_vs_market": {
-        "spread_edge": -4.1,
-        "total_edge": -1.4
-      },
-      "is_best_bet": true,
-      "is_tournament_game": false
-    },
-    {
       "game_id": "401921089",
       "date": "2026-12-05T19:00Z",
       "home_team": "Delaware State Hornets",
@@ -328,6 +274,114 @@
         "total_edge": 0.1
       },
       "is_best_bet": true,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401920881",
+      "date": "2026-12-05T20:00Z",
+      "home_team": "Jacksonville Dolphins",
+      "away_team": "Florida International Panthers",
+      "home_abbr": "JAX",
+      "away_abbr": "FIU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "3-6",
+      "away_record": "5-3",
+      "home_location": "Jacksonville",
+      "away_location": "Florida International",
+      "home_rating_team": "Jacksonville",
+      "away_rating_team": "FIU",
+      "home_adj_em": -8.89,
+      "away_adj_em": -3.18,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Swisher Gymnasium",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": -0.6,
+      "predicted_total": 156.1,
+      "home_projected_score": 77.7,
+      "away_projected_score": 78.3,
+      "home_win_prob": 47.8,
+      "away_win_prob": 52.2,
+      "confidence": 73.5,
+      "pick": "Florida International Panthers",
+      "pick_abbr": "FIU",
+      "is_home_pick": false,
+      "projected_tempo": 70.7,
+      "factors": {
+        "efficiency_margin": -4.04,
+        "home_court": 3.42
+      },
+      "market": {
+        "spread": 4.5,
+        "over_under": 157.5,
+        "spread_holder": "FIU -4.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 3.9,
+      "model_vs_market": {
+        "spread_edge": -3.9,
+        "total_edge": -1.4
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401921724",
+      "date": "2026-12-05T22:00Z",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Stetson Hatters",
+      "home_abbr": "MIA",
+      "away_abbr": "STET",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+      "home_rank": 20,
+      "away_rank": 99,
+      "home_record": "8-2",
+      "away_record": "3-6",
+      "home_location": "Miami",
+      "away_location": "Stetson",
+      "home_rating_team": "Miami FL",
+      "away_rating_team": "Stetson",
+      "home_adj_em": 26.35,
+      "away_adj_em": -10.33,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Watsco Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ACC Network",
+      "predicted_spread": 29.0,
+      "predicted_total": 152.1,
+      "home_projected_score": 90.5,
+      "away_projected_score": 61.5,
+      "home_win_prob": 99.6,
+      "away_win_prob": 0.4,
+      "confidence": 73.0,
+      "pick": "Miami Hurricanes",
+      "pick_abbr": "MIA",
+      "is_home_pick": true,
+      "projected_tempo": 69.6,
+      "factors": {
+        "efficiency_margin": 25.53,
+        "home_court": 3.43
+      },
+      "market": {
+        "spread": -35.5,
+        "over_under": 152.5,
+        "spread_holder": "Miami Hurricanes",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 6.5,
+      "model_vs_market": {
+        "spread_edge": -6.5,
+        "total_edge": -0.4
+      },
+      "is_best_bet": false,
       "is_tournament_game": false
     },
     {
@@ -601,55 +655,55 @@
       "is_tournament_game": true
     },
     {
-      "game_id": "401921724",
-      "date": "2026-12-05T22:00Z",
-      "home_team": "Miami Hurricanes",
-      "away_team": "Stetson Hatters",
-      "home_abbr": "MIA",
-      "away_abbr": "STET",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
-      "home_rank": 20,
+      "game_id": "401923403",
+      "date": "2026-12-05T21:30Z",
+      "home_team": "Boston University Terriers",
+      "away_team": "New Hampshire Wildcats",
+      "home_abbr": "BU",
+      "away_abbr": "UNH",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
+      "home_rank": 99,
       "away_rank": 99,
-      "home_record": "8-2",
-      "away_record": "3-6",
-      "home_location": "Miami",
-      "away_location": "Stetson",
-      "home_rating_team": "Miami FL",
-      "away_rating_team": "Stetson",
-      "home_adj_em": 26.35,
-      "away_adj_em": -10.33,
+      "home_record": "6-3",
+      "away_record": "6-4",
+      "home_location": "Boston University",
+      "away_location": "New Hampshire",
+      "home_rating_team": "Boston University",
+      "away_rating_team": "New Hampshire",
+      "home_adj_em": -6.14,
+      "away_adj_em": -9.07,
       "home_rest_days": null,
       "away_rest_days": null,
-      "venue": "Watsco Center",
+      "venue": "Case Gym",
       "neutral_site": false,
       "conference_game": false,
-      "broadcast": "ACC Network",
-      "predicted_spread": 29.0,
-      "predicted_total": 152.1,
-      "home_projected_score": 90.5,
-      "away_projected_score": 61.5,
-      "home_win_prob": 99.6,
-      "away_win_prob": 0.4,
-      "confidence": 71.2,
-      "pick": "Miami Hurricanes",
-      "pick_abbr": "MIA",
+      "broadcast": "ESPN+",
+      "predicted_spread": 5.4,
+      "predicted_total": 133.1,
+      "home_projected_score": 69.2,
+      "away_projected_score": 63.8,
+      "home_win_prob": 68.8,
+      "away_win_prob": 31.2,
+      "confidence": 71.4,
+      "pick": "Boston University Terriers",
+      "pick_abbr": "BU",
       "is_home_pick": true,
-      "projected_tempo": 69.6,
+      "projected_tempo": 68.4,
       "factors": {
-        "efficiency_margin": 25.53,
-        "home_court": 3.43
+        "efficiency_margin": 2.0,
+        "home_court": 3.39
       },
       "market": {
-        "spread": -34.5,
-        "over_under": 151.5,
-        "spread_holder": "Miami Hurricanes",
-        "bookmaker": "fanduel"
+        "spread": -8.5,
+        "over_under": 134.5,
+        "spread_holder": "BU -8.5",
+        "bookmaker": "espn"
       },
-      "value_rating": 5.5,
+      "value_rating": 3.1,
       "model_vs_market": {
-        "spread_edge": -5.5,
-        "total_edge": 0.6
+        "spread_edge": -3.1,
+        "total_edge": -1.4
       },
       "is_best_bet": true,
       "is_tournament_game": false
@@ -760,6 +814,114 @@
         "total_edge": 3.2
       },
       "is_best_bet": true,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401924899",
+      "date": "2026-12-05T19:15Z",
+      "home_team": "New Mexico Lobos",
+      "away_team": "New Mexico State Aggies",
+      "home_abbr": "UNM",
+      "away_abbr": "NMSU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "5-2",
+      "away_record": "2-6",
+      "home_location": "New Mexico",
+      "away_location": "New Mexico State",
+      "home_rating_team": "New Mexico",
+      "away_rating_team": "New Mexico St.",
+      "home_adj_em": 12.15,
+      "away_adj_em": -3.91,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "The Pit",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "CW",
+      "predicted_spread": 14.8,
+      "predicted_total": 146.7,
+      "home_projected_score": 80.8,
+      "away_projected_score": 65.9,
+      "home_win_prob": 91.1,
+      "away_win_prob": 8.9,
+      "confidence": 70.6,
+      "pick": "New Mexico Lobos",
+      "pick_abbr": "UNM",
+      "is_home_pick": true,
+      "projected_tempo": 68.3,
+      "factors": {
+        "efficiency_margin": 10.97,
+        "home_court": 3.88
+      },
+      "market": {
+        "spread": -19.5,
+        "over_under": 149.5,
+        "spread_holder": "New Mexico Lobos",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 4.7,
+      "model_vs_market": {
+        "spread_edge": -4.7,
+        "total_edge": -2.8
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401922286",
+      "date": "2026-12-05T19:00Z",
+      "home_team": "North Carolina Central Eagles",
+      "away_team": "South Carolina Upstate Spartans",
+      "home_abbr": "NCCU",
+      "away_abbr": "UPST",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "3-6",
+      "away_record": "4-7",
+      "home_location": "North Carolina Central",
+      "away_location": "South Carolina Upstate",
+      "home_rating_team": "North Carolina Central",
+      "away_rating_team": "USC Upstate",
+      "home_adj_em": -18.39,
+      "away_adj_em": -19.67,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "McDougald-McLendon Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "MEAC Network",
+      "predicted_spread": 4.4,
+      "predicted_total": 140.1,
+      "home_projected_score": 72.2,
+      "away_projected_score": 67.8,
+      "home_win_prob": 65.5,
+      "away_win_prob": 34.5,
+      "confidence": 70.5,
+      "pick": "North Carolina Central Eagles",
+      "pick_abbr": "NCCU",
+      "is_home_pick": true,
+      "projected_tempo": 68.1,
+      "factors": {
+        "efficiency_margin": 0.87,
+        "home_court": 3.51
+      },
+      "market": {
+        "spread": -1.5,
+        "over_under": 142.5,
+        "spread_holder": "North Carolina Central Eagles",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 2.9,
+      "model_vs_market": {
+        "spread_edge": 2.9,
+        "total_edge": -2.4
+      },
+      "is_best_bet": false,
       "is_tournament_game": false
     },
     {
@@ -912,70 +1074,16 @@
       },
       "market": {
         "spread": -24.5,
-        "over_under": 144.5,
+        "over_under": 141.5,
         "spread_holder": "LSU Tigers",
         "bookmaker": "fanduel"
       },
       "value_rating": 5.2,
       "model_vs_market": {
         "spread_edge": -5.2,
-        "total_edge": -1.2
+        "total_edge": 1.8
       },
       "is_best_bet": true,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401919051",
-      "date": "2026-12-05T19:00Z",
-      "home_team": "Notre Dame Fighting Irish",
-      "away_team": "TCU Horned Frogs",
-      "home_abbr": "ND",
-      "away_abbr": "TCU",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "8-2",
-      "away_record": "6-2",
-      "home_location": "Notre Dame",
-      "away_location": "TCU",
-      "home_rating_team": "Notre Dame",
-      "away_rating_team": "TCU",
-      "home_adj_em": 15.03,
-      "away_adj_em": 17.46,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Purcell Pavilion",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPNU",
-      "predicted_spread": 1.4,
-      "predicted_total": 156.0,
-      "home_projected_score": 78.7,
-      "away_projected_score": 77.3,
-      "home_win_prob": 55.1,
-      "away_win_prob": 44.9,
-      "confidence": 69.7,
-      "pick": "Notre Dame Fighting Irish",
-      "pick_abbr": "ND",
-      "is_home_pick": true,
-      "projected_tempo": 68.5,
-      "factors": {
-        "efficiency_margin": -1.66,
-        "home_court": 3.08
-      },
-      "market": {
-        "spread": 1.5,
-        "over_under": 151.5,
-        "spread_holder": "TCU Horned Frogs",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 2.9,
-      "model_vs_market": {
-        "spread_edge": 2.9,
-        "total_edge": 4.5
-      },
-      "is_best_bet": false,
       "is_tournament_game": false
     },
     {
@@ -1020,71 +1128,17 @@
       },
       "market": {
         "spread": -10.5,
-        "over_under": 141.5,
+        "over_under": 140.5,
         "spread_holder": "Duquesne Dukes",
         "bookmaker": "draftkings"
       },
       "value_rating": 2.9,
       "model_vs_market": {
         "spread_edge": -2.9,
-        "total_edge": 7.0
+        "total_edge": 8.0
       },
       "is_best_bet": false,
       "is_tournament_game": true
-    },
-    {
-      "game_id": "401920881",
-      "date": "2026-12-05T20:00Z",
-      "home_team": "Jacksonville Dolphins",
-      "away_team": "Florida International Panthers",
-      "home_abbr": "JAX",
-      "away_abbr": "FIU",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "3-6",
-      "away_record": "5-3",
-      "home_location": "Jacksonville",
-      "away_location": "Florida International",
-      "home_rating_team": "Jacksonville",
-      "away_rating_team": "FIU",
-      "home_adj_em": -8.89,
-      "away_adj_em": -3.18,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Swisher Gymnasium",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": -0.6,
-      "predicted_total": 156.1,
-      "home_projected_score": 77.7,
-      "away_projected_score": 78.3,
-      "home_win_prob": 47.8,
-      "away_win_prob": 52.2,
-      "confidence": 69.5,
-      "pick": "Florida International Panthers",
-      "pick_abbr": "FIU",
-      "is_home_pick": false,
-      "projected_tempo": 70.7,
-      "factors": {
-        "efficiency_margin": -4.04,
-        "home_court": 3.42
-      },
-      "market": {
-        "spread": 3.5,
-        "over_under": 157.5,
-        "spread_holder": "FIU -3.5",
-        "bookmaker": "espn"
-      },
-      "value_rating": 2.9,
-      "model_vs_market": {
-        "spread_edge": -2.9,
-        "total_edge": -1.4
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
     },
     {
       "game_id": "401911709",
@@ -1097,7 +1151,7 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
       "home_rank": 99,
       "away_rank": 99,
-      "home_record": "0-8",
+      "home_record": "0-9",
       "away_record": "3-4",
       "home_location": "Florida A&M",
       "away_location": "Tennessee State",
@@ -1344,14 +1398,14 @@
       },
       "market": {
         "spread": 1.5,
-        "over_under": 150.5,
+        "over_under": 149.5,
         "spread_holder": "Charleston Southern Buccaneers",
         "bookmaker": "betmgm"
       },
       "value_rating": 2.3,
       "model_vs_market": {
         "spread_edge": 2.3,
-        "total_edge": -6.0
+        "total_edge": -5.0
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1398,14 +1452,14 @@
       },
       "market": {
         "spread": -17.5,
-        "over_under": 144.5,
+        "over_under": 143.5,
         "spread_holder": "Kentucky Wildcats",
         "bookmaker": "fanduel"
       },
       "value_rating": 3.7,
       "model_vs_market": {
         "spread_edge": -3.7,
-        "total_edge": -1.0
+        "total_edge": -0.0
       },
       "is_best_bet": true,
       "is_tournament_game": false
@@ -1452,14 +1506,14 @@
       },
       "market": {
         "spread": 1.5,
-        "over_under": 140.5,
+        "over_under": 139.5,
         "spread_holder": "Richmond Spiders",
         "bookmaker": "fanduel"
       },
       "value_rating": 2.2,
       "model_vs_market": {
         "spread_edge": 2.2,
-        "total_edge": 6.5
+        "total_edge": 7.5
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1506,14 +1560,14 @@
       },
       "market": {
         "spread": -1.5,
-        "over_under": 143.5,
+        "over_under": 142.5,
         "spread_holder": "Utah Utes",
         "bookmaker": "draftkings"
       },
       "value_rating": 2.6,
       "model_vs_market": {
         "spread_edge": 2.6,
-        "total_edge": -2.0
+        "total_edge": -1.0
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1568,60 +1622,6 @@
       "model_vs_market": {
         "spread_edge": 2.1,
         "total_edge": -3.3
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401911824",
-      "date": "2026-12-05T22:00Z",
-      "home_team": "Tennessee Tech Golden Eagles",
-      "away_team": "Samford Bulldogs",
-      "home_abbr": "TNTC",
-      "away_abbr": "SAM",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "8-2",
-      "away_record": "6-2",
-      "home_location": "Tennessee Tech",
-      "away_location": "Samford",
-      "home_rating_team": "Tennessee Tech",
-      "away_rating_team": "Samford",
-      "home_adj_em": 5.45,
-      "away_adj_em": -3.57,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Hooper Eblen Center",
-      "neutral_site": false,
-      "conference_game": true,
-      "broadcast": "ESPN+",
-      "predicted_spread": 9.9,
-      "predicted_total": 165.3,
-      "home_projected_score": 87.6,
-      "away_projected_score": 77.7,
-      "home_win_prob": 81.6,
-      "away_win_prob": 18.4,
-      "confidence": 67.5,
-      "pick": "Tennessee Tech Golden Eagles",
-      "pick_abbr": "TNTC",
-      "is_home_pick": true,
-      "projected_tempo": 72.1,
-      "factors": {
-        "efficiency_margin": 6.5,
-        "home_court": 3.38
-      },
-      "market": {
-        "spread": -7.5,
-        "over_under": 171.5,
-        "spread_holder": "Tennessee Tech Golden Eagles",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 2.4,
-      "model_vs_market": {
-        "spread_edge": 2.4,
-        "total_edge": -6.2
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1951,114 +1951,6 @@
       "is_tournament_game": false
     },
     {
-      "game_id": "401924899",
-      "date": "2026-12-05T19:15Z",
-      "home_team": "New Mexico Lobos",
-      "away_team": "New Mexico State Aggies",
-      "home_abbr": "UNM",
-      "away_abbr": "NMSU",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "5-2",
-      "away_record": "2-6",
-      "home_location": "New Mexico",
-      "away_location": "New Mexico State",
-      "home_rating_team": "New Mexico",
-      "away_rating_team": "New Mexico St.",
-      "home_adj_em": 12.15,
-      "away_adj_em": -3.91,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "The Pit",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "CW",
-      "predicted_spread": 14.8,
-      "predicted_total": 146.7,
-      "home_projected_score": 80.8,
-      "away_projected_score": 65.9,
-      "home_win_prob": 91.1,
-      "away_win_prob": 8.9,
-      "confidence": 66.6,
-      "pick": "New Mexico Lobos",
-      "pick_abbr": "UNM",
-      "is_home_pick": true,
-      "projected_tempo": 68.3,
-      "factors": {
-        "efficiency_margin": 10.97,
-        "home_court": 3.88
-      },
-      "market": {
-        "spread": -18.5,
-        "over_under": 149.5,
-        "spread_holder": "New Mexico Lobos",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 3.7,
-      "model_vs_market": {
-        "spread_edge": -3.7,
-        "total_edge": -2.8
-      },
-      "is_best_bet": true,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401922286",
-      "date": "2026-12-05T19:00Z",
-      "home_team": "North Carolina Central Eagles",
-      "away_team": "South Carolina Upstate Spartans",
-      "home_abbr": "NCCU",
-      "away_abbr": "UPST",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "3-6",
-      "away_record": "4-7",
-      "home_location": "North Carolina Central",
-      "away_location": "South Carolina Upstate",
-      "home_rating_team": "North Carolina Central",
-      "away_rating_team": "USC Upstate",
-      "home_adj_em": -18.39,
-      "away_adj_em": -19.67,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "McDougald-McLendon Arena",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "MEAC Network",
-      "predicted_spread": 4.4,
-      "predicted_total": 140.1,
-      "home_projected_score": 72.2,
-      "away_projected_score": 67.8,
-      "home_win_prob": 65.5,
-      "away_win_prob": 34.5,
-      "confidence": 66.5,
-      "pick": "North Carolina Central Eagles",
-      "pick_abbr": "NCCU",
-      "is_home_pick": true,
-      "projected_tempo": 68.1,
-      "factors": {
-        "efficiency_margin": 0.87,
-        "home_court": 3.51
-      },
-      "market": {
-        "spread": -2.5,
-        "over_under": 142.5,
-        "spread_holder": "North Carolina Central Eagles",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 1.9,
-      "model_vs_market": {
-        "spread_edge": 1.9,
-        "total_edge": -2.4
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
       "game_id": "401913421",
       "date": "2026-12-05T21:00Z",
       "home_team": "Northern Colorado Bears",
@@ -2154,14 +2046,14 @@
       },
       "market": {
         "spread": -3.5,
-        "over_under": 162.5,
+        "over_under": 161.5,
         "spread_holder": "Southern Utah Thunderbirds",
         "bookmaker": "betmgm"
       },
       "value_rating": 1.8,
       "model_vs_market": {
         "spread_edge": 1.8,
-        "total_edge": -4.9
+        "total_edge": -3.9
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -2316,14 +2208,14 @@
       },
       "market": {
         "spread": 5.5,
-        "over_under": 144.5,
+        "over_under": 145.5,
         "spread_holder": "Wright St Raiders",
         "bookmaker": "draftkings"
       },
       "value_rating": 1.6,
       "model_vs_market": {
         "spread_edge": 1.6,
-        "total_edge": 3.7
+        "total_edge": 2.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -2424,14 +2316,14 @@
       },
       "market": {
         "spread": -10.5,
-        "over_under": 130.5,
+        "over_under": 131.5,
         "spread_holder": "Bellarmine Knights",
         "bookmaker": "betmgm"
       },
       "value_rating": 1.3,
       "model_vs_market": {
         "spread_edge": -1.3,
-        "total_edge": 10.7
+        "total_edge": 9.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -2545,6 +2437,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401925704",
+      "date": "2026-12-05T22:30Z",
+      "home_team": "Houston Cougars",
+      "away_team": "Texas State Bobcats",
+      "home_abbr": "HOU",
+      "away_abbr": "TXST",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+      "home_rank": 1,
+      "away_rank": 99,
+      "home_record": "9-0",
+      "away_record": "11-0",
+      "home_location": "Houston",
+      "away_location": "Texas State",
+      "home_rating_team": "Houston",
+      "away_rating_team": "Texas St.",
+      "home_adj_em": 33.86,
+      "away_adj_em": 12.32,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Fertitta Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN2",
+      "predicted_spread": 18.6,
+      "predicted_total": 146.9,
+      "home_projected_score": 82.8,
+      "away_projected_score": 64.1,
+      "home_win_prob": 95.5,
+      "away_win_prob": 4.5,
+      "confidence": 64.4,
+      "pick": "Houston Cougars",
+      "pick_abbr": "HOU",
+      "is_home_pick": true,
+      "projected_tempo": 65.6,
+      "factors": {
+        "efficiency_margin": 14.14,
+        "home_court": 4.5
+      },
+      "market": {
+        "spread": -22.5,
+        "over_under": 135.5,
+        "spread_holder": "Houston Cougars",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 3.9,
+      "model_vs_market": {
+        "spread_edge": -3.9,
+        "total_edge": 11.4
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401909508",
       "date": "2026-12-05T22:30Z",
       "home_team": "DePaul Blue Demons",
@@ -2586,14 +2532,122 @@
       },
       "market": {
         "spread": -7.5,
-        "over_under": 148.5,
+        "over_under": 147.5,
         "spread_holder": "DePaul Blue Demons",
         "bookmaker": "draftkings"
       },
       "value_rating": 1.6,
       "model_vs_market": {
         "spread_edge": -1.6,
-        "total_edge": 0.3
+        "total_edge": 1.3
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401925712",
+      "date": "2026-12-05T20:00Z",
+      "home_team": "Coastal Carolina Chanticleers",
+      "away_team": "Winthrop Eagles",
+      "home_abbr": "CCU",
+      "away_abbr": "WIN",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "3-6",
+      "away_record": "2-7",
+      "home_location": "Coastal Carolina",
+      "away_location": "Winthrop",
+      "home_rating_team": "Coastal Carolina",
+      "away_rating_team": "Winthrop",
+      "home_adj_em": -8.6,
+      "away_adj_em": -10.83,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "The HTC Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 4.8,
+      "predicted_total": 153.8,
+      "home_projected_score": 79.3,
+      "away_projected_score": 74.5,
+      "home_win_prob": 67.0,
+      "away_win_prob": 33.0,
+      "confidence": 64.3,
+      "pick": "Coastal Carolina Chanticleers",
+      "pick_abbr": "CCU",
+      "is_home_pick": true,
+      "projected_tempo": 71.5,
+      "factors": {
+        "efficiency_margin": 1.59,
+        "home_court": 3.24
+      },
+      "market": {
+        "spread": -3.5,
+        "over_under": 157.5,
+        "spread_holder": "Coastal Carolina Chanticleers",
+        "bookmaker": "betmgm"
+      },
+      "value_rating": 1.3,
+      "model_vs_market": {
+        "spread_edge": 1.3,
+        "total_edge": -3.7
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401909700",
+      "date": "2026-12-05T17:00Z",
+      "home_team": "Florida State Seminoles",
+      "away_team": "Dayton Flyers",
+      "home_abbr": "FSU",
+      "away_abbr": "DAY",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-2",
+      "away_record": "5-4",
+      "home_location": "Florida State",
+      "away_location": "Dayton",
+      "home_rating_team": "Florida St.",
+      "away_rating_team": "Dayton",
+      "home_adj_em": 15.26,
+      "away_adj_em": 6.88,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Donald L. Tucker Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "CW",
+      "predicted_spread": 9.2,
+      "predicted_total": 150.8,
+      "home_projected_score": 80.0,
+      "away_projected_score": 70.8,
+      "home_win_prob": 79.9,
+      "away_win_prob": 20.1,
+      "confidence": 64.1,
+      "pick": "Florida State Seminoles",
+      "pick_abbr": "FSU",
+      "is_home_pick": true,
+      "projected_tempo": 69.9,
+      "factors": {
+        "efficiency_margin": 5.86,
+        "home_court": 3.36
+      },
+      "market": {
+        "spread": -10.5,
+        "over_under": 152.5,
+        "spread_holder": "Florida St Seminoles",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 1.3,
+      "model_vs_market": {
+        "spread_edge": -1.3,
+        "total_edge": -1.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -2640,14 +2694,14 @@
       },
       "market": {
         "spread": -13.5,
-        "over_under": 154.5,
+        "over_under": 153.5,
         "spread_holder": "Lamar Cardinals",
         "bookmaker": "betmgm"
       },
       "value_rating": 3.0,
       "model_vs_market": {
         "spread_edge": -3.0,
-        "total_edge": -2.8
+        "total_edge": -1.8
       },
       "is_best_bet": true,
       "is_tournament_game": false
@@ -2802,14 +2856,68 @@
       },
       "market": {
         "spread": 3.5,
-        "over_under": 144.5,
+        "over_under": 145.5,
         "spread_holder": "Presbyterian Blue Hose",
         "bookmaker": "betmgm"
       },
       "value_rating": 1.4,
       "model_vs_market": {
         "spread_edge": -1.4,
-        "total_edge": 6.8
+        "total_edge": 5.8
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401911824",
+      "date": "2026-12-05T22:00Z",
+      "home_team": "Tennessee Tech Golden Eagles",
+      "away_team": "Samford Bulldogs",
+      "home_abbr": "TNTC",
+      "away_abbr": "SAM",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-2",
+      "away_record": "6-2",
+      "home_location": "Tennessee Tech",
+      "away_location": "Samford",
+      "home_rating_team": "Tennessee Tech",
+      "away_rating_team": "Samford",
+      "home_adj_em": 5.45,
+      "away_adj_em": -3.57,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Hooper Eblen Center",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": 9.9,
+      "predicted_total": 165.3,
+      "home_projected_score": 87.6,
+      "away_projected_score": 77.7,
+      "home_win_prob": 81.6,
+      "away_win_prob": 18.4,
+      "confidence": 63.5,
+      "pick": "Tennessee Tech Golden Eagles",
+      "pick_abbr": "TNTC",
+      "is_home_pick": true,
+      "projected_tempo": 72.1,
+      "factors": {
+        "efficiency_margin": 6.5,
+        "home_court": 3.38
+      },
+      "market": {
+        "spread": -8.5,
+        "over_under": 171.5,
+        "spread_holder": "Tennessee Tech Golden Eagles",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 1.4,
+      "model_vs_market": {
+        "spread_edge": 1.4,
+        "total_edge": -6.2
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -3247,60 +3355,6 @@
       "is_tournament_game": false
     },
     {
-      "game_id": "401913424",
-      "date": "2026-12-06T01:00Z",
-      "home_team": "Northern Arizona Lumberjacks",
-      "away_team": "Montana State Bobcats",
-      "home_abbr": "NAU",
-      "away_abbr": "MTST",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "2-6",
-      "away_record": "4-4",
-      "home_location": "Northern Arizona",
-      "away_location": "Montana State",
-      "home_rating_team": "Northern Arizona",
-      "away_rating_team": "Montana St.",
-      "home_adj_em": -9.92,
-      "away_adj_em": 6.51,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Rolle Activity Center",
-      "neutral_site": false,
-      "conference_game": true,
-      "broadcast": "ESPN+",
-      "predicted_spread": -7.3,
-      "predicted_total": 148.1,
-      "home_projected_score": 70.4,
-      "away_projected_score": 77.7,
-      "home_win_prob": 25.3,
-      "away_win_prob": 74.7,
-      "confidence": 62.7,
-      "pick": "Montana State Bobcats",
-      "pick_abbr": "MTST",
-      "is_home_pick": false,
-      "projected_tempo": 65.5,
-      "factors": {
-        "efficiency_margin": -10.77,
-        "home_court": 3.44
-      },
-      "market": {
-        "spread": 8.5,
-        "over_under": 142.5,
-        "spread_holder": "Montana St Bobcats",
-        "bookmaker": "draftkings"
-      },
-      "value_rating": 1.2,
-      "model_vs_market": {
-        "spread_edge": -1.2,
-        "total_edge": 5.6
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
       "game_id": "401919035",
       "date": "2026-12-06T00:00Z",
       "home_team": "Wichita State Shockers",
@@ -3450,14 +3504,14 @@
       },
       "market": {
         "spread": -6.5,
-        "over_under": 141.5,
+        "over_under": 142.5,
         "spread_holder": "Belmont Bruins",
         "bookmaker": "draftkings"
       },
       "value_rating": 0.8,
       "model_vs_market": {
         "spread_edge": -0.8,
-        "total_edge": 1.1
+        "total_edge": 0.1
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -3990,14 +4044,14 @@
       },
       "market": {
         "spread": -5.5,
-        "over_under": 145.5,
+        "over_under": 143.5,
         "spread_holder": "South Alabama Jaguars",
         "bookmaker": "draftkings"
       },
       "value_rating": 0.8,
       "model_vs_market": {
         "spread_edge": -0.8,
-        "total_edge": 3.5
+        "total_edge": 5.5
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -4392,7 +4446,7 @@
       "home_rank": 99,
       "away_rank": 99,
       "home_record": "3-5",
-      "away_record": "2-8",
+      "away_record": "3-8",
       "home_location": "Campbell",
       "away_location": "Norfolk State",
       "home_rating_team": "Campbell",
@@ -4543,114 +4597,6 @@
       "is_tournament_game": false
     },
     {
-      "game_id": "401925704",
-      "date": "2026-12-05T22:30Z",
-      "home_team": "Houston Cougars",
-      "away_team": "Texas State Bobcats",
-      "home_abbr": "HOU",
-      "away_abbr": "TXST",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-      "home_rank": 1,
-      "away_rank": 99,
-      "home_record": "9-0",
-      "away_record": "11-0",
-      "home_location": "Houston",
-      "away_location": "Texas State",
-      "home_rating_team": "Houston",
-      "away_rating_team": "Texas St.",
-      "home_adj_em": 33.86,
-      "away_adj_em": 12.32,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Fertitta Center",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN2",
-      "predicted_spread": 18.6,
-      "predicted_total": 146.9,
-      "home_projected_score": 82.8,
-      "away_projected_score": 64.1,
-      "home_win_prob": 95.5,
-      "away_win_prob": 4.5,
-      "confidence": 60.4,
-      "pick": "Houston Cougars",
-      "pick_abbr": "HOU",
-      "is_home_pick": true,
-      "projected_tempo": 65.6,
-      "factors": {
-        "efficiency_margin": 14.14,
-        "home_court": 4.5
-      },
-      "market": {
-        "spread": -21.5,
-        "over_under": 137.5,
-        "spread_holder": "Houston Cougars",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 2.9,
-      "model_vs_market": {
-        "spread_edge": -2.9,
-        "total_edge": 9.4
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401925712",
-      "date": "2026-12-05T20:00Z",
-      "home_team": "Coastal Carolina Chanticleers",
-      "away_team": "Winthrop Eagles",
-      "home_abbr": "CCU",
-      "away_abbr": "WIN",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "3-6",
-      "away_record": "2-7",
-      "home_location": "Coastal Carolina",
-      "away_location": "Winthrop",
-      "home_rating_team": "Coastal Carolina",
-      "away_rating_team": "Winthrop",
-      "home_adj_em": -8.6,
-      "away_adj_em": -10.83,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "The HTC Center",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": 4.8,
-      "predicted_total": 153.8,
-      "home_projected_score": 79.3,
-      "away_projected_score": 74.5,
-      "home_win_prob": 67.0,
-      "away_win_prob": 33.0,
-      "confidence": 60.3,
-      "pick": "Coastal Carolina Chanticleers",
-      "pick_abbr": "CCU",
-      "is_home_pick": true,
-      "projected_tempo": 71.5,
-      "factors": {
-        "efficiency_margin": 1.59,
-        "home_court": 3.24
-      },
-      "market": {
-        "spread": -4.5,
-        "over_under": 156.5,
-        "spread_holder": "Coastal Carolina Chanticleers",
-        "bookmaker": "betmgm"
-      },
-      "value_rating": 0.3,
-      "model_vs_market": {
-        "spread_edge": 0.3,
-        "total_edge": -2.7
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
       "game_id": "401929290",
       "date": "2026-12-06T01:30Z",
       "home_team": "Howard Bison",
@@ -4754,60 +4700,6 @@
       "model_vs_market": {
         "spread_edge": -0.3,
         "total_edge": -2.0
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401909700",
-      "date": "2026-12-05T17:00Z",
-      "home_team": "Florida State Seminoles",
-      "away_team": "Dayton Flyers",
-      "home_abbr": "FSU",
-      "away_abbr": "DAY",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "7-2",
-      "away_record": "5-4",
-      "home_location": "Florida State",
-      "away_location": "Dayton",
-      "home_rating_team": "Florida St.",
-      "away_rating_team": "Dayton",
-      "home_adj_em": 15.26,
-      "away_adj_em": 6.88,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Donald L. Tucker Center",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "CW",
-      "predicted_spread": 9.2,
-      "predicted_total": 150.8,
-      "home_projected_score": 80.0,
-      "away_projected_score": 70.8,
-      "home_win_prob": 79.9,
-      "away_win_prob": 20.1,
-      "confidence": 60.1,
-      "pick": "Florida State Seminoles",
-      "pick_abbr": "FSU",
-      "is_home_pick": true,
-      "projected_tempo": 69.9,
-      "factors": {
-        "efficiency_margin": 5.86,
-        "home_court": 3.36
-      },
-      "market": {
-        "spread": -9.5,
-        "over_under": 153.5,
-        "spread_holder": "Florida St Seminoles",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 0.3,
-      "model_vs_market": {
-        "spread_edge": -0.3,
-        "total_edge": -2.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -5024,60 +4916,6 @@
       "model_vs_market": {
         "spread_edge": 0.4,
         "total_edge": 0.3
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401919811",
-      "date": "2026-12-05T19:00Z",
-      "home_team": "George Washington Revolutionaries",
-      "away_team": "Long Island University Sharks",
-      "home_abbr": "GW",
-      "away_abbr": "LIU",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "7-2",
-      "away_record": "1-8",
-      "home_location": "George Washington",
-      "away_location": "Long Island University",
-      "home_rating_team": "George Washington",
-      "away_rating_team": "LIU",
-      "home_adj_em": 11.92,
-      "away_adj_em": -9.83,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Charles E. Smith Center",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "ESPN+",
-      "predicted_spread": 18.9,
-      "predicted_total": 143.4,
-      "home_projected_score": 81.1,
-      "away_projected_score": 62.3,
-      "home_win_prob": 95.7,
-      "away_win_prob": 4.3,
-      "confidence": 59.6,
-      "pick": "George Washington Revolutionaries",
-      "pick_abbr": "GW",
-      "is_home_pick": true,
-      "projected_tempo": 70.2,
-      "factors": {
-        "efficiency_margin": 15.27,
-        "home_court": 3.58
-      },
-      "market": {
-        "spread": -21.5,
-        "over_under": 148.5,
-        "spread_holder": "GW -21.5",
-        "bookmaker": "espn"
-      },
-      "value_rating": 2.6,
-      "model_vs_market": {
-        "spread_edge": -2.6,
-        "total_edge": -5.1
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -5461,6 +5299,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401913424",
+      "date": "2026-12-06T01:00Z",
+      "home_team": "Northern Arizona Lumberjacks",
+      "away_team": "Montana State Bobcats",
+      "home_abbr": "NAU",
+      "away_abbr": "MTST",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "2-6",
+      "away_record": "4-4",
+      "home_location": "Northern Arizona",
+      "away_location": "Montana State",
+      "home_rating_team": "Northern Arizona",
+      "away_rating_team": "Montana St.",
+      "home_adj_em": -9.92,
+      "away_adj_em": 6.51,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Rolle Activity Center",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": -7.3,
+      "predicted_total": 148.1,
+      "home_projected_score": 70.4,
+      "away_projected_score": 77.7,
+      "home_win_prob": 25.3,
+      "away_win_prob": 74.7,
+      "confidence": 58.7,
+      "pick": "Montana State Bobcats",
+      "pick_abbr": "MTST",
+      "is_home_pick": false,
+      "projected_tempo": 65.5,
+      "factors": {
+        "efficiency_margin": -10.77,
+        "home_court": 3.44
+      },
+      "market": {
+        "spread": 7.5,
+        "over_under": 142.5,
+        "spread_holder": "Montana St Bobcats",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 0.2,
+      "model_vs_market": {
+        "spread_edge": -0.2,
+        "total_edge": 5.6
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401917382",
       "date": "2026-12-05T21:00Z",
       "home_team": "Utah Valley Wolverines",
@@ -5556,14 +5448,14 @@
       },
       "market": {
         "spread": -1.5,
-        "over_under": 155.5,
+        "over_under": 156.5,
         "spread_holder": "Austin Peay Governors",
         "bookmaker": "fanduel"
       },
       "value_rating": 0.2,
       "model_vs_market": {
         "spread_edge": 0.2,
-        "total_edge": -11.4
+        "total_edge": -12.4
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -5621,6 +5513,60 @@
       },
       "is_best_bet": false,
       "is_tournament_game": true
+    },
+    {
+      "game_id": "401919051",
+      "date": "2026-12-05T19:00Z",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "TCU Horned Frogs",
+      "home_abbr": "ND",
+      "away_abbr": "TCU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-2",
+      "away_record": "6-2",
+      "home_location": "Notre Dame",
+      "away_location": "TCU",
+      "home_rating_team": "Notre Dame",
+      "away_rating_team": "TCU",
+      "home_adj_em": 15.03,
+      "away_adj_em": 17.46,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Purcell Pavilion",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPNU",
+      "predicted_spread": 1.4,
+      "predicted_total": 156.0,
+      "home_projected_score": 78.7,
+      "away_projected_score": 77.3,
+      "home_win_prob": 55.1,
+      "away_win_prob": 44.9,
+      "confidence": 58.3,
+      "pick": "Notre Dame Fighting Irish",
+      "pick_abbr": "ND",
+      "is_home_pick": true,
+      "projected_tempo": 68.5,
+      "factors": {
+        "efficiency_margin": -1.66,
+        "home_court": 3.08
+      },
+      "market": {
+        "spread": -1.5,
+        "over_under": 151.5,
+        "spread_holder": "Notre Dame Fighting Irish",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 0.1,
+      "model_vs_market": {
+        "spread_edge": -0.1,
+        "total_edge": 4.5
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
     },
     {
       "game_id": "401919739",
@@ -5893,6 +5839,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401919811",
+      "date": "2026-12-05T19:00Z",
+      "home_team": "George Washington Revolutionaries",
+      "away_team": "Long Island University Sharks",
+      "home_abbr": "GW",
+      "away_abbr": "LIU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-2",
+      "away_record": "1-8",
+      "home_location": "George Washington",
+      "away_location": "Long Island University",
+      "home_rating_team": "George Washington",
+      "away_rating_team": "LIU",
+      "home_adj_em": 11.92,
+      "away_adj_em": -9.83,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Charles E. Smith Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 18.9,
+      "predicted_total": 143.4,
+      "home_projected_score": 81.1,
+      "away_projected_score": 62.3,
+      "home_win_prob": 95.7,
+      "away_win_prob": 4.3,
+      "confidence": 55.6,
+      "pick": "George Washington Revolutionaries",
+      "pick_abbr": "GW",
+      "is_home_pick": true,
+      "projected_tempo": 70.2,
+      "factors": {
+        "efficiency_margin": 15.27,
+        "home_court": 3.58
+      },
+      "market": {
+        "spread": -20.5,
+        "over_under": 149.5,
+        "spread_holder": "GW -20.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.6,
+      "model_vs_market": {
+        "spread_edge": -1.6,
+        "total_edge": -6.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401928362",
       "date": "2026-12-05T19:30Z",
       "home_team": "Fresno State Bulldogs",
@@ -6111,12 +6111,12 @@
   ],
   "summary": {
     "total_games": 113,
-    "high_confidence": 16,
-    "medium_confidence": 97,
+    "high_confidence": 19,
+    "medium_confidence": 94,
     "low_confidence": 0,
-    "avg_confidence": 64.3,
-    "value_plays": 23,
-    "best_bets": 20,
+    "avg_confidence": 64.2,
+    "value_plays": 25,
+    "best_bets": 21,
     "with_market_line": 113,
     "tournament_games": 9
   },
