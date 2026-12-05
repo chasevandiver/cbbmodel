@@ -140445,26 +140445,244 @@
       "ou_result": "O",
       "model_ou_call": "U",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401911314",
+      "date": "2026-12-04T23:00Z",
+      "home_team": "Bryant Bulldogs",
+      "away_team": "Brown Bears",
+      "home_abbr": "BRY",
+      "away_abbr": "BRWN",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "5-5",
+      "away_record": "3-7",
+      "home_location": "Bryant",
+      "away_location": "Brown",
+      "home_rating_team": "Bryant",
+      "away_rating_team": "Brown",
+      "home_adj_em": -11.44,
+      "away_adj_em": -9.58,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Chace Athletic Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 2.6,
+      "predicted_total": 134.4,
+      "home_projected_score": 68.5,
+      "away_projected_score": 65.9,
+      "home_win_prob": 59.2,
+      "away_win_prob": 40.8,
+      "confidence": 60.3,
+      "pick": "Bryant Bulldogs",
+      "pick_abbr": "BRY",
+      "is_home_pick": true,
+      "projected_tempo": 66.7,
+      "factors": {
+        "efficiency_margin": -1.24,
+        "home_court": 3.8
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 137.5,
+        "spread_holder": "Bryant Bulldogs",
+        "bookmaker": "betmgm"
+      },
+      "value_rating": 0.1,
+      "model_vs_market": {
+        "spread_edge": 0.1,
+        "total_edge": -3.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -1.5,
+        "over_under": 137.5,
+        "spread_holder": "Bryant Bulldogs",
+        "bookmaker": "betmgm",
+        "captured_at": "2026-12-04T17:50:24.314393-05:00"
+      },
+      "graded": true,
+      "bet_side": "none",
+      "cover_line": 2.5,
+      "clv": null,
+      "actual_home_score": 64,
+      "actual_away_score": 67,
+      "actual_margin": -3,
+      "actual_total": 131,
+      "actual_winner": "Brown Bears",
+      "model_correct_winner": false,
+      "ats_result": null,
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401911708",
+      "date": "2026-12-04T23:00Z",
+      "home_team": "Tennessee State Tigers",
+      "away_team": "Grambling Tigers",
+      "home_abbr": "TNST",
+      "away_abbr": "GRAM",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "2-4",
+      "away_record": "4-4",
+      "home_location": "Tennessee State",
+      "away_location": "Grambling",
+      "home_rating_team": "Tennessee St.",
+      "away_rating_team": "Grambling St.",
+      "home_adj_em": -2.56,
+      "away_adj_em": -10.55,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "CareFirst Arena",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "ESPNU",
+      "predicted_spread": 5.6,
+      "predicted_total": 146.8,
+      "home_projected_score": 76.2,
+      "away_projected_score": 70.6,
+      "home_win_prob": 69.6,
+      "away_win_prob": 30.4,
+      "confidence": 63.4,
+      "pick": "Tennessee State Tigers",
+      "pick_abbr": "TNST",
+      "is_home_pick": true,
+      "projected_tempo": 70.6,
+      "factors": {
+        "efficiency_margin": 5.64,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": -7.5,
+        "over_under": 153.5,
+        "spread_holder": "TNST -7.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.9,
+      "model_vs_market": {
+        "spread_edge": -1.9,
+        "total_edge": -6.7
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 7.5,
+      "clv": null,
+      "actual_home_score": 64,
+      "actual_away_score": 56,
+      "actual_margin": 8,
+      "actual_total": 120,
+      "actual_winner": "Tennessee State Tigers",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401924706",
+      "date": "2026-12-04T23:00Z",
+      "home_team": "New Haven Chargers",
+      "away_team": "Columbia Lions",
+      "home_abbr": "NHVN",
+      "away_abbr": "COLU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "5-4",
+      "away_record": "6-3",
+      "home_location": "New Haven",
+      "away_location": "Columbia",
+      "home_rating_team": "New Haven",
+      "away_rating_team": "Columbia",
+      "home_adj_em": -14.76,
+      "away_adj_em": -1.13,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Jeffery P. Hazell Athletics Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "NEC Front Row",
+      "predicted_spread": -5.9,
+      "predicted_total": 132.1,
+      "home_projected_score": 63.1,
+      "away_projected_score": 69.0,
+      "home_win_prob": 29.7,
+      "away_win_prob": 70.3,
+      "confidence": 69.5,
+      "pick": "Columbia Lions",
+      "pick_abbr": "COLU",
+      "is_home_pick": false,
+      "projected_tempo": 65.8,
+      "factors": {
+        "efficiency_margin": -8.97,
+        "home_court": 3.1
+      },
+      "market": {
+        "spread": 8.5,
+        "over_under": 130.5,
+        "spread_holder": "Columbia Lions",
+        "bookmaker": "betmgm"
+      },
+      "value_rating": 2.6,
+      "model_vs_market": {
+        "spread_edge": -2.6,
+        "total_edge": 1.6
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": 8.5,
+        "over_under": 130.5,
+        "spread_holder": "Columbia Lions",
+        "bookmaker": "betmgm",
+        "captured_at": "2026-12-04T17:50:24.314393-05:00"
+      },
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -8.5,
+      "clv": 0.0,
+      "actual_home_score": 64,
+      "actual_away_score": 79,
+      "actual_margin": -15,
+      "actual_total": 143,
+      "actual_winner": "Columbia Lions",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1272,
-      "model_mae": 9.78,
-      "market_mae": 9.58,
-      "intercept": -0.79,
+      "n": 1275,
+      "model_mae": 9.77,
+      "market_mae": 9.57,
+      "intercept": -0.81,
       "model_weight": 0.161,
-      "market_weight": 0.862,
+      "market_weight": 0.863,
       "ats_by_edge": {
         "0-2": {
           "w": 246,
-          "l": 182,
-          "pct": 57.5
+          "l": 183,
+          "pct": 57.3
         },
         "2-4": {
           "w": 187,
-          "l": 165,
-          "pct": 53.1
+          "l": 166,
+          "pct": 53.0
         },
         "4-7": {
           "w": 115,
@@ -140479,9 +140697,9 @@
       }
     },
     "clv": {
-      "n": 669,
+      "n": 670,
       "avg": 0.25,
-      "beat_close_pct": 35.0,
+      "beat_close_pct": 34.9,
       "beat_or_matched_pct": 78.2
     },
     "clv_by_confidence": {
@@ -140492,7 +140710,7 @@
         "beat_or_matched_pct": 85.9
       },
       "medium": {
-        "n": 598,
+        "n": 599,
         "avg": 0.24,
         "beat_close_pct": 34.6,
         "beat_or_matched_pct": 77.3
@@ -140501,26 +140719,26 @@
         "n": 0
       }
     },
-    "total_graded": 1292,
-    "ats_graded": 1076,
+    "total_graded": 1295,
+    "ats_graded": 1078,
     "ats": {
       "w": 594,
-      "l": 482,
+      "l": 484,
       "p": 0,
-      "pct": 55.2
+      "pct": 55.1
     },
     "su": {
-      "correct": 963,
-      "total": 1292,
+      "correct": 965,
+      "total": 1295,
       "pct": 74.5
     },
     "ou": {
-      "over": 622,
-      "under": 650,
+      "over": 623,
+      "under": 652,
       "push": 0,
-      "model_correct": 634,
-      "model_gradeable": 1272,
-      "model_pct": 49.8
+      "model_correct": 637,
+      "model_gradeable": 1275,
+      "model_pct": 50.0
     },
     "by_confidence": {
       "high": {
@@ -140531,9 +140749,9 @@
       },
       "medium": {
         "w": 530,
-        "l": 428,
+        "l": 430,
         "p": 0,
-        "pct": 55.3
+        "pct": 55.2
       },
       "low": {
         "w": 0,
@@ -140558,22 +140776,22 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 1980,
-        "model_mae": 10.18,
-        "market_mae": 9.35,
-        "intercept": -0.21,
+        "n": 1983,
+        "model_mae": 10.17,
+        "market_mae": 9.34,
+        "intercept": -0.22,
         "model_weight": 0.005,
         "market_weight": 0.971,
         "ats_by_edge": {
           "0-2": {
             "w": 360,
-            "l": 304,
-            "pct": 54.2
+            "l": 305,
+            "pct": 54.1
           },
           "2-4": {
             "w": 282,
-            "l": 245,
-            "pct": 53.5
+            "l": 246,
+            "pct": 53.4
           },
           "4-7": {
             "w": 153,
@@ -140588,9 +140806,9 @@
         }
       },
       "clv": {
-        "n": 669,
+        "n": 670,
         "avg": 0.25,
-        "beat_close_pct": 35.0,
+        "beat_close_pct": 34.9,
         "beat_or_matched_pct": 78.2
       },
       "clv_by_confidence": {
@@ -140601,7 +140819,7 @@
           "beat_or_matched_pct": 85.9
         },
         "medium": {
-          "n": 598,
+          "n": 599,
           "avg": 0.24,
           "beat_close_pct": 34.6,
           "beat_or_matched_pct": 77.3
@@ -140610,25 +140828,25 @@
           "n": 0
         }
       },
-      "total_graded": 2010,
-      "ats_graded": 1682,
+      "total_graded": 2013,
+      "ats_graded": 1684,
       "ats": {
         "w": 902,
-        "l": 780,
+        "l": 782,
         "p": 0,
         "pct": 53.6
       },
       "su": {
-        "correct": 1431,
-        "total": 2010,
+        "correct": 1433,
+        "total": 2013,
         "pct": 71.2
       },
       "ou": {
-        "over": 972,
-        "under": 1008,
+        "over": 973,
+        "under": 1010,
         "push": 0,
-        "model_correct": 991,
-        "model_gradeable": 1980,
+        "model_correct": 994,
+        "model_gradeable": 1983,
         "model_pct": 50.1
       },
       "by_confidence": {
@@ -140640,7 +140858,7 @@
         },
         "medium": {
           "w": 697,
-          "l": 574,
+          "l": 576,
           "p": 0,
           "pct": 54.8
         },
@@ -140665,5 +140883,5 @@
       }
     }
   },
-  "generated_at": "2026-12-04T16:59:00.420352-05:00"
+  "generated_at": "2026-12-04T20:19:52.983238-05:00"
 }
