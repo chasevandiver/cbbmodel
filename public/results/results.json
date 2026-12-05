@@ -141706,16 +141706,91 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401917557",
+      "date": "2026-12-05T03:00Z",
+      "home_team": "Loyola Marymount Lions",
+      "away_team": "Hawai'i Rainbow Warriors",
+      "home_abbr": "LMU",
+      "away_abbr": "HAW",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "5-4",
+      "away_record": "4-3",
+      "home_location": "Loyola Marymount",
+      "away_location": "Hawai'i",
+      "home_rating_team": "Loyola Marymount",
+      "away_rating_team": "Hawaii",
+      "home_adj_em": 1.23,
+      "away_adj_em": -1.64,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Gersten Pavilion",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 5.5,
+      "predicted_total": 147.3,
+      "home_projected_score": 76.4,
+      "away_projected_score": 70.9,
+      "home_win_prob": 69.3,
+      "away_win_prob": 30.7,
+      "confidence": 69.2,
+      "pick": "Loyola Marymount Lions",
+      "pick_abbr": "LMU",
+      "is_home_pick": true,
+      "projected_tempo": 68.6,
+      "factors": {
+        "efficiency_margin": 1.97,
+        "home_court": 3.57
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 144.5,
+        "spread_holder": "Loyola Marymount Lions",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 3.0,
+      "model_vs_market": {
+        "spread_edge": 3.0,
+        "total_edge": 2.8
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -2.5,
+        "over_under": 144.5,
+        "spread_holder": "Loyola Marymount Lions",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-04T21:19:29.625905-05:00"
+      },
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": 2.5,
+      "clv": 0.0,
+      "actual_home_score": 56,
+      "actual_away_score": 61,
+      "actual_margin": -5,
+      "actual_total": 117,
+      "actual_winner": "Hawai'i Rainbow Warriors",
+      "model_correct_winner": false,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "O",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1289,
+      "n": 1290,
       "model_mae": 9.76,
-      "market_mae": 9.55,
+      "market_mae": 9.54,
       "intercept": -0.76,
-      "model_weight": 0.158,
-      "market_weight": 0.864,
+      "model_weight": 0.156,
+      "market_weight": 0.866,
       "ats_by_edge": {
         "0-2": {
           "w": 250,
@@ -141724,8 +141799,8 @@
         },
         "2-4": {
           "w": 187,
-          "l": 168,
-          "pct": 52.7
+          "l": 169,
+          "pct": 52.5
         },
         "4-7": {
           "w": 116,
@@ -141740,9 +141815,9 @@
       }
     },
     "clv": {
-      "n": 680,
+      "n": 681,
       "avg": 0.24,
-      "beat_close_pct": 34.6,
+      "beat_close_pct": 34.5,
       "beat_or_matched_pct": 78.1
     },
     "clv_by_confidence": {
@@ -141753,7 +141828,7 @@
         "beat_or_matched_pct": 83.8
       },
       "medium": {
-        "n": 606,
+        "n": 607,
         "avg": 0.24,
         "beat_close_pct": 34.3,
         "beat_or_matched_pct": 77.4
@@ -141762,25 +141837,25 @@
         "n": 0
       }
     },
-    "total_graded": 1309,
-    "ats_graded": 1088,
+    "total_graded": 1310,
+    "ats_graded": 1089,
     "ats": {
       "w": 599,
-      "l": 489,
+      "l": 490,
       "p": 0,
-      "pct": 55.1
+      "pct": 55.0
     },
     "su": {
       "correct": 976,
-      "total": 1309,
-      "pct": 74.6
+      "total": 1310,
+      "pct": 74.5
     },
     "ou": {
       "over": 627,
-      "under": 662,
+      "under": 663,
       "push": 0,
       "model_correct": 645,
-      "model_gradeable": 1289,
+      "model_gradeable": 1290,
       "model_pct": 50.0
     },
     "by_confidence": {
@@ -141792,7 +141867,7 @@
       },
       "medium": {
         "w": 534,
-        "l": 433,
+        "l": 434,
         "p": 0,
         "pct": 55.2
       },
@@ -141805,25 +141880,25 @@
     },
     "value_plays": {
       "w": 240,
-      "l": 196,
+      "l": 197,
       "p": 0,
-      "pct": 55.0
+      "pct": 54.9
     },
     "best_bets": {
       "w": 152,
-      "l": 131,
+      "l": 132,
       "p": 0,
-      "pct": 53.7
+      "pct": 53.5
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 1997,
+        "n": 1998,
         "model_mae": 10.16,
-        "market_mae": 9.33,
-        "intercept": -0.19,
-        "model_weight": 0.005,
+        "market_mae": 9.32,
+        "intercept": -0.2,
+        "model_weight": 0.004,
         "market_weight": 0.972,
         "ats_by_edge": {
           "0-2": {
@@ -141833,8 +141908,8 @@
           },
           "2-4": {
             "w": 282,
-            "l": 248,
-            "pct": 53.2
+            "l": 249,
+            "pct": 53.1
           },
           "4-7": {
             "w": 154,
@@ -141849,9 +141924,9 @@
         }
       },
       "clv": {
-        "n": 680,
+        "n": 681,
         "avg": 0.24,
-        "beat_close_pct": 34.6,
+        "beat_close_pct": 34.5,
         "beat_or_matched_pct": 78.1
       },
       "clv_by_confidence": {
@@ -141862,7 +141937,7 @@
           "beat_or_matched_pct": 83.8
         },
         "medium": {
-          "n": 606,
+          "n": 607,
           "avg": 0.24,
           "beat_close_pct": 34.3,
           "beat_or_matched_pct": 77.4
@@ -141871,25 +141946,25 @@
           "n": 0
         }
       },
-      "total_graded": 2027,
-      "ats_graded": 1694,
+      "total_graded": 2028,
+      "ats_graded": 1695,
       "ats": {
         "w": 907,
-        "l": 787,
+        "l": 788,
         "p": 0,
         "pct": 53.5
       },
       "su": {
         "correct": 1444,
-        "total": 2027,
+        "total": 2028,
         "pct": 71.2
       },
       "ou": {
         "over": 977,
-        "under": 1020,
+        "under": 1021,
         "push": 0,
         "model_correct": 1002,
-        "model_gradeable": 1997,
+        "model_gradeable": 1998,
         "model_pct": 50.2
       },
       "by_confidence": {
@@ -141901,9 +141976,9 @@
         },
         "medium": {
           "w": 701,
-          "l": 579,
+          "l": 580,
           "p": 0,
-          "pct": 54.8
+          "pct": 54.7
         },
         "low": {
           "w": 41,
@@ -141914,17 +141989,17 @@
       },
       "value_plays": {
         "w": 385,
-        "l": 326,
+        "l": 327,
         "p": 0,
         "pct": 54.1
       },
       "best_bets": {
         "w": 189,
-        "l": 162,
+        "l": 163,
         "p": 0,
-        "pct": 53.8
+        "pct": 53.7
       }
     }
   },
-  "generated_at": "2026-12-04T23:39:32.962498-05:00"
+  "generated_at": "2026-12-05T03:23:08.988912-05:00"
 }
