@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-05T21:51:36.515898-05:00",
+ "generated_at": "2026-12-05T23:12:09.151650-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -116630,7 +116630,7 @@
    "game_id": "401929280",
    "game_id_source": "espn",
    "start_time": "2026-12-06T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
@@ -116689,7 +116689,19 @@
     "side": "home",
     "cover_line": -9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 74,
+    "margin_home": -6,
+    "total": 142,
+    "winner": "Villanova Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "tournament"
    ]
@@ -116704,7 +116716,7 @@
    "game_id": "401909547",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
@@ -116763,7 +116775,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 95,
+    "away_score": 81,
+    "margin_home": 14,
+    "total": 176,
+    "winner": "Cincinnati Bearcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -116776,7 +116800,7 @@
    "game_id": "401909777",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
@@ -116835,7 +116859,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 43,
+    "margin_home": 26,
+    "total": 112,
+    "winner": "Iowa State Cyclones",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -116848,7 +116884,7 @@
    "game_id": "401911350",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
@@ -116907,7 +116943,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 78,
+    "margin_home": 5,
+    "total": 161,
+    "winner": "Grand Canyon Lopes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -116920,7 +116968,7 @@
    "game_id": "401913424",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
@@ -116979,7 +117027,19 @@
     "side": "none",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 61,
+    "margin_home": 19,
+    "total": 141,
+    "winner": "Northern Arizona Lumberjacks",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -116994,7 +117054,7 @@
    "game_id": "401917559",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
@@ -117053,7 +117113,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 67,
+    "margin_home": 8,
+    "total": 142,
+    "winner": "Pepperdine Waves",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -117066,7 +117138,7 @@
    "game_id": "401920763",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Belmont Bruins",
     "abbr": "BEL",
@@ -117125,7 +117197,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 65,
+    "margin_home": 6,
+    "total": 136,
+    "winner": "Belmont Bruins",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -117138,7 +117222,7 @@
    "game_id": "401920985",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
@@ -117197,7 +117281,19 @@
     "side": "home",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 66,
+    "margin_home": 7,
+    "total": 139,
+    "winner": "Stephen F. Austin Lumberjacks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": [
     "conference"
    ]
@@ -117212,7 +117308,7 @@
    "game_id": "401913425",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
@@ -117271,7 +117367,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 78,
+    "margin_home": -1,
+    "total": 155,
+    "winner": "Weber State Wildcats",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -117286,7 +117394,7 @@
    "game_id": "401929193",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oregon State Beavers",
     "abbr": "ORST",
@@ -117345,7 +117453,19 @@
     "side": "none",
     "cover_line": 17.5
    },
-   "result": null,
+   "result": {
+    "home_score": 99,
+    "away_score": 85,
+    "margin_home": 14,
+    "total": 184,
+    "winner": "Oregon State Beavers",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -117358,7 +117478,7 @@
    "game_id": "401929290",
    "game_id_source": "espn",
    "start_time": "2026-12-06T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Howard Bison",
     "abbr": "HOW",
@@ -117417,7 +117537,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 60,
+    "margin_home": 4,
+    "total": 124,
+    "winner": "Howard Bison",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -117432,7 +117564,7 @@
    "game_id": "401911474",
    "game_id_source": "espn",
    "start_time": "2026-12-06T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
@@ -117491,7 +117623,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 62,
+    "away_score": 73,
+    "margin_home": -11,
+    "total": 135,
+    "winner": "Seattle U Redhawks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -117504,7 +117648,7 @@
    "game_id": "401913423",
    "game_id_source": "espn",
    "start_time": "2026-12-06T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
@@ -117563,7 +117707,19 @@
     "side": "none",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 74,
+    "margin_home": 10,
+    "total": 158,
+    "winner": "Utah Tech Trailblazers",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -117578,7 +117734,7 @@
    "game_id": "401917380",
    "game_id_source": "espn",
    "start_time": "2026-12-06T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
@@ -117637,7 +117793,19 @@
     "side": "home",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 56,
+    "margin_home": 16,
+    "total": 128,
+    "winner": "UC Santa Barbara Gauchos",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -117652,7 +117820,7 @@
    "game_id": "401917383",
    "game_id_source": "espn",
    "start_time": "2026-12-06T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
@@ -117711,7 +117879,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 62,
+    "away_score": 73,
+    "margin_home": -11,
+    "total": 135,
+    "winner": "California Baptist Lancers",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -117921,7 +118101,7 @@
     "total": 151.5,
     "favorite": "UCLA Bruins",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-05T21:51:21.141273-05:00"
+    "captured_at": "2026-12-05T23:11:54.092543-05:00"
    },
    "edge": {
     "spread": -3.3,
