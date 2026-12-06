@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-06T03:29:52.146380-05:00",
+ "generated_at": "2026-12-06T05:40:06.863855-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-06",
@@ -801,7 +801,7 @@
     "home_score": 89.3,
     "away_score": 67.9,
     "home_win_prob": 97.4,
-    "confidence": 61.3,
+    "confidence": 57.3,
     "tempo": 70.6,
     "confidence_tier": "medium",
     "pick": {
@@ -811,28 +811,25 @@
     }
    },
    "market": {
-    "spread_home": -24.5,
+    "spread_home": -23.5,
     "total": 161.5,
-    "favorite": "SLU -24.5",
+    "favorite": "SLU -23.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -3.1,
+    "spread": -2.1,
     "total": -4.3,
-    "value_rating": 3.1,
-    "is_best_bet": true
+    "value_rating": 2.1,
+    "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 24.5
+    "cover_line": 23.5
    },
    "result": null,
-   "tags": [
-    "best_bet",
-    "value"
-   ]
+   "tags": []
   },
   {
    "id": "cbb:401911340",
@@ -1759,7 +1756,7 @@
     }
    },
    "market": {
-    "spread_home": -48.5,
+    "spread_home": -47.5,
     "total": 167.5,
     "favorite": "Texas A&M Aggies",
     "bookmaker": "draftkings",
@@ -1767,14 +1764,14 @@
    },
    "closing": null,
    "edge": {
-    "spread": -8.4,
+    "spread": -7.4,
     "total": -11.8,
-    "value_rating": 8.4,
+    "value_rating": 7.4,
     "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 48.5
+    "cover_line": 47.5
    },
    "result": null,
    "tags": [
@@ -2096,7 +2093,7 @@
    },
    "market": {
     "spread_home": 6.5,
-    "total": 153.5,
+    "total": 152.5,
     "favorite": "Kansas Jayhawks",
     "bookmaker": "draftkings",
     "captured_at": null
@@ -2104,7 +2101,7 @@
    "closing": null,
    "edge": {
     "spread": -0.2,
-    "total": -1.1,
+    "total": -0.1,
     "value_rating": 0.2,
     "is_best_bet": false
    },
@@ -2153,9 +2150,9 @@
     "home_score": 75.6,
     "away_score": 73.5,
     "home_win_prob": 57.6,
-    "confidence": 68.5,
+    "confidence": 72.5,
     "tempo": 67.3,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Tennessee Volunteers",
      "abbr": "TENN",
@@ -2163,25 +2160,28 @@
     }
    },
    "market": {
-    "spread_home": -4.5,
-    "total": 145.5,
+    "spread_home": -5.5,
+    "total": 146.5,
     "favorite": "Tennessee Volunteers",
     "bookmaker": "draftkings",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -2.4,
-    "total": 3.6,
-    "value_rating": 2.4,
-    "is_best_bet": false
+    "spread": -3.4,
+    "total": 2.6,
+    "value_rating": 3.4,
+    "is_best_bet": true
    },
    "bet": {
     "side": "away",
-    "cover_line": 4.5
+    "cover_line": 5.5
    },
    "result": null,
    "tags": [
+    "best_bet",
+    "value",
+    "high_confidence",
     "tournament"
    ]
   },
