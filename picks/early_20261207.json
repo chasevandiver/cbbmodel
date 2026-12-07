@@ -1,65 +1,11 @@
 {
-  "generated_at": "2026-12-06T23:27:50.881144-05:00",
+  "generated_at": "2026-12-07T04:23:21.418914-05:00",
   "date": "20261207",
   "total_games": 14,
   "model_version": "4.1.0",
   "ratings_source": "barttorvik (cache 2026-12-06)",
   "ratings_season": 2027,
   "picks": [
-    {
-      "game_id": "401919832",
-      "date": "2026-12-08T00:00Z",
-      "home_team": "Coppin State Eagles",
-      "away_team": "Mercyhurst Lakers",
-      "home_abbr": "COPP",
-      "away_abbr": "MERC",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "2-8",
-      "away_record": "5-6",
-      "home_location": "Coppin State",
-      "away_location": "Mercyhurst",
-      "home_rating_team": "Coppin St.",
-      "away_rating_team": "Mercyhurst",
-      "home_adj_em": -17.95,
-      "away_adj_em": -14.32,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Physical Education Complex",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "MEAC Network",
-      "predicted_spread": 0.8,
-      "predicted_total": 132.6,
-      "home_projected_score": 66.7,
-      "away_projected_score": 65.9,
-      "home_win_prob": 52.8,
-      "away_win_prob": 47.2,
-      "confidence": 73.1,
-      "pick": "Coppin State Eagles",
-      "pick_abbr": "COPP",
-      "is_home_pick": true,
-      "projected_tempo": 66.7,
-      "factors": {
-        "efficiency_margin": -2.42,
-        "home_court": 3.21
-      },
-      "market": {
-        "spread": 2.5,
-        "over_under": 132.5,
-        "spread_holder": "Mercyhurst Lakers",
-        "bookmaker": "betmgm"
-      },
-      "value_rating": 3.3,
-      "model_vs_market": {
-        "spread_edge": 3.3,
-        "total_edge": 0.1
-      },
-      "is_best_bet": true,
-      "is_tournament_game": false
-    },
     {
       "game_id": "401906796",
       "date": "2026-12-08T00:00Z",
@@ -102,14 +48,14 @@
       },
       "market": {
         "spread": -25.5,
-        "over_under": 144.5,
+        "over_under": 145.5,
         "spread_holder": "Mississippi St Bulldogs",
         "bookmaker": "fanduel"
       },
       "value_rating": 7.3,
       "model_vs_market": {
         "spread_edge": -7.3,
-        "total_edge": 1.5
+        "total_edge": 0.5
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -156,14 +102,14 @@
       },
       "market": {
         "spread": -25.5,
-        "over_under": 140.5,
+        "over_under": 141.5,
         "spread_holder": "Oklahoma Sooners",
         "bookmaker": "betmgm"
       },
       "value_rating": 9.3,
       "model_vs_market": {
         "spread_edge": -9.3,
-        "total_edge": 3.2
+        "total_edge": 2.2
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -210,14 +156,14 @@
       },
       "market": {
         "spread": -31.5,
-        "over_under": 141.5,
+        "over_under": 140.5,
         "spread_holder": "VCU Rams",
         "bookmaker": "betmgm"
       },
       "value_rating": 6.0,
       "model_vs_market": {
         "spread_edge": -6.0,
-        "total_edge": -1.4
+        "total_edge": -0.4
       },
       "is_best_bet": true,
       "is_tournament_game": false
@@ -264,14 +210,68 @@
       },
       "market": {
         "spread": 2.5,
-        "over_under": 138.5,
+        "over_under": 139.5,
         "spread_holder": "Houston Christian Huskies",
         "bookmaker": "betmgm"
       },
       "value_rating": 2.7,
       "model_vs_market": {
         "spread_edge": 2.7,
-        "total_edge": 7.8
+        "total_edge": 6.8
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401919832",
+      "date": "2026-12-08T00:00Z",
+      "home_team": "Coppin State Eagles",
+      "away_team": "Mercyhurst Lakers",
+      "home_abbr": "COPP",
+      "away_abbr": "MERC",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "2-8",
+      "away_record": "5-6",
+      "home_location": "Coppin State",
+      "away_location": "Mercyhurst",
+      "home_rating_team": "Coppin St.",
+      "away_rating_team": "Mercyhurst",
+      "home_adj_em": -17.95,
+      "away_adj_em": -14.32,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Physical Education Complex",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "MEAC Network",
+      "predicted_spread": 0.8,
+      "predicted_total": 132.6,
+      "home_projected_score": 66.7,
+      "away_projected_score": 65.9,
+      "home_win_prob": 52.8,
+      "away_win_prob": 47.2,
+      "confidence": 69.1,
+      "pick": "Coppin State Eagles",
+      "pick_abbr": "COPP",
+      "is_home_pick": true,
+      "projected_tempo": 66.7,
+      "factors": {
+        "efficiency_margin": -2.42,
+        "home_court": 3.21
+      },
+      "market": {
+        "spread": 1.5,
+        "over_under": 129.5,
+        "spread_holder": "Mercyhurst Lakers",
+        "bookmaker": "betmgm"
+      },
+      "value_rating": 2.3,
+      "model_vs_market": {
+        "spread_edge": 2.3,
+        "total_edge": 3.1
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -361,7 +361,7 @@
       "away_projected_score": 69.9,
       "home_win_prob": 76.1,
       "away_win_prob": 23.9,
-      "confidence": 62.8,
+      "confidence": 61.2,
       "pick": "Loyola Marymount Lions",
       "pick_abbr": "LMU",
       "is_home_pick": true,
@@ -371,123 +371,15 @@
         "home_court": 3.57
       },
       "market": {
-        "spread": -8.5,
+        "spread": -7.5,
         "over_under": 145.5,
         "spread_holder": "Loyola Marymount Lions",
         "bookmaker": "betmgm"
       },
-      "value_rating": 0.7,
+      "value_rating": 0.3,
       "model_vs_market": {
-        "spread_edge": -0.7,
+        "spread_edge": 0.3,
         "total_edge": 2.2
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401920986",
-      "date": "2026-12-08T00:00Z",
-      "home_team": "Lamar Cardinals",
-      "away_team": "East Texas A&M Lions",
-      "home_abbr": "LAM",
-      "away_abbr": "ETAM",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "5-3",
-      "away_record": "4-5",
-      "home_location": "Lamar",
-      "away_location": "East Texas A&M",
-      "home_rating_team": "Lamar",
-      "away_rating_team": "East Texas A&M",
-      "home_adj_em": -1.19,
-      "away_adj_em": -11.07,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Montagne Center",
-      "neutral_site": false,
-      "conference_game": true,
-      "broadcast": "ESPN+",
-      "predicted_spread": 10.3,
-      "predicted_total": 149.8,
-      "home_projected_score": 80.0,
-      "away_projected_score": 69.8,
-      "home_win_prob": 82.5,
-      "away_win_prob": 17.5,
-      "confidence": 61.8,
-      "pick": "Lamar Cardinals",
-      "pick_abbr": "LAM",
-      "is_home_pick": true,
-      "projected_tempo": 70.0,
-      "factors": {
-        "efficiency_margin": 6.91,
-        "home_court": 3.38
-      },
-      "market": {
-        "spread": -12.5,
-        "over_under": 152.5,
-        "spread_holder": "Lamar Cardinals",
-        "bookmaker": "betmgm"
-      },
-      "value_rating": 2.2,
-      "model_vs_market": {
-        "spread_edge": -2.2,
-        "total_edge": -2.7
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401921882",
-      "date": "2026-12-08T00:00Z",
-      "home_team": "Iowa Hawkeyes",
-      "away_team": "Indiana Hoosiers",
-      "home_abbr": "IOWA",
-      "away_abbr": "IU",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-      "home_rank": 99,
-      "away_rank": 19,
-      "home_record": "6-2",
-      "away_record": "10-0",
-      "home_location": "Iowa",
-      "away_location": "Indiana",
-      "home_rating_team": "Iowa",
-      "away_rating_team": "Indiana",
-      "home_adj_em": 20.62,
-      "away_adj_em": 22.83,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Carver-Hawkeye Arena",
-      "neutral_site": false,
-      "conference_game": true,
-      "broadcast": "FS1",
-      "predicted_spread": 2.6,
-      "predicted_total": 147.2,
-      "home_projected_score": 74.9,
-      "away_projected_score": 72.3,
-      "home_win_prob": 59.4,
-      "away_win_prob": 40.6,
-      "confidence": 61.6,
-      "pick": "Iowa Hawkeyes",
-      "pick_abbr": "IOWA",
-      "is_home_pick": true,
-      "projected_tempo": 65.3,
-      "factors": {
-        "efficiency_margin": -1.44,
-        "home_court": 4.05
-      },
-      "market": {
-        "spread": -3.5,
-        "over_under": 139.5,
-        "spread_holder": "Iowa Hawkeyes",
-        "bookmaker": "fanduel"
-      },
-      "value_rating": 0.9,
-      "model_vs_market": {
-        "spread_edge": -0.9,
-        "total_edge": 7.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -655,6 +547,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401921882",
+      "date": "2026-12-08T00:00Z",
+      "home_team": "Iowa Hawkeyes",
+      "away_team": "Indiana Hoosiers",
+      "home_abbr": "IOWA",
+      "away_abbr": "IU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "home_rank": 99,
+      "away_rank": 19,
+      "home_record": "6-2",
+      "away_record": "10-0",
+      "home_location": "Iowa",
+      "away_location": "Indiana",
+      "home_rating_team": "Iowa",
+      "away_rating_team": "Indiana",
+      "home_adj_em": 20.62,
+      "away_adj_em": 22.83,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Carver-Hawkeye Arena",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "FS1",
+      "predicted_spread": 2.6,
+      "predicted_total": 147.2,
+      "home_projected_score": 74.9,
+      "away_projected_score": 72.3,
+      "home_win_prob": 59.4,
+      "away_win_prob": 40.6,
+      "confidence": 58.4,
+      "pick": "Iowa Hawkeyes",
+      "pick_abbr": "IOWA",
+      "is_home_pick": true,
+      "projected_tempo": 65.3,
+      "factors": {
+        "efficiency_margin": -1.44,
+        "home_court": 4.05
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 139.5,
+        "spread_holder": "Iowa Hawkeyes",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 0.1,
+      "model_vs_market": {
+        "spread_edge": 0.1,
+        "total_edge": 7.7
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401920871",
       "date": "2026-12-08T00:00Z",
       "home_team": "Seton Hall Pirates",
@@ -685,7 +631,7 @@
       "away_projected_score": 56.2,
       "home_win_prob": 98.6,
       "away_win_prob": 1.4,
-      "confidence": 54.0,
+      "confidence": 58.0,
       "pick": "Seton Hall Pirates",
       "pick_abbr": "HALL",
       "is_home_pick": true,
@@ -695,15 +641,69 @@
         "home_court": 3.41
       },
       "market": {
-        "spread": -25.5,
+        "spread": -26.5,
         "over_under": 136.5,
         "spread_holder": "Seton Hall Pirates",
+        "bookmaker": "betmgm"
+      },
+      "value_rating": 2.2,
+      "model_vs_market": {
+        "spread_edge": -2.2,
+        "total_edge": 0.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401920986",
+      "date": "2026-12-08T00:00Z",
+      "home_team": "Lamar Cardinals",
+      "away_team": "East Texas A&M Lions",
+      "home_abbr": "LAM",
+      "away_abbr": "ETAM",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "5-3",
+      "away_record": "4-5",
+      "home_location": "Lamar",
+      "away_location": "East Texas A&M",
+      "home_rating_team": "Lamar",
+      "away_rating_team": "East Texas A&M",
+      "home_adj_em": -1.19,
+      "away_adj_em": -11.07,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Montagne Center",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": 10.3,
+      "predicted_total": 149.8,
+      "home_projected_score": 80.0,
+      "away_projected_score": 69.8,
+      "home_win_prob": 82.5,
+      "away_win_prob": 17.5,
+      "confidence": 57.8,
+      "pick": "Lamar Cardinals",
+      "pick_abbr": "LAM",
+      "is_home_pick": true,
+      "projected_tempo": 70.0,
+      "factors": {
+        "efficiency_margin": 6.91,
+        "home_court": 3.38
+      },
+      "market": {
+        "spread": -11.5,
+        "over_under": 151.5,
+        "spread_holder": "Lamar Cardinals",
         "bookmaker": "betmgm"
       },
       "value_rating": 1.2,
       "model_vs_market": {
         "spread_edge": -1.2,
-        "total_edge": 0.1
+        "total_edge": -1.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -750,14 +750,14 @@
       },
       "market": {
         "spread": -18.5,
-        "over_under": 142.5,
+        "over_under": 141.5,
         "spread_holder": "McNeese Cowboys",
         "bookmaker": "betmgm"
       },
       "value_rating": 1.0,
       "model_vs_market": {
         "spread_edge": 1.0,
-        "total_edge": 1.0
+        "total_edge": 2.0
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -765,12 +765,12 @@
   ],
   "summary": {
     "total_games": 14,
-    "high_confidence": 4,
-    "medium_confidence": 10,
+    "high_confidence": 3,
+    "medium_confidence": 11,
     "low_confidence": 0,
-    "avg_confidence": 64.0,
-    "value_plays": 4,
-    "best_bets": 2,
+    "avg_confidence": 63.4,
+    "value_plays": 3,
+    "best_bets": 1,
     "with_market_line": 14,
     "tournament_games": 0
   },
