@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-06T21:55:49.877653-05:00",
+ "generated_at": "2026-12-06T23:27:51.460123-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -120809,7 +120809,7 @@
    "game_id": "401918059",
    "game_id_source": "espn",
    "start_time": "2026-12-07T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "California Golden Bears",
     "abbr": "CAL",
@@ -120868,7 +120868,19 @@
     "side": "home",
     "cover_line": -9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 87,
+    "margin_home": -17,
+    "total": 157,
+    "winner": "Vanderbilt Commodores",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   }
  ]
