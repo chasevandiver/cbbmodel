@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-06T19:00:48.979912-05:00",
+ "generated_at": "2026-12-06T19:36:27.632901-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -120079,7 +120079,7 @@
    "game_id": "401920800",
    "game_id_source": "espn",
    "start_time": "2026-12-06T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Auburn Tigers",
     "abbr": "AUB",
@@ -120132,7 +120132,19 @@
     "side": "away",
     "cover_line": 30.5
    },
-   "result": null,
+   "result": {
+    "home_score": 95,
+    "away_score": 60,
+    "margin_home": 35,
+    "total": 155,
+    "winner": "Auburn Tigers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -120544,7 +120556,7 @@
    "game_id": "401909791",
    "game_id_source": "espn",
    "start_time": "2026-12-06T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Missouri Tigers",
     "abbr": "MIZ",
@@ -120597,7 +120609,19 @@
     "side": "none",
     "cover_line": -6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 97,
+    "margin_home": -33,
+    "total": 161,
+    "winner": "Kansas Jayhawks",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
