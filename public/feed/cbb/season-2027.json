@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-06T20:47:26.724502-05:00",
+ "generated_at": "2026-12-06T21:55:49.877653-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -120636,7 +120636,7 @@
    "game_id": "401906855",
    "game_id_source": "espn",
    "start_time": "2026-12-07T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tennessee Volunteers",
     "abbr": "TENN",
@@ -120695,7 +120695,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 79,
+    "margin_home": -1,
+    "total": 157,
+    "winner": "NC State Wolfpack",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -120713,7 +120725,7 @@
    "game_id": "401925868",
    "game_id_source": "espn",
    "start_time": "2026-12-07T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Missouri State Bears",
     "abbr": "MOST",
@@ -120772,7 +120784,19 @@
     "side": "home",
     "cover_line": -11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 50,
+    "away_score": 75,
+    "margin_home": -25,
+    "total": 125,
+    "winner": "Tulsa Golden Hurricane",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {

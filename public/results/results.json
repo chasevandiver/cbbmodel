@@ -151804,26 +151804,176 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401906855",
+      "date": "2026-12-07T00:00Z",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "NC State Wolfpack",
+      "home_abbr": "TENN",
+      "away_abbr": "NCSU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+      "home_rank": 11,
+      "away_rank": 99,
+      "home_record": "8-1",
+      "away_record": "7-2",
+      "home_location": "Tennessee",
+      "away_location": "NC State",
+      "home_rating_team": "Tennessee",
+      "away_rating_team": "N.C. State",
+      "home_adj_em": 21.78,
+      "away_adj_em": 18.22,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Bridgestone Arena",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "ESPN",
+      "predicted_spread": 2.4,
+      "predicted_total": 148.9,
+      "home_projected_score": 75.7,
+      "away_projected_score": 73.3,
+      "home_win_prob": 58.6,
+      "away_win_prob": 41.4,
+      "confidence": 71.5,
+      "pick": "Tennessee Volunteers",
+      "pick_abbr": "TENN",
+      "is_home_pick": true,
+      "projected_tempo": 67.2,
+      "factors": {
+        "efficiency_margin": 2.39,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": -5.5,
+        "over_under": 146.5,
+        "spread_holder": "Tennessee Volunteers",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 3.1,
+      "model_vs_market": {
+        "spread_edge": -3.1,
+        "total_edge": 2.5
+      },
+      "is_best_bet": true,
+      "is_tournament_game": true,
+      "closing_line": {
+        "spread": -4.5,
+        "over_under": 146.5,
+        "spread_holder": "Tennessee Volunteers",
+        "bookmaker": "draftkings",
+        "captured_at": "2026-12-06T17:30:15.208890-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 5.5,
+      "clv": 1.0,
+      "actual_home_score": 78,
+      "actual_away_score": 79,
+      "actual_margin": -1,
+      "actual_total": 157,
+      "actual_winner": "NC State Wolfpack",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401925868",
+      "date": "2026-12-07T00:00Z",
+      "home_team": "Missouri State Bears",
+      "away_team": "Tulsa Golden Hurricane",
+      "home_abbr": "MOST",
+      "away_abbr": "TLSA",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "5-3",
+      "away_record": "6-3",
+      "home_location": "Missouri State",
+      "away_location": "Tulsa",
+      "home_rating_team": "Missouri St.",
+      "away_rating_team": "Tulsa",
+      "home_adj_em": -11.33,
+      "away_adj_em": 7.53,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Great Southern Bank Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": -9.6,
+      "predicted_total": 139.1,
+      "home_projected_score": 64.7,
+      "away_projected_score": 74.3,
+      "home_win_prob": 19.0,
+      "away_win_prob": 81.0,
+      "confidence": 65.4,
+      "pick": "Tulsa Golden Hurricane",
+      "pick_abbr": "TLSA",
+      "is_home_pick": false,
+      "projected_tempo": 67.5,
+      "factors": {
+        "efficiency_margin": -12.72,
+        "home_court": 3.08
+      },
+      "market": {
+        "spread": 11.5,
+        "over_under": 141.5,
+        "spread_holder": "Tulsa Golden Hurricane",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 1.9,
+      "model_vs_market": {
+        "spread_edge": -1.9,
+        "total_edge": -2.4
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": 11.5,
+        "over_under": 141.5,
+        "spread_holder": "Tulsa Golden Hurricane",
+        "bookmaker": "draftkings",
+        "captured_at": "2026-12-06T17:30:15.208890-05:00"
+      },
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -11.5,
+      "clv": 0.0,
+      "actual_home_score": 50,
+      "actual_away_score": 75,
+      "actual_margin": -25,
+      "actual_total": 125,
+      "actual_winner": "Tulsa Golden Hurricane",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1434,
+      "n": 1436,
       "model_mae": 9.71,
       "market_mae": 9.5,
-      "intercept": -0.7,
-      "model_weight": 0.204,
-      "market_weight": 0.828,
+      "intercept": -0.72,
+      "model_weight": 0.208,
+      "market_weight": 0.826,
       "ats_by_edge": {
         "0-2": {
           "w": 285,
-          "l": 207,
-          "pct": 57.9
+          "l": 208,
+          "pct": 57.8
         },
         "2-4": {
-          "w": 206,
+          "w": 207,
           "l": 187,
-          "pct": 52.4
+          "pct": 52.5
         },
         "4-7": {
           "w": 126,
@@ -151838,59 +151988,59 @@
       }
     },
     "clv": {
-      "n": 708,
+      "n": 710,
       "avg": 0.23,
-      "beat_close_pct": 34.3,
-      "beat_or_matched_pct": 77.8
+      "beat_close_pct": 34.4,
+      "beat_or_matched_pct": 77.9
     },
     "clv_by_confidence": {
       "high": {
-        "n": 79,
-        "avg": 0.3,
-        "beat_close_pct": 38.0,
-        "beat_or_matched_pct": 84.8
+        "n": 80,
+        "avg": 0.31,
+        "beat_close_pct": 38.8,
+        "beat_or_matched_pct": 85.0
       },
       "medium": {
-        "n": 629,
+        "n": 630,
         "avg": 0.22,
-        "beat_close_pct": 33.9,
-        "beat_or_matched_pct": 76.9
+        "beat_close_pct": 33.8,
+        "beat_or_matched_pct": 77.0
       },
       "low": {
         "n": 0
       }
     },
-    "total_graded": 1454,
-    "ats_graded": 1205,
+    "total_graded": 1456,
+    "ats_graded": 1207,
     "ats": {
-      "w": 665,
-      "l": 540,
+      "w": 666,
+      "l": 541,
       "p": 0,
       "pct": 55.2
     },
     "su": {
-      "correct": 1075,
-      "total": 1454,
+      "correct": 1076,
+      "total": 1456,
       "pct": 73.9
     },
     "ou": {
-      "over": 689,
-      "under": 745,
+      "over": 690,
+      "under": 746,
       "push": 0,
-      "model_correct": 727,
-      "model_gradeable": 1434,
-      "model_pct": 50.7
+      "model_correct": 729,
+      "model_gradeable": 1436,
+      "model_pct": 50.8
     },
     "by_confidence": {
       "high": {
-        "w": 74,
+        "w": 75,
         "l": 76,
         "p": 0,
-        "pct": 49.3
+        "pct": 49.7
       },
       "medium": {
         "w": 591,
-        "l": 464,
+        "l": 465,
         "p": 0,
         "pct": 56.0
       },
@@ -151902,37 +152052,37 @@
       }
     },
     "value_plays": {
-      "w": 256,
+      "w": 257,
       "l": 216,
       "p": 0,
-      "pct": 54.2
+      "pct": 54.3
     },
     "best_bets": {
-      "w": 164,
+      "w": 165,
       "l": 147,
       "p": 0,
-      "pct": 52.7
+      "pct": 52.9
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2142,
+        "n": 2144,
         "model_mae": 10.1,
         "market_mae": 9.31,
-        "intercept": -0.17,
-        "model_weight": 0.011,
-        "market_weight": 0.969,
+        "intercept": -0.19,
+        "model_weight": 0.012,
+        "market_weight": 0.97,
         "ats_by_edge": {
           "0-2": {
             "w": 399,
-            "l": 329,
-            "pct": 54.8
+            "l": 330,
+            "pct": 54.7
           },
           "2-4": {
-            "w": 301,
+            "w": 302,
             "l": 267,
-            "pct": 53.0
+            "pct": 53.1
           },
           "4-7": {
             "w": 164,
@@ -151947,59 +152097,59 @@
         }
       },
       "clv": {
-        "n": 708,
+        "n": 710,
         "avg": 0.23,
-        "beat_close_pct": 34.3,
-        "beat_or_matched_pct": 77.8
+        "beat_close_pct": 34.4,
+        "beat_or_matched_pct": 77.9
       },
       "clv_by_confidence": {
         "high": {
-          "n": 79,
-          "avg": 0.3,
-          "beat_close_pct": 38.0,
-          "beat_or_matched_pct": 84.8
+          "n": 80,
+          "avg": 0.31,
+          "beat_close_pct": 38.8,
+          "beat_or_matched_pct": 85.0
         },
         "medium": {
-          "n": 629,
+          "n": 630,
           "avg": 0.22,
-          "beat_close_pct": 33.9,
-          "beat_or_matched_pct": 76.9
+          "beat_close_pct": 33.8,
+          "beat_or_matched_pct": 77.0
         },
         "low": {
           "n": 0
         }
       },
-      "total_graded": 2172,
-      "ats_graded": 1811,
+      "total_graded": 2174,
+      "ats_graded": 1813,
       "ats": {
-        "w": 973,
-        "l": 838,
+        "w": 974,
+        "l": 839,
         "p": 0,
         "pct": 53.7
       },
       "su": {
-        "correct": 1543,
-        "total": 2172,
+        "correct": 1544,
+        "total": 2174,
         "pct": 71.0
       },
       "ou": {
-        "over": 1039,
-        "under": 1103,
+        "over": 1040,
+        "under": 1104,
         "push": 0,
-        "model_correct": 1084,
-        "model_gradeable": 2142,
-        "model_pct": 50.6
+        "model_correct": 1086,
+        "model_gradeable": 2144,
+        "model_pct": 50.7
       },
       "by_confidence": {
         "high": {
-          "w": 174,
+          "w": 175,
           "l": 181,
           "p": 0,
-          "pct": 49.0
+          "pct": 49.2
         },
         "medium": {
           "w": 758,
-          "l": 610,
+          "l": 611,
           "p": 0,
           "pct": 55.4
         },
@@ -152011,18 +152161,18 @@
         }
       },
       "value_plays": {
-        "w": 401,
+        "w": 402,
         "l": 346,
         "p": 0,
         "pct": 53.7
       },
       "best_bets": {
-        "w": 201,
+        "w": 202,
         "l": 178,
         "p": 0,
-        "pct": 53.0
+        "pct": 53.2
       }
     }
   },
-  "generated_at": "2026-12-06T19:36:27.434934-05:00"
+  "generated_at": "2026-12-06T21:55:49.733746-05:00"
 }
