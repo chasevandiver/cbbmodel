@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-07T22:29:56.571427-05:00",
+ "generated_at": "2026-12-07T23:41:56.356667-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -120893,7 +120893,7 @@
    "game_id": "401906796",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Mississippi State Bulldogs",
     "abbr": "MSST",
@@ -120952,7 +120952,19 @@
     "side": "away",
     "cover_line": 26.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 57,
+    "margin_home": 32,
+    "total": 146,
+    "winner": "Mississippi State Bulldogs",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -120968,7 +120980,7 @@
    "game_id": "401911205",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Fordham Rams",
     "abbr": "FOR",
@@ -121027,7 +121039,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 88,
+    "margin_home": 1,
+    "total": 177,
+    "winner": "Fordham Rams",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -121040,7 +121064,7 @@
    "game_id": "401919832",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Coppin State Eagles",
     "abbr": "COPP",
@@ -121099,7 +121123,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 89,
+    "margin_home": -2,
+    "total": 176,
+    "winner": "Mercyhurst Lakers",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -121112,7 +121148,7 @@
    "game_id": "401920204",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "VCU Rams",
     "abbr": "VCU",
@@ -121171,7 +121207,19 @@
     "side": "away",
     "cover_line": 31.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 63,
+    "margin_home": 30,
+    "total": 156,
+    "winner": "VCU Rams",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -121187,7 +121235,7 @@
    "game_id": "401920821",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
@@ -121246,7 +121294,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 77,
+    "margin_home": 7,
+    "total": 161,
+    "winner": "SE Louisiana Lions",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -121261,7 +121321,7 @@
    "game_id": "401920871",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Seton Hall Pirates",
     "abbr": "HALL",
@@ -121320,7 +121380,19 @@
     "side": "away",
     "cover_line": 26.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 33,
+    "margin_home": 37,
+    "total": 103,
+    "winner": "Seton Hall Pirates",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -121333,7 +121405,7 @@
    "game_id": "401920986",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Lamar Cardinals",
     "abbr": "LAM",
@@ -121392,7 +121464,19 @@
     "side": "none",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 74,
+    "margin_home": 16,
+    "total": 164,
+    "winner": "Lamar Cardinals",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -121407,7 +121491,7 @@
    "game_id": "401921188",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Lafayette Leopards",
     "abbr": "LAF",
@@ -121466,7 +121550,19 @@
     "side": "away",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 82,
+    "margin_home": -7,
+    "total": 157,
+    "winner": "Pennsylvania Quakers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -121479,7 +121575,7 @@
    "game_id": "401921882",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
@@ -121538,7 +121634,19 @@
     "side": "away",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 91,
+    "margin_home": -20,
+    "total": 162,
+    "winner": "Indiana Hoosiers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -121553,7 +121661,7 @@
    "game_id": "401917562",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
@@ -121612,7 +121720,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 69,
+    "margin_home": 4,
+    "total": 142,
+    "winner": "Loyola Marymount Lions",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -121625,7 +121745,7 @@
    "game_id": "401924994",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "McNeese Cowboys",
     "abbr": "MCN",
@@ -121684,7 +121804,19 @@
     "side": "away",
     "cover_line": 18.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 64,
+    "margin_home": 6,
+    "total": 134,
+    "winner": "McNeese Cowboys",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -121699,7 +121831,7 @@
    "game_id": "401925052",
    "game_id_source": "espn",
    "start_time": "2026-12-08T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
@@ -121752,7 +121884,19 @@
     "side": "none",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 86,
+    "margin_home": -9,
+    "total": 163,
+    "winner": "Texas A&M-Corpus Christi Islanders",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -121767,7 +121911,7 @@
    "game_id": "401918458",
    "game_id_source": "espn",
    "start_time": "2026-12-08T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
@@ -121826,7 +121970,19 @@
     "side": "away",
     "cover_line": 21.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 72,
+    "margin_home": 21,
+    "total": 165,
+    "winner": "Ole Miss Rebels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -121839,7 +121995,7 @@
    "game_id": "401906810",
    "game_id_source": "espn",
    "start_time": "2026-12-08T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oklahoma Sooners",
     "abbr": "OU",
@@ -121898,7 +122054,19 @@
     "side": "away",
     "cover_line": 25.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 45,
+    "margin_home": 41,
+    "total": 131,
+    "winner": "Oklahoma Sooners",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "value",
     "high_confidence"
