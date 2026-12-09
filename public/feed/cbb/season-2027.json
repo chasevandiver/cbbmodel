@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-08T22:31:32.442414-05:00",
+ "generated_at": "2026-12-08T22:55:49.326316-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -125136,7 +125136,7 @@
    "game_id": "401922265",
    "game_id_source": "espn",
    "start_time": "2026-12-09T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Idaho Vandals",
     "abbr": "IDHO",
@@ -125195,7 +125195,19 @@
     "side": "home",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 68,
+    "margin_home": 25,
+    "total": 161,
+    "winner": "Idaho Vandals",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {

@@ -155308,21 +155308,96 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401922265",
+      "date": "2026-12-09T02:00Z",
+      "home_team": "Idaho Vandals",
+      "away_team": "North Dakota State Bison",
+      "home_abbr": "IDHO",
+      "away_abbr": "NDSU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "4-6",
+      "away_record": "4-9",
+      "home_location": "Idaho",
+      "away_location": "North Dakota State",
+      "home_rating_team": "Idaho",
+      "away_rating_team": "North Dakota St.",
+      "home_adj_em": -5.73,
+      "away_adj_em": -5.4,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "ICCU Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 2.7,
+      "predicted_total": 152.7,
+      "home_projected_score": 77.7,
+      "away_projected_score": 75.0,
+      "home_win_prob": 59.8,
+      "away_win_prob": 40.2,
+      "confidence": 65.0,
+      "pick": "Idaho Vandals",
+      "pick_abbr": "IDHO",
+      "is_home_pick": true,
+      "projected_tempo": 67.3,
+      "factors": {
+        "efficiency_margin": -0.22,
+        "home_court": 2.96
+      },
+      "market": {
+        "spread": -1.5,
+        "over_under": 149.5,
+        "spread_holder": "Idaho Vandals",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 1.2,
+      "model_vs_market": {
+        "spread_edge": 1.2,
+        "total_edge": 3.2
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -1.5,
+        "over_under": 149.5,
+        "spread_holder": "Idaho Vandals",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-08T20:30:24.460317-05:00"
+      },
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": 1.5,
+      "clv": 0.0,
+      "actual_home_score": 93,
+      "actual_away_score": 68,
+      "actual_margin": 25,
+      "actual_total": 161,
+      "actual_winner": "Idaho Vandals",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1481,
-      "model_mae": 9.71,
-      "market_mae": 9.47,
-      "intercept": -0.82,
-      "model_weight": 0.235,
-      "market_weight": 0.815,
+      "n": 1482,
+      "model_mae": 9.72,
+      "market_mae": 9.48,
+      "intercept": -0.8,
+      "model_weight": 0.237,
+      "market_weight": 0.813,
       "ats_by_edge": {
         "0-2": {
-          "w": 291,
+          "w": 292,
           "l": 214,
-          "pct": 57.6
+          "pct": 57.7
         },
         "2-4": {
           "w": 212,
@@ -155342,9 +155417,9 @@
       }
     },
     "clv": {
-      "n": 745,
+      "n": 746,
       "avg": 0.22,
-      "beat_close_pct": 32.8,
+      "beat_close_pct": 32.7,
       "beat_or_matched_pct": 78.8
     },
     "clv_by_confidence": {
@@ -155355,7 +155430,7 @@
         "beat_or_matched_pct": 85.6
       },
       "medium": {
-        "n": 655,
+        "n": 656,
         "avg": 0.21,
         "beat_close_pct": 32.5,
         "beat_or_matched_pct": 77.9
@@ -155364,26 +155439,26 @@
         "n": 0
       }
     },
-    "total_graded": 1501,
-    "ats_graded": 1243,
+    "total_graded": 1502,
+    "ats_graded": 1244,
     "ats": {
-      "w": 682,
+      "w": 683,
       "l": 561,
       "p": 0,
       "pct": 54.9
     },
     "su": {
-      "correct": 1114,
-      "total": 1501,
+      "correct": 1115,
+      "total": 1502,
       "pct": 74.2
     },
     "ou": {
-      "over": 712,
+      "over": 713,
       "under": 769,
       "push": 0,
-      "model_correct": 750,
-      "model_gradeable": 1481,
-      "model_pct": 50.6
+      "model_correct": 751,
+      "model_gradeable": 1482,
+      "model_pct": 50.7
     },
     "by_confidence": {
       "high": {
@@ -155393,10 +155468,10 @@
         "pct": 49.7
       },
       "medium": {
-        "w": 602,
+        "w": 603,
         "l": 480,
         "p": 0,
-        "pct": 55.6
+        "pct": 55.7
       },
       "low": {
         "w": 0,
@@ -155421,15 +155496,15 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2189,
-        "model_mae": 10.09,
-        "market_mae": 9.29,
-        "intercept": -0.25,
+        "n": 2190,
+        "model_mae": 10.1,
+        "market_mae": 9.3,
+        "intercept": -0.24,
         "model_weight": 0.016,
-        "market_weight": 0.975,
+        "market_weight": 0.974,
         "ats_by_edge": {
           "0-2": {
-            "w": 405,
+            "w": 406,
             "l": 336,
             "pct": 54.7
           },
@@ -155451,9 +155526,9 @@
         }
       },
       "clv": {
-        "n": 745,
+        "n": 746,
         "avg": 0.22,
-        "beat_close_pct": 32.8,
+        "beat_close_pct": 32.7,
         "beat_or_matched_pct": 78.8
       },
       "clv_by_confidence": {
@@ -155464,7 +155539,7 @@
           "beat_or_matched_pct": 85.6
         },
         "medium": {
-          "n": 655,
+          "n": 656,
           "avg": 0.21,
           "beat_close_pct": 32.5,
           "beat_or_matched_pct": 77.9
@@ -155473,25 +155548,25 @@
           "n": 0
         }
       },
-      "total_graded": 2219,
-      "ats_graded": 1849,
+      "total_graded": 2220,
+      "ats_graded": 1850,
       "ats": {
-        "w": 990,
+        "w": 991,
         "l": 859,
         "p": 0,
-        "pct": 53.5
+        "pct": 53.6
       },
       "su": {
-        "correct": 1582,
-        "total": 2219,
+        "correct": 1583,
+        "total": 2220,
         "pct": 71.3
       },
       "ou": {
-        "over": 1062,
+        "over": 1063,
         "under": 1127,
         "push": 0,
-        "model_correct": 1107,
-        "model_gradeable": 2189,
+        "model_correct": 1108,
+        "model_gradeable": 2190,
         "model_pct": 50.6
       },
       "by_confidence": {
@@ -155502,10 +155577,10 @@
           "pct": 49.2
         },
         "medium": {
-          "w": 769,
+          "w": 770,
           "l": 626,
           "p": 0,
-          "pct": 55.1
+          "pct": 55.2
         },
         "low": {
           "w": 41,
@@ -155528,5 +155603,5 @@
       }
     }
   },
-  "generated_at": "2026-12-08T22:31:32.263017-05:00"
+  "generated_at": "2026-12-08T22:55:49.184185-05:00"
 }
