@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-08T23:36:40.230073-05:00",
+ "generated_at": "2026-12-09T01:15:56.139496-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-08",
@@ -3415,7 +3415,7 @@
    "game_id": "401911475",
    "game_id_source": "espn",
    "start_time": "2026-12-09T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
@@ -3474,7 +3474,19 @@
     "side": "away",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 71,
+    "margin_home": 9,
+    "total": 151,
+    "winner": "San Jos\u00e9 State Spartans",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 2.0
+   },
    "tags": []
   },
   {
@@ -3487,7 +3499,7 @@
    "game_id": "401921736",
    "game_id_source": "espn",
    "start_time": "2026-12-09T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Arizona State Sun Devils",
     "abbr": "ASU",
@@ -3546,7 +3558,19 @@
     "side": "away",
     "cover_line": 19.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 63,
+    "margin_home": 25,
+    "total": 151,
+    "winner": "Arizona State Sun Devils",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value"
@@ -3562,7 +3586,7 @@
    "game_id": "401925924",
    "game_id_source": "espn",
    "start_time": "2026-12-09T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Washington Huskies",
     "abbr": "WASH",
@@ -3621,7 +3645,19 @@
     "side": "away",
     "cover_line": 19.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 63,
+    "margin_home": 24,
+    "total": 150,
+    "winner": "Washington Huskies",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   }
  ]
