@@ -158847,6 +158847,81 @@
       "ou_model_correct": false
     },
     {
+      "game_id": "401911461",
+      "date": "2026-12-10T03:00Z",
+      "home_team": "Nevada Wolf Pack",
+      "away_team": "Loyola Marymount Lions",
+      "home_abbr": "NEV",
+      "away_abbr": "LMU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-2",
+      "away_record": "6-5",
+      "home_location": "Nevada",
+      "away_location": "Loyola Marymount",
+      "home_rating_team": "Nevada",
+      "away_rating_team": "Loyola Marymount",
+      "home_adj_em": 11.83,
+      "away_adj_em": 0.32,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Lawlor Events Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "MW+",
+      "predicted_spread": 12.1,
+      "predicted_total": 145.3,
+      "home_projected_score": 78.7,
+      "away_projected_score": 66.6,
+      "home_win_prob": 86.4,
+      "away_win_prob": 13.6,
+      "confidence": 55.6,
+      "pick": "Nevada Wolf Pack",
+      "pick_abbr": "NEV",
+      "is_home_pick": true,
+      "projected_tempo": 68.4,
+      "factors": {
+        "efficiency_margin": 7.87,
+        "home_court": 4.23
+      },
+      "market": {
+        "spread": -12.5,
+        "over_under": 146.5,
+        "spread_holder": "Nevada Wolf Pack",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 0.4,
+      "model_vs_market": {
+        "spread_edge": -0.4,
+        "total_edge": -1.2
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -12.5,
+        "over_under": 148.5,
+        "spread_holder": "Nevada Wolf Pack",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-09T10:12:05.217214-05:00"
+      },
+      "graded": true,
+      "bet_side": "none",
+      "cover_line": 12.5,
+      "clv": null,
+      "actual_home_score": 78,
+      "actual_away_score": 68,
+      "actual_margin": 10,
+      "actual_total": 146,
+      "actual_winner": "Nevada Wolf Pack",
+      "model_correct_winner": true,
+      "ats_result": null,
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
+    },
+    {
       "game_id": "401917564",
       "date": "2026-12-10T03:00Z",
       "home_team": "Saint Mary's Gaels",
@@ -158920,21 +158995,96 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401921743",
+      "date": "2026-12-10T03:00Z",
+      "home_team": "BYU Cougars",
+      "away_team": "Utah State Aggies",
+      "home_abbr": "BYU",
+      "away_abbr": "USU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+      "home_rank": 19,
+      "away_rank": 25,
+      "home_record": "8-1",
+      "away_record": "8-1",
+      "home_location": "BYU",
+      "away_location": "Utah State",
+      "home_rating_team": "BYU",
+      "away_rating_team": "Utah St.",
+      "home_adj_em": 22.6,
+      "away_adj_em": 22.91,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Marriott Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "FS1",
+      "predicted_spread": 4.4,
+      "predicted_total": 160.6,
+      "home_projected_score": 82.5,
+      "away_projected_score": 78.1,
+      "home_win_prob": 65.4,
+      "away_win_prob": 34.6,
+      "confidence": 63.6,
+      "pick": "BYU Cougars",
+      "pick_abbr": "BYU",
+      "is_home_pick": true,
+      "projected_tempo": 70.4,
+      "factors": {
+        "efficiency_margin": -0.22,
+        "home_court": 4.58
+      },
+      "market": {
+        "spread": -5.5,
+        "over_under": 164.5,
+        "spread_holder": "BYU Cougars",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 1.1,
+      "model_vs_market": {
+        "spread_edge": -1.1,
+        "total_edge": -3.9
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -5.5,
+        "over_under": 163.5,
+        "spread_holder": "BYU Cougars",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-09T10:12:05.217214-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 5.5,
+      "clv": 0.0,
+      "actual_home_score": 82,
+      "actual_away_score": 95,
+      "actual_margin": -13,
+      "actual_total": 177,
+      "actual_winner": "Utah State Aggies",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1530,
+      "n": 1532,
       "model_mae": 9.67,
       "market_mae": 9.42,
-      "intercept": -0.83,
-      "model_weight": 0.22,
-      "market_weight": 0.828,
+      "intercept": -0.85,
+      "model_weight": 0.222,
+      "market_weight": 0.827,
       "ats_by_edge": {
         "0-2": {
-          "w": 300,
+          "w": 301,
           "l": 218,
-          "pct": 57.9
+          "pct": 58.0
         },
         "2-4": {
           "w": 217,
@@ -158954,7 +159104,7 @@
       }
     },
     "clv": {
-      "n": 774,
+      "n": 775,
       "avg": 0.21,
       "beat_close_pct": 32.3,
       "beat_or_matched_pct": 78.7
@@ -158967,34 +159117,34 @@
         "beat_or_matched_pct": 85.0
       },
       "medium": {
-        "n": 674,
+        "n": 675,
         "avg": 0.2,
         "beat_close_pct": 31.9,
-        "beat_or_matched_pct": 77.7
+        "beat_or_matched_pct": 77.8
       },
       "low": {
         "n": 0
       }
     },
-    "total_graded": 1550,
-    "ats_graded": 1279,
+    "total_graded": 1552,
+    "ats_graded": 1280,
     "ats": {
-      "w": 702,
+      "w": 703,
       "l": 577,
       "p": 0,
       "pct": 54.9
     },
     "su": {
-      "correct": 1152,
-      "total": 1550,
+      "correct": 1153,
+      "total": 1552,
       "pct": 74.3
     },
     "ou": {
-      "over": 732,
-      "under": 798,
+      "over": 733,
+      "under": 799,
       "push": 0,
-      "model_correct": 781,
-      "model_gradeable": 1530,
+      "model_correct": 782,
+      "model_gradeable": 1532,
       "model_pct": 51.0
     },
     "by_confidence": {
@@ -159005,7 +159155,7 @@
         "pct": 49.7
       },
       "medium": {
-        "w": 615,
+        "w": 616,
         "l": 489,
         "p": 0,
         "pct": 55.7
@@ -159033,17 +159183,17 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2238,
+        "n": 2240,
         "model_mae": 10.05,
-        "market_mae": 9.26,
-        "intercept": -0.27,
+        "market_mae": 9.27,
+        "intercept": -0.28,
         "model_weight": 0.015,
         "market_weight": 0.977,
         "ats_by_edge": {
           "0-2": {
-            "w": 414,
+            "w": 415,
             "l": 340,
-            "pct": 54.9
+            "pct": 55.0
           },
           "2-4": {
             "w": 312,
@@ -159063,7 +159213,7 @@
         }
       },
       "clv": {
-        "n": 774,
+        "n": 775,
         "avg": 0.21,
         "beat_close_pct": 32.3,
         "beat_or_matched_pct": 78.7
@@ -159076,34 +159226,34 @@
           "beat_or_matched_pct": 85.0
         },
         "medium": {
-          "n": 674,
+          "n": 675,
           "avg": 0.2,
           "beat_close_pct": 31.9,
-          "beat_or_matched_pct": 77.7
+          "beat_or_matched_pct": 77.8
         },
         "low": {
           "n": 0
         }
       },
-      "total_graded": 2268,
-      "ats_graded": 1885,
+      "total_graded": 2270,
+      "ats_graded": 1886,
       "ats": {
-        "w": 1010,
+        "w": 1011,
         "l": 875,
         "p": 0,
         "pct": 53.6
       },
       "su": {
-        "correct": 1620,
-        "total": 2268,
+        "correct": 1621,
+        "total": 2270,
         "pct": 71.4
       },
       "ou": {
-        "over": 1082,
-        "under": 1156,
+        "over": 1083,
+        "under": 1157,
         "push": 0,
-        "model_correct": 1138,
-        "model_gradeable": 2238,
+        "model_correct": 1139,
+        "model_gradeable": 2240,
         "model_pct": 50.8
       },
       "by_confidence": {
@@ -159114,7 +159264,7 @@
           "pct": 49.2
         },
         "medium": {
-          "w": 782,
+          "w": 783,
           "l": 635,
           "p": 0,
           "pct": 55.2
@@ -159140,5 +159290,5 @@
       }
     }
   },
-  "generated_at": "2026-12-10T00:00:27.273667-05:00"
+  "generated_at": "2026-12-10T00:59:43.681052-05:00"
 }
