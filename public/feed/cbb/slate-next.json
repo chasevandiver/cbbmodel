@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-11T11:01:00.062110-05:00",
+ "generated_at": "2026-12-11T13:29:12.114441-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-12",
@@ -50,7 +50,7 @@
     "home_score": 78.8,
     "away_score": 78.7,
     "home_win_prob": 50.5,
-    "confidence": 49.0,
+    "confidence": 64.5,
     "tempo": 70.7,
     "confidence_tier": "medium",
     "pick": {
@@ -59,17 +59,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -1.5,
+    "total": 157.5,
+    "favorite": "Georgetown Hoyas",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -1.4,
+    "total": 0.1,
+    "value_rating": 1.4,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 1.5
    },
    "result": null,
    "tags": []
@@ -1870,7 +1876,7 @@
     "home_score": 70.5,
     "away_score": 78.8,
     "home_win_prob": 22.3,
-    "confidence": 50.0,
+    "confidence": 63.5,
     "tempo": 68.1,
     "confidence_tier": "medium",
     "pick": {
@@ -1879,17 +1885,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 7.5,
+    "total": 149.5,
+    "favorite": "Oklahoma St Cowboys",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.9,
+    "total": -0.2,
+    "value_rating": 0.9,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": -7.5
    },
    "result": null,
    "tags": [
@@ -4365,7 +4377,7 @@
     "home_score": 71.7,
     "away_score": 67.1,
     "home_win_prob": 66.2,
-    "confidence": 49.0,
+    "confidence": 62.6,
     "tempo": 69.6,
     "confidence_tier": "medium",
     "pick": {
@@ -4374,17 +4386,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -5.5,
+    "total": 143.5,
+    "favorite": "Kent State Golden Flashes",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.9,
+    "total": -4.6,
+    "value_rating": 0.9,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 5.5
    },
    "result": null,
    "tags": [
@@ -4609,7 +4627,7 @@
     "home_score": 65.9,
     "away_score": 66.8,
     "home_win_prob": 46.9,
-    "confidence": 50.0,
+    "confidence": 66.5,
     "tempo": 64.8,
     "confidence_tier": "medium",
     "pick": {
@@ -4618,17 +4636,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 2.5,
+    "total": 128.5,
+    "favorite": "Colgate Raiders",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.6,
+    "total": 4.2,
+    "value_rating": 1.6,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -2.5
    },
    "result": null,
    "tags": []
@@ -4645,18 +4669,18 @@
    "start_time": "2026-12-13T00:00Z",
    "status": "pending",
    "home": {
-    "name": "Missouri Tigers",
-    "abbr": "MIZ",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-    "record": "7-3",
-    "rank": null
-   },
-   "away": {
     "name": "Nebraska Cornhuskers",
     "abbr": "NEB",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
     "record": "9-1",
     "rank": 24
+   },
+   "away": {
+    "name": "Missouri Tigers",
+    "abbr": "MIZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+    "record": "7-3",
+    "rank": null
    },
    "venue": "T-Mobile Center",
    "neutral_site": true,
@@ -4664,18 +4688,18 @@
    "broadcast": "ESPNU",
    "model": {
     "version": "4.1.0",
-    "spread_home": 5.1,
+    "spread_home": -5.1,
     "total": 150.1,
-    "home_score": 72.5,
-    "away_score": 77.6,
-    "home_win_prob": 32.2,
+    "home_score": 77.6,
+    "away_score": 72.5,
+    "home_win_prob": 67.8,
     "confidence": 50.0,
     "tempo": 68.2,
     "confidence_tier": "medium",
     "pick": {
      "team": "Nebraska Cornhuskers",
      "abbr": "NEB",
-     "side": "away"
+     "side": "home"
     }
    },
    "market": null,
@@ -4851,7 +4875,7 @@
     "home_score": 81.1,
     "away_score": 61.5,
     "home_win_prob": 96.2,
-    "confidence": 40.0,
+    "confidence": 54.3,
     "tempo": 66.7,
     "confidence_tier": "medium",
     "pick": {
@@ -4860,17 +4884,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -18.5,
+    "total": 138.5,
+    "favorite": "Duquesne Dukes",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.1,
+    "total": 4.1,
+    "value_rating": 1.1,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 18.5
    },
    "result": null,
    "tags": []
@@ -4911,7 +4941,7 @@
     "home_score": 74.0,
     "away_score": 75.1,
     "home_win_prob": 46.0,
-    "confidence": 60.6,
+    "confidence": 69.4,
     "tempo": 69.5,
     "confidence_tier": "medium",
     "pick": {
@@ -4921,22 +4951,22 @@
     }
    },
    "market": {
-    "spread_home": 1.5,
+    "spread_home": -1.5,
     "total": 149.5,
-    "favorite": "Kansas Jayhawks",
+    "favorite": "UConn Huskies",
     "bookmaker": "draftkings",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": 0.4,
+    "spread": -2.6,
     "total": -0.5,
-    "value_rating": 0.4,
+    "value_rating": 2.6,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": -1.5
+    "side": "away",
+    "cover_line": 1.5
    },
    "result": null,
    "tags": []
@@ -5097,7 +5127,7 @@
     "home_score": 73.7,
     "away_score": 64.1,
     "home_win_prob": 80.6,
-    "confidence": 49.0,
+    "confidence": 63.0,
     "tempo": 64.6,
     "confidence_tier": "medium",
     "pick": {
@@ -5106,17 +5136,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -8.5,
+    "total": 133.5,
+    "favorite": "UC Santa Barbara Gauchos",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.0,
+    "total": 4.3,
+    "value_rating": 1.0,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 8.5
    },
    "result": null,
    "tags": [
@@ -5290,7 +5326,7 @@
    },
    "market": {
     "spread_home": 1.5,
-    "total": 159.5,
+    "total": 158.5,
     "favorite": "Gonzaga Bulldogs",
     "bookmaker": "draftkings",
     "captured_at": null
@@ -5298,7 +5334,7 @@
    "closing": null,
    "edge": {
     "spread": 0.3,
-    "total": -2.9,
+    "total": -1.9,
     "value_rating": 0.3,
     "is_best_bet": false
    },
