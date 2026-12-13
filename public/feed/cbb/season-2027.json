@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-12T23:20:35.134144-05:00",
+ "generated_at": "2026-12-13T00:11:06.001624-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -131370,7 +131370,7 @@
    "game_id": "401909520",
    "game_id_source": "espn",
    "start_time": "2026-12-12T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
@@ -131429,7 +131429,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 79,
+    "margin_home": -8,
+    "total": 150,
+    "winner": "North Carolina Tar Heels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -131442,7 +131454,7 @@
    "game_id": "401909559",
    "game_id_source": "espn",
    "start_time": "2026-12-12T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Boston College Eagles",
     "abbr": "BC",
@@ -131495,7 +131507,19 @@
     "side": "away",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 74,
+    "away_score": 77,
+    "margin_home": -3,
+    "total": 151,
+    "winner": "George Washington Revolutionaries",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -131508,7 +131532,7 @@
    "game_id": "401916293",
    "game_id_source": "espn",
    "start_time": "2026-12-12T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Indiana Hoosiers",
     "abbr": "IU",
@@ -131567,7 +131591,19 @@
     "side": "home",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 80,
+    "margin_home": 2,
+    "total": 162,
+    "winner": "Indiana Hoosiers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -131580,7 +131616,7 @@
    "game_id": "401920313",
    "game_id_source": "espn",
    "start_time": "2026-12-12T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida Gators",
     "abbr": "FLA",
@@ -131639,7 +131675,19 @@
     "side": "away",
     "cover_line": 23.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 77,
+    "margin_home": 15,
+    "total": 169,
+    "winner": "Florida Gators",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -131656,7 +131704,7 @@
    "game_id": "401920897",
    "game_id_source": "espn",
    "start_time": "2026-12-12T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Villanova Wildcats",
     "abbr": "VILL",
@@ -131703,7 +131751,19 @@
     "side": "none",
     "cover_line": null
    },
-   "result": null,
+   "result": {
+    "home_score": 60,
+    "away_score": 52,
+    "margin_home": 8,
+    "total": 112,
+    "winner": "Villanova Wildcats",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": null,
+    "ou_result": null,
+    "ou_correct": null,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -131718,7 +131778,7 @@
    "game_id": "401920080",
    "game_id_source": "espn",
    "start_time": "2026-12-12T17:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "George Mason Patriots",
     "abbr": "GMU",
@@ -131777,7 +131837,19 @@
     "side": "away",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 70,
+    "margin_home": 9,
+    "total": 149,
+    "winner": "George Mason Patriots",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -131790,7 +131862,7 @@
    "game_id": "401911052",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "High Point Panthers",
     "abbr": "HPU",
@@ -131849,7 +131921,19 @@
     "side": "away",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 69,
+    "margin_home": 23,
+    "total": 161,
+    "winner": "High Point Panthers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -131867,7 +131951,7 @@
    "game_id": "401911398",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
@@ -131926,7 +132010,19 @@
     "side": "home",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 75,
+    "margin_home": -4,
+    "total": 146,
+    "winner": "Campbell Fighting Camels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -131939,7 +132035,7 @@
    "game_id": "401919813",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Long Island University Sharks",
     "abbr": "LIU",
@@ -131998,7 +132094,19 @@
     "side": "home",
     "cover_line": -5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 83,
+    "margin_home": 1,
+    "total": 167,
+    "winner": "Long Island University Sharks",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -132011,7 +132119,7 @@
    "game_id": "401920241",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
@@ -132070,7 +132178,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 87,
+    "margin_home": -12,
+    "total": 162,
+    "winner": "Dartmouth Big Green",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -132086,7 +132206,7 @@
    "game_id": "401921091",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Wagner Seahawks",
     "abbr": "WAG",
@@ -132145,7 +132265,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 62,
+    "away_score": 51,
+    "margin_home": 11,
+    "total": 113,
+    "winner": "Wagner Seahawks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 3.0
+   },
    "tags": []
   },
   {
@@ -132158,7 +132290,7 @@
    "game_id": "401923309",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Maine Black Bears",
     "abbr": "ME",
@@ -132211,7 +132343,19 @@
     "side": "home",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 49,
+    "away_score": 75,
+    "margin_home": -26,
+    "total": 124,
+    "winner": "Boston University Terriers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
@@ -132226,7 +132370,7 @@
    "game_id": "401928627",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tarleton State Texans",
     "abbr": "TAR",
@@ -132285,7 +132429,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 58,
+    "margin_home": 8,
+    "total": 124,
+    "winner": "Tarleton State Texans",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -132298,7 +132454,7 @@
    "game_id": "401916309",
    "game_id_source": "espn",
    "start_time": "2026-12-12T18:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "SMU Mustangs",
     "abbr": "SMU",
@@ -132357,7 +132513,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 84,
+    "margin_home": 1,
+    "total": 169,
+    "winner": "SMU Mustangs",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -132372,7 +132540,7 @@
    "game_id": "401911048",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Buffalo Bulls",
     "abbr": "BUF",
@@ -132425,7 +132593,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 45,
+    "margin_home": 28,
+    "total": 118,
+    "winner": "Buffalo Bulls",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -132438,7 +132618,7 @@
    "game_id": "401911049",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
@@ -132497,7 +132677,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 67,
+    "away_score": 44,
+    "margin_home": 23,
+    "total": 111,
+    "winner": "Eastern Michigan Eagles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -132512,7 +132704,7 @@
    "game_id": "401911050",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
@@ -132571,7 +132763,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 66,
+    "margin_home": 9,
+    "total": 141,
+    "winner": "Western Michigan Broncos",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -132586,7 +132790,7 @@
    "game_id": "401917908",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
@@ -132645,7 +132849,19 @@
     "side": "away",
     "cover_line": 42.5
    },
-   "result": null,
+   "result": {
+    "home_score": 109,
+    "away_score": 59,
+    "margin_home": 50,
+    "total": 168,
+    "winner": "Vanderbilt Commodores",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -132661,7 +132877,7 @@
    "game_id": "401917986",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
@@ -132720,7 +132936,19 @@
     "side": "away",
     "cover_line": 30.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 58,
+    "margin_home": 27,
+    "total": 143,
+    "winner": "Ole Miss Rebels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -132737,7 +132965,7 @@
    "game_id": "401919011",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tulane Green Wave",
     "abbr": "TULN",
@@ -132796,7 +133024,19 @@
     "side": "home",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 65,
+    "margin_home": 14,
+    "total": 144,
+    "winner": "Tulane Green Wave",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -132809,7 +133049,7 @@
    "game_id": "401919853",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
@@ -132868,7 +133108,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 72,
+    "margin_home": -6,
+    "total": 138,
+    "winner": "Stonehill Skyhawks",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -132881,7 +133133,7 @@
    "game_id": "401920465",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Providence Friars",
     "abbr": "PROV",
@@ -132940,7 +133192,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 97,
+    "away_score": 67,
+    "margin_home": 30,
+    "total": 164,
+    "winner": "Providence Friars",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -132955,7 +133219,7 @@
    "game_id": "401920918",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Lindenwood Lions",
     "abbr": "LIN",
@@ -133014,7 +133278,19 @@
     "side": "home",
     "cover_line": -5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 67,
+    "away_score": 61,
+    "margin_home": 6,
+    "total": 128,
+    "winner": "Lindenwood Lions",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "high_confidence"
    ]
@@ -133029,7 +133305,7 @@
    "game_id": "401921888",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Illinois Fighting Illini",
     "abbr": "ILL",
@@ -133088,7 +133364,19 @@
     "side": "away",
     "cover_line": 30.5
    },
-   "result": null,
+   "result": {
+    "home_score": 115,
+    "away_score": 63,
+    "margin_home": 52,
+    "total": 178,
+    "winner": "Illinois Fighting Illini",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 2.0
+   },
    "tags": [
     "value",
     "high_confidence",
@@ -133105,7 +133393,7 @@
    "game_id": "401922051",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Delaware State Hornets",
     "abbr": "DSU",
@@ -133164,7 +133452,19 @@
     "side": "home",
     "cover_line": -6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 80,
+    "margin_home": 11,
+    "total": 171,
+    "winner": "Delaware State Hornets",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -133181,7 +133481,7 @@
    "game_id": "401922227",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
@@ -133240,7 +133540,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 89,
+    "margin_home": -7,
+    "total": 171,
+    "winner": "North Florida Ospreys",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -133257,7 +133569,7 @@
    "game_id": "401924813",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Michigan State Spartans",
     "abbr": "MSU",
@@ -133316,7 +133628,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 55,
+    "margin_home": 28,
+    "total": 138,
+    "winner": "Michigan State Spartans",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value"
@@ -133332,7 +133656,7 @@
    "game_id": "401924861",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
@@ -133391,7 +133715,19 @@
     "side": "home",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 63,
+    "margin_home": 3,
+    "total": 129,
+    "winner": "Quinnipiac Bobcats",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -133404,7 +133740,7 @@
    "game_id": "401925816",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
@@ -133463,7 +133799,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 51,
+    "margin_home": 26,
+    "total": 128,
+    "winner": "Stony Brook Seawolves",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -133476,7 +133824,7 @@
    "game_id": "401925860",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Temple Owls",
     "abbr": "TEM",
@@ -133535,7 +133883,19 @@
     "side": "away",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 68,
+    "margin_home": 4,
+    "total": 140,
+    "winner": "Temple Owls",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "tournament"
    ]
@@ -133550,7 +133910,7 @@
    "game_id": "401906811",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oklahoma Sooners",
     "abbr": "OU",
@@ -133609,7 +133969,19 @@
     "side": "none",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 75,
+    "margin_home": 4,
+    "total": 154,
+    "winner": "Oklahoma Sooners",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -133624,7 +133996,7 @@
    "game_id": "401909746",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
@@ -133683,7 +134055,19 @@
     "side": "away",
     "cover_line": 24.5
    },
-   "result": null,
+   "result": {
+    "home_score": 132,
+    "away_score": 101,
+    "margin_home": 31,
+    "total": 233,
+    "winner": "Arizona Wildcats",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 2.0
+   },
    "tags": []
   },
   {
@@ -133696,7 +134080,7 @@
    "game_id": "401916321",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Notre Dame Fighting Irish",
     "abbr": "ND",
@@ -133755,7 +134139,19 @@
     "side": "none",
     "cover_line": 0.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 85,
+    "margin_home": 3,
+    "total": 173,
+    "winner": "Notre Dame Fighting Irish",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -133768,7 +134164,7 @@
    "game_id": "401920205",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
@@ -133827,7 +134223,19 @@
     "side": "home",
     "cover_line": -10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 82,
+    "margin_home": -11,
+    "total": 153,
+    "winner": "VCU Rams",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -133842,7 +134250,7 @@
    "game_id": "401925101",
    "game_id_source": "espn",
    "start_time": "2026-12-12T19:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Boise State Broncos",
     "abbr": "BOIS",
@@ -133895,7 +134303,19 @@
     "side": "away",
     "cover_line": 17.5
    },
-   "result": null,
+   "result": {
+    "home_score": 94,
+    "away_score": 62,
+    "margin_home": 32,
+    "total": 156,
+    "winner": "Boise State Broncos",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -133912,7 +134332,7 @@
    "game_id": "401909701",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Texas A&M Aggies",
     "abbr": "TA&M",
@@ -133971,7 +134391,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 95,
+    "away_score": 90,
+    "margin_home": 5,
+    "total": 185,
+    "winner": "Texas A&M Aggies",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "tournament"
    ]
@@ -133986,7 +134418,7 @@
    "game_id": "401918061",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "California Golden Bears",
     "abbr": "CAL",
@@ -134045,7 +134477,19 @@
     "side": "away",
     "cover_line": 16.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 72,
+    "margin_home": 18,
+    "total": 162,
+    "winner": "California Golden Bears",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -134058,7 +134502,7 @@
    "game_id": "401919740",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
@@ -134117,7 +134561,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 57,
+    "margin_home": 30,
+    "total": 144,
+    "winner": "Valparaiso Beacons",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -134134,7 +134590,7 @@
    "game_id": "401920853",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
@@ -134193,7 +134649,19 @@
     "side": "home",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 96,
+    "away_score": 84,
+    "margin_home": 12,
+    "total": 180,
+    "winner": "St. Thomas Tommies",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -134206,7 +134674,7 @@
    "game_id": "401925869",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
@@ -134265,7 +134733,19 @@
     "side": "away",
     "cover_line": 32.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 64,
+    "margin_home": 21,
+    "total": 149,
+    "winner": "Tulsa Golden Hurricane",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -134282,7 +134762,7 @@
    "game_id": "401926071",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
@@ -134341,7 +134821,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 47,
+    "margin_home": 21,
+    "total": 115,
+    "winner": "Eastern Illinois Panthers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -134358,7 +134850,7 @@
    "game_id": "401926871",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
@@ -134417,7 +134909,19 @@
     "side": "home",
     "cover_line": -5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 74,
+    "margin_home": -6,
+    "total": 142,
+    "winner": "UIC Flames",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "high_confidence"
    ]
@@ -134432,7 +134936,7 @@
    "game_id": "401929401",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
@@ -134491,7 +134995,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 67,
+    "margin_home": 1,
+    "total": 135,
+    "winner": "Oral Roberts Golden Eagles",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -134504,7 +135020,7 @@
    "game_id": "401929415",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:25Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgia State Panthers",
     "abbr": "GAST",
@@ -134563,7 +135079,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 80,
+    "margin_home": 5,
+    "total": 165,
+    "winner": "Georgia State Panthers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -134576,7 +135104,7 @@
    "game_id": "401906765",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Alabama Crimson Tide",
     "abbr": "ALA",
@@ -134635,7 +135163,19 @@
     "side": "none",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 83,
+    "margin_home": 7,
+    "total": 173,
+    "winner": "Alabama Crimson Tide",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -134650,7 +135190,7 @@
    "game_id": "401924915",
    "game_id_source": "espn",
    "start_time": "2026-12-12T20:45Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UNLV Rebels",
     "abbr": "UNLV",
@@ -134709,7 +135249,19 @@
     "side": "away",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 72,
+    "margin_home": -6,
+    "total": 138,
+    "winner": "Washington State Cougars",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -134724,7 +135276,7 @@
    "game_id": "401918952",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kentucky Wildcats",
     "abbr": "UK",
@@ -134783,7 +135335,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 66,
+    "margin_home": 2,
+    "total": 134,
+    "winner": "Kentucky Wildcats",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -134796,7 +135360,7 @@
    "game_id": "401920757",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
@@ -134855,7 +135419,19 @@
     "side": "away",
     "cover_line": 17.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 67,
+    "margin_home": 9,
+    "total": 143,
+    "winner": "South Carolina Gamecocks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -134868,7 +135444,7 @@
    "game_id": "401921162",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Furman Paladins",
     "abbr": "FUR",
@@ -134927,7 +135503,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 76,
+    "margin_home": 15,
+    "total": 167,
+    "winner": "Furman Paladins",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -134940,7 +135528,7 @@
    "game_id": "401922287",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Davidson Wildcats",
     "abbr": "DAV",
@@ -134999,7 +135587,19 @@
     "side": "away",
     "cover_line": 22.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 62,
+    "margin_home": 7,
+    "total": 131,
+    "winner": "Davidson Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -135012,7 +135612,7 @@
    "game_id": "401925091",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
@@ -135071,7 +135671,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 61,
+    "margin_home": 3,
+    "total": 125,
+    "winner": "Louisiana Tech Bulldogs",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -135084,7 +135696,7 @@
    "game_id": "401925901",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Hampton Pirates",
     "abbr": "HAMP",
@@ -135143,7 +135755,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 73,
+    "margin_home": 13,
+    "total": 159,
+    "winner": "Hampton Pirates",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -135156,7 +135780,7 @@
    "game_id": "401926074",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oregon Ducks",
     "abbr": "ORE",
@@ -135215,7 +135839,19 @@
     "side": "away",
     "cover_line": 20.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 65,
+    "margin_home": 14,
+    "total": 144,
+    "winner": "Oregon Ducks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -135228,7 +135864,7 @@
    "game_id": "401918079",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
@@ -135287,7 +135923,19 @@
     "side": "home",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 53,
+    "margin_home": 16,
+    "total": 122,
+    "winner": "TCU Horned Frogs",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -135300,7 +135948,7 @@
    "game_id": "401920162",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "BYU Cougars",
     "abbr": "BYU",
@@ -135353,7 +136001,19 @@
     "side": "none",
     "cover_line": 21.5
    },
-   "result": null,
+   "result": {
+    "home_score": 98,
+    "away_score": 57,
+    "margin_home": 41,
+    "total": 155,
+    "winner": "BYU Cougars",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -135366,7 +136026,7 @@
    "game_id": "401920891",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Rutgers Scarlet Knights",
     "abbr": "RUTG",
@@ -135425,7 +136085,19 @@
     "side": "none",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 67,
+    "margin_home": -3,
+    "total": 131,
+    "winner": "Seton Hall Pirates",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -135438,7 +136110,7 @@
    "game_id": "401921014",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
@@ -135491,7 +136163,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 67,
+    "away_score": 66,
+    "margin_home": 1,
+    "total": 133,
+    "winner": "Southeast Missouri State Redhawks",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -135504,7 +136188,7 @@
    "game_id": "401921068",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
@@ -135563,7 +136247,19 @@
     "side": "none",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 52,
+    "away_score": 64,
+    "margin_home": -12,
+    "total": 116,
+    "winner": "San Francisco Dons",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -135576,7 +136272,7 @@
    "game_id": "401921889",
    "game_id_source": "espn",
    "start_time": "2026-12-12T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Michigan Wolverines",
     "abbr": "MICH",
@@ -135635,7 +136331,19 @@
     "side": "away",
     "cover_line": 17.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 74,
+    "margin_home": 16,
+    "total": 164,
+    "winner": "Michigan Wolverines",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -135652,7 +136360,7 @@
    "game_id": "401909722",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Syracuse Orange",
     "abbr": "SYR",
@@ -135711,7 +136419,19 @@
     "side": "none",
     "cover_line": 23.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 51,
+    "margin_home": 40,
+    "total": 142,
+    "winner": "Syracuse Orange",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -135724,7 +136444,7 @@
    "game_id": "401917569",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Pacific Tigers",
     "abbr": "PAC",
@@ -135783,7 +136503,19 @@
     "side": "home",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 57,
+    "margin_home": 20,
+    "total": 134,
+    "winner": "Pacific Tigers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -135796,7 +136528,7 @@
    "game_id": "401921035",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
@@ -135855,7 +136587,19 @@
     "side": "away",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 78,
+    "margin_home": -10,
+    "total": 146,
+    "winner": "UNC Wilmington Seahawks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -2.0
+   },
    "tags": []
   },
   {
@@ -135868,7 +136612,7 @@
    "game_id": "401926109",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
@@ -135927,7 +136671,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 72,
+    "margin_home": 3,
+    "total": 147,
+    "winner": "Jacksonville State Gamecocks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -135944,7 +136700,7 @@
    "game_id": "401920126",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
@@ -136003,7 +136759,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 60,
+    "away_score": 61,
+    "margin_home": -1,
+    "total": 121,
+    "winner": "Montana Grizzlies",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -136016,7 +136784,7 @@
    "game_id": "401922266",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
@@ -136075,7 +136843,19 @@
     "side": "none",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 94,
+    "away_score": 87,
+    "margin_home": 7,
+    "total": 181,
+    "winner": "South Dakota State Jackrabbits",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -136088,7 +136868,7 @@
    "game_id": "401906872",
    "game_id_source": "espn",
    "start_time": "2026-12-12T22:50Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Texas Longhorns",
     "abbr": "TEX",
@@ -136147,7 +136927,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 80,
+    "margin_home": 5,
+    "total": 165,
+    "winner": "Texas Longhorns",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -136165,7 +136957,7 @@
    "game_id": "401909549",
    "game_id_source": "espn",
    "start_time": "2026-12-12T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Xavier Musketeers",
     "abbr": "XAV",
@@ -136218,7 +137010,19 @@
     "side": "away",
     "cover_line": 23.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 73,
+    "margin_home": 19,
+    "total": 165,
+    "winner": "Xavier Musketeers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -136235,7 +137039,7 @@
    "game_id": "401911245",
    "game_id_source": "espn",
    "start_time": "2026-12-12T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Richmond Spiders",
     "abbr": "RICH",
@@ -136294,7 +137098,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 68,
+    "margin_home": 19,
+    "total": 155,
+    "winner": "Richmond Spiders",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -136307,7 +137123,7 @@
    "game_id": "401906797",
    "game_id_source": "espn",
    "start_time": "2026-12-12T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Marquette Golden Eagles",
     "abbr": "MARQ",
@@ -136366,7 +137182,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 59,
+    "margin_home": 14,
+    "total": 132,
+    "winner": "Marquette Golden Eagles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -136379,7 +137207,7 @@
    "game_id": "401909510",
    "game_id_source": "espn",
    "start_time": "2026-12-12T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
@@ -136438,7 +137266,19 @@
     "side": "home",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 84,
+    "margin_home": 2,
+    "total": 170,
+    "winner": "Saint Louis Billikens",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -136451,7 +137291,7 @@
    "game_id": "401917568",
    "game_id_source": "espn",
    "start_time": "2026-12-12T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "New Mexico Lobos",
     "abbr": "UNM",
@@ -136510,7 +137350,19 @@
     "side": "away",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 91,
+    "margin_home": 1,
+    "total": 183,
+    "winner": "New Mexico Lobos",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -136523,7 +137375,7 @@
    "game_id": "401911051",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
@@ -136582,7 +137434,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 71,
+    "margin_home": 4,
+    "total": 146,
+    "winner": "Kent State Golden Flashes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -136597,7 +137461,7 @@
    "game_id": "401911191",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Dayton Flyers",
     "abbr": "DAY",
@@ -136656,7 +137520,19 @@
     "side": "none",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 81,
+    "margin_home": -4,
+    "total": 158,
+    "winner": "South Florida Bulls",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -136669,7 +137545,7 @@
    "game_id": "401919025",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
@@ -136728,7 +137604,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 68,
+    "margin_home": 21,
+    "total": 157,
+    "winner": "Western Kentucky Hilltoppers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -136741,7 +137629,7 @@
    "game_id": "401920778",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Iona Gaels",
     "abbr": "IONA",
@@ -136800,7 +137688,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 48,
+    "margin_home": 21,
+    "total": 117,
+    "winner": "Iona Gaels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -136813,7 +137713,7 @@
    "game_id": "401921690",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Nebraska Cornhuskers",
     "abbr": "NEB",
@@ -136866,7 +137766,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 75,
+    "margin_home": 8,
+    "total": 158,
+    "winner": "Nebraska Cornhuskers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -136881,7 +137793,7 @@
    "game_id": "401923319",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
@@ -136940,7 +137852,19 @@
     "side": "none",
     "cover_line": -10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 104,
+    "margin_home": -32,
+    "total": 176,
+    "winner": "Siena Saints",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -136953,7 +137877,7 @@
    "game_id": "401926118",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
@@ -137012,7 +137936,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 57,
+    "margin_home": 16,
+    "total": 130,
+    "winner": "Presbyterian Blue Hose",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 4.0
+   },
    "tags": []
   },
   {
@@ -137025,7 +137961,7 @@
    "game_id": "401920283",
    "game_id_source": "espn",
    "start_time": "2026-12-13T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
@@ -137084,7 +138020,19 @@
     "side": "away",
     "cover_line": 21.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 67,
+    "margin_home": 18,
+    "total": 152,
+    "winner": "Duquesne Dukes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -137097,7 +138045,7 @@
    "game_id": "401909792",
    "game_id_source": "espn",
    "start_time": "2026-12-13T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UConn Huskies",
     "abbr": "CONN",
@@ -137156,7 +138104,19 @@
     "side": "away",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 77,
+    "margin_home": 7,
+    "total": 161,
+    "winner": "UConn Huskies",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -137173,7 +138133,7 @@
    "game_id": "401920957",
    "game_id_source": "espn",
    "start_time": "2026-12-13T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Little Rock Trojans",
     "abbr": "LR",
@@ -137226,7 +138186,19 @@
     "side": "home",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 99,
+    "margin_home": -6,
+    "total": 192,
+    "winner": "Southern Illinois Salukis",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -137239,7 +138211,7 @@
    "game_id": "401921178",
    "game_id_source": "espn",
    "start_time": "2026-12-13T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
@@ -137292,7 +138264,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 66,
+    "margin_home": 3,
+    "total": 135,
+    "winner": "Loyola Chicago Ramblers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -137305,7 +138289,7 @@
    "game_id": "401924747",
    "game_id_source": "espn",
    "start_time": "2026-12-13T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
@@ -137364,7 +138348,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 60,
+    "away_score": 51,
+    "margin_home": 9,
+    "total": 111,
+    "winner": "UC Santa Barbara Gauchos",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -137379,7 +138375,7 @@
    "game_id": "401909766",
    "game_id_source": "espn",
    "start_time": "2026-12-13T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Colorado Buffaloes",
     "abbr": "COLO",
@@ -137438,7 +138434,19 @@
     "side": "away",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 72,
+    "margin_home": -2,
+    "total": 142,
+    "winner": "Central Arkansas Bears",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -137451,7 +138459,7 @@
    "game_id": "401911476",
    "game_id_source": "espn",
    "start_time": "2026-12-13T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
@@ -137510,7 +138518,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 71,
+    "margin_home": 11,
+    "total": 153,
+    "winner": "San Jos\u00e9 State Spartans",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -137595,7 +138615,7 @@
    "game_id": "401911462",
    "game_id_source": "espn",
    "start_time": "2026-12-13T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
@@ -137654,7 +138674,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 64,
+    "margin_home": 15,
+    "total": 143,
+    "winner": "Nevada Wolf Pack",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -137671,7 +138703,7 @@
    "game_id": "401920301",
    "game_id_source": "espn",
    "start_time": "2026-12-13T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
@@ -137724,7 +138756,19 @@
     "side": "away",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 72,
+    "margin_home": 10,
+    "total": 154,
+    "winner": "Cal State Northridge Matadors",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -137737,7 +138781,7 @@
    "game_id": "401925714",
    "game_id_source": "espn",
    "start_time": "2026-12-13T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Utah State Aggies",
     "abbr": "USU",
@@ -137796,7 +138840,19 @@
     "side": "away",
     "cover_line": 31.5
    },
-   "result": null,
+   "result": {
+    "home_score": 127,
+    "away_score": 72,
+    "margin_home": 55,
+    "total": 199,
+    "winner": "Utah State Aggies",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -137939,6 +138995,1900 @@
    },
    "result": null,
    "tags": []
+  },
+  {
+   "id": "cbb:401920432",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920432",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T17:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Virginia Cavaliers",
+    "abbr": "UVA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+    "record": "10-1",
+    "rank": 11
+   },
+   "away": {
+    "name": "Western Carolina Catamounts",
+    "abbr": "WCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+    "record": "6-5",
+    "rank": null
+   },
+   "venue": "John Paul Jones Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "CW",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -23.9,
+    "total": 149.8,
+    "home_score": 86.8,
+    "away_score": 63.0,
+    "home_win_prob": 98.5,
+    "confidence": 64.5,
+    "tempo": 68.9,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Virginia Cavaliers",
+     "abbr": "UVA",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -27.5,
+    "total": 148.5,
+    "favorite": "Virginia Cavaliers",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -3.6,
+    "total": 1.3,
+    "value_rating": 3.6,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 27.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value"
+   ]
+  },
+  {
+   "id": "cbb:401922214",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401922214",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T17:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Florida Gulf Coast Eagles",
+    "abbr": "FGCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
+    "record": "4-7",
+    "rank": null
+   },
+   "away": {
+    "name": "Alcorn State Braves",
+    "abbr": "ALCN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+    "record": "0-10",
+    "rank": null
+   },
+   "venue": "Alico Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -15.4,
+    "total": 150.8,
+    "home_score": 83.1,
+    "away_score": 67.7,
+    "home_win_prob": 91.9,
+    "confidence": 70.4,
+    "tempo": 70.6,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Florida Gulf Coast Eagles",
+     "abbr": "FGCU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -20.5,
+    "total": 152.5,
+    "favorite": "Florida Gulf Coast Eagles",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -5.1,
+    "total": -1.7,
+    "value_rating": 5.1,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 20.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401918983",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401918983",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T18:00Z",
+   "status": "pending",
+   "home": {
+    "name": "App State Mountaineers",
+    "abbr": "APP",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+    "record": "7-4",
+    "rank": null
+   },
+   "away": {
+    "name": "East Carolina Pirates",
+    "abbr": "ECU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "record": "5-6",
+    "rank": null
+   },
+   "venue": "Holmes Convocation Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -6.0,
+    "total": 137.7,
+    "home_score": 71.9,
+    "away_score": 65.8,
+    "home_win_prob": 70.9,
+    "confidence": 62.2,
+    "tempo": 67.1,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "App State Mountaineers",
+     "abbr": "APP",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 139.5,
+    "favorite": "Appalachian St Mountaineers",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.5,
+    "total": -1.8,
+    "value_rating": 0.5,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": 5.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401920386",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920386",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T18:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Virginia Tech Hokies",
+    "abbr": "VT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+    "record": "8-3",
+    "rank": null
+   },
+   "away": {
+    "name": "Radford Highlanders",
+    "abbr": "RAD",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+    "record": "5-6",
+    "rank": null
+   },
+   "venue": "Cassell Coliseum",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ACCNX",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -19.5,
+    "total": 146.7,
+    "home_score": 83.1,
+    "away_score": 63.6,
+    "home_win_prob": 96.2,
+    "confidence": 50.0,
+    "tempo": 68.1,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Virginia Tech Hokies",
+     "abbr": "VT",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -19.5,
+    "total": 145.5,
+    "favorite": "Virginia Tech Hokies",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.0,
+    "total": 1.2,
+    "value_rating": 0.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": 19.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401921246",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921246",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T18:00Z",
+   "status": "pending",
+   "home": {
+    "name": "West Florida Argonauts",
+    "abbr": "UWF",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+    "record": "4-7",
+    "rank": null
+   },
+   "away": {
+    "name": "Navy Midshipmen",
+    "abbr": "NAVY",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+    "record": "6-6",
+    "rank": null
+   },
+   "venue": "UWF Field House",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -4.8,
+    "total": 135.2,
+    "home_score": 70.0,
+    "away_score": 65.2,
+    "home_win_prob": 66.7,
+    "confidence": 63.0,
+    "tempo": 65.4,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "West Florida Argonauts",
+     "abbr": "UWF",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 134.5,
+    "favorite": "West Florida Argonauts",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -0.7,
+    "total": 0.7,
+    "value_rating": 0.7,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 5.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401906787",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401906787",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Georgia Bulldogs",
+    "abbr": "UGA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "record": "7-3",
+    "rank": null
+   },
+   "away": {
+    "name": "Alabama A&M Bulldogs",
+    "abbr": "AAMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+    "record": "5-4",
+    "rank": null
+   },
+   "venue": "Stegeman Coliseum",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "SECN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -20.8,
+    "total": 148.9,
+    "home_score": 84.9,
+    "away_score": 64.1,
+    "home_win_prob": 97.0,
+    "confidence": 73.0,
+    "tempo": 68.2,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Georgia Bulldogs",
+     "abbr": "UGA",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -27.5,
+    "total": 151.5,
+    "favorite": "Georgia Bulldogs",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -6.7,
+    "total": -2.6,
+    "value_rating": 6.7,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 27.5
+   },
+   "result": null,
+   "tags": [
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401912218",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401912218",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Maryland Eastern Shore Hawks",
+    "abbr": "UMES",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2379.png",
+    "record": "2-11",
+    "rank": null
+   },
+   "away": {
+    "name": "American University Eagles",
+    "abbr": "AMER",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+    "record": "6-6",
+    "rank": null
+   },
+   "venue": "Hytche Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "MEAC Network",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 12.3,
+    "total": 132.5,
+    "home_score": 60.1,
+    "away_score": 72.4,
+    "home_win_prob": 13.2,
+    "confidence": 59.9,
+    "tempo": 65.3,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "American University Eagles",
+     "abbr": "AMER",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 13.5,
+    "total": 130.5,
+    "favorite": "American Eagles",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 1.2,
+    "total": 2.0,
+    "value_rating": 1.2,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -13.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401921136",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921136",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Texas Tech Red Raiders",
+    "abbr": "TTU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+    "record": "8-1",
+    "rank": 8
+   },
+   "away": {
+    "name": "USC Trojans",
+    "abbr": "USC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "record": "10-1",
+    "rank": 22
+   },
+   "venue": "Ariat Arena",
+   "neutral_site": true,
+   "conference_game": false,
+   "broadcast": "ESPN2",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -3.2,
+    "total": 142.2,
+    "home_score": 72.7,
+    "away_score": 69.5,
+    "home_win_prob": 61.6,
+    "confidence": 68.0,
+    "tempo": 69.6,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Texas Tech Red Raiders",
+     "abbr": "TTU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 144.5,
+    "favorite": "Texas Tech Red Raiders",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -2.3,
+    "total": -2.3,
+    "value_rating": 2.3,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 5.5
+   },
+   "result": null,
+   "tags": [
+    "tournament"
+   ]
+  },
+  {
+   "id": "cbb:401926832",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401926832",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Robert Morris Colonials",
+    "abbr": "RMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+    "record": "2-9",
+    "rank": null
+   },
+   "away": {
+    "name": "Monmouth Hawks",
+    "abbr": "MONM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+    "record": "1-9",
+    "rank": null
+   },
+   "venue": "UPMC Events Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -0.5,
+    "total": 133.0,
+    "home_score": 66.8,
+    "away_score": 66.2,
+    "home_win_prob": 51.9,
+    "confidence": 68.1,
+    "tempo": 68.2,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Robert Morris Colonials",
+     "abbr": "RMU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": 1.5,
+    "total": 136.5,
+    "favorite": "Monmouth Hawks",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 2.0,
+    "total": -3.5,
+    "value_rating": 2.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -1.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401917972",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401917972",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T20:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Utah Utes",
+    "abbr": "UTAH",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+    "record": "4-5",
+    "rank": null
+   },
+   "away": {
+    "name": "Abilene Christian Wildcats",
+    "abbr": "ACU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+    "record": "7-4",
+    "rank": null
+   },
+   "venue": "Jon M. Huntsman Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -11.1,
+    "total": 141.7,
+    "home_score": 76.4,
+    "away_score": 65.3,
+    "home_win_prob": 84.4,
+    "confidence": 59.4,
+    "tempo": 67.0,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Utah Utes",
+     "abbr": "UTAH",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -12.5,
+    "total": 140.5,
+    "favorite": "Utah Utes",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.4,
+    "total": 1.2,
+    "value_rating": 1.4,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 12.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401921769",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921769",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T20:00Z",
+   "status": "pending",
+   "home": {
+    "name": "West Virginia Mountaineers",
+    "abbr": "WVU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "record": "8-2",
+    "rank": null
+   },
+   "away": {
+    "name": "Coppin State Eagles",
+    "abbr": "COPP",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+    "record": "3-9",
+    "rank": null
+   },
+   "venue": "Hope Coliseum",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -32.2,
+    "total": 137.0,
+    "home_score": 84.6,
+    "away_score": 52.4,
+    "home_win_prob": 99.8,
+    "confidence": 74.0,
+    "tempo": 66.3,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "West Virginia Mountaineers",
+     "abbr": "WVU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -40.5,
+    "total": 135.5,
+    "favorite": "West Virginia Mountaineers",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -8.3,
+    "total": 1.5,
+    "value_rating": 8.3,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 40.5
+   },
+   "result": null,
+   "tags": [
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401925053",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401925053",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T20:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+    "record": "5-5",
+    "rank": null
+   },
+   "away": {
+    "name": "LSU New Orleans Privateers",
+    "abbr": "NOLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
+    "record": "3-7",
+    "rank": null
+   },
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -3.5,
+    "total": 146.5,
+    "home_score": 75.0,
+    "away_score": 71.5,
+    "home_win_prob": 62.6,
+    "confidence": 63.9,
+    "tempo": 70.2,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Grambling Tigers",
+     "abbr": "GRAM",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -4.5,
+    "total": 146.5,
+    "favorite": "Grambling St Tigers",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.0,
+    "total": 0.0,
+    "value_rating": 1.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 4.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401921705",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921705",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T20:30Z",
+   "status": "pending",
+   "home": {
+    "name": "Houston Cougars",
+    "abbr": "HOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "record": "11-0",
+    "rank": 1
+   },
+   "away": {
+    "name": "LSU Tigers",
+    "abbr": "LSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+    "record": "10-0",
+    "rank": 14
+   },
+   "venue": "Toyota Center (Houston)",
+   "neutral_site": true,
+   "conference_game": false,
+   "broadcast": "ESPN",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -8.8,
+    "total": 149.7,
+    "home_score": 79.2,
+    "away_score": 70.4,
+    "home_win_prob": 78.7,
+    "confidence": 70.9,
+    "tempo": 68.8,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Houston Cougars",
+     "abbr": "HOU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -11.5,
+    "total": 144.5,
+    "favorite": "Houston Cougars",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -2.7,
+    "total": 5.2,
+    "value_rating": 2.7,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 11.5
+   },
+   "result": null,
+   "tags": [
+    "high_confidence",
+    "tournament"
+   ]
+  },
+  {
+   "id": "cbb:401917572",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401917572",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Portland Pilots",
+    "abbr": "PORT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
+    "record": "6-5",
+    "rank": null
+   },
+   "away": {
+    "name": "Eastern Washington Eagles",
+    "abbr": "EWU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+    "record": "3-8",
+    "rank": null
+   },
+   "venue": "Chiles Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -6.4,
+    "total": 148.3,
+    "home_score": 77.4,
+    "away_score": 70.9,
+    "home_win_prob": 72.0,
+    "confidence": 71.7,
+    "tempo": 70.6,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Portland Pilots",
+     "abbr": "PORT",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -3.5,
+    "total": 155.5,
+    "favorite": "Portland Pilots",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 2.9,
+    "total": -7.2,
+    "value_rating": 2.9,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": 3.5
+   },
+   "result": null,
+   "tags": [
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401920698",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920698",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Vermont Catamounts",
+    "abbr": "UVM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+    "record": "4-9",
+    "rank": null
+   },
+   "away": {
+    "name": "Northeastern Huskies",
+    "abbr": "NE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+    "record": "4-7",
+    "rank": null
+   },
+   "venue": "Patrick Gymnasium",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -2.2,
+    "total": 155.2,
+    "home_score": 78.7,
+    "away_score": 76.5,
+    "home_win_prob": 58.0,
+    "confidence": 65.1,
+    "tempo": 67.3,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Vermont Catamounts",
+     "abbr": "UVM",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -3.5,
+    "total": 149.5,
+    "favorite": "Vermont Catamounts",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.3,
+    "total": 5.7,
+    "value_rating": 1.3,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 3.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401920712",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920712",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Eastern Kentucky Colonels",
+    "abbr": "EKU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+    "record": "5-6",
+    "rank": null
+   },
+   "away": {
+    "name": "Lipscomb Bisons",
+    "abbr": "LIP",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
+    "record": "5-7",
+    "rank": null
+   },
+   "venue": "Baptist Health Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -1.5,
+    "total": 149.9,
+    "home_score": 75.7,
+    "away_score": 74.2,
+    "home_win_prob": 55.5,
+    "confidence": 72.1,
+    "tempo": 70.6,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Eastern Kentucky Colonels",
+     "abbr": "EKU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": 1.5,
+    "total": 156.5,
+    "favorite": "Lipscomb Bisons",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 3.0,
+    "total": -6.6,
+    "value_rating": 3.0,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -1.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401920801",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920801",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Auburn Tigers",
+    "abbr": "AUB",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "record": "6-3",
+    "rank": null
+   },
+   "away": {
+    "name": "Alabama State Hornets",
+    "abbr": "ALST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+    "record": "3-7",
+    "rank": null
+   },
+   "venue": "Neville Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "SECN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -25.7,
+    "total": 146.1,
+    "home_score": 85.9,
+    "away_score": 60.2,
+    "home_win_prob": 99.0,
+    "confidence": 53.0,
+    "tempo": 67.4,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Auburn Tigers",
+     "abbr": "AUB",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -36.5,
+    "total": 143.5,
+    "favorite": "Auburn Tigers",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -10.8,
+    "total": 2.6,
+    "value_rating": 10.8,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 36.5
+   },
+   "result": null,
+   "tags": [
+    "value"
+   ]
+  },
+  {
+   "id": "cbb:401920873",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920873",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "NJIT Highlanders",
+    "abbr": "NJIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+    "record": "3-10",
+    "rank": null
+   },
+   "away": {
+    "name": "Drexel Dragons",
+    "abbr": "DREX",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+    "record": "4-5",
+    "rank": null
+   },
+   "venue": "Joel & Diane Bloom Wellness and Events Center",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 3.4,
+    "total": 137.2,
+    "home_score": 66.9,
+    "away_score": 70.3,
+    "home_win_prob": 38.0,
+    "confidence": 63.6,
+    "tempo": 67.6,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Drexel Dragons",
+     "abbr": "DREX",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 4.5,
+    "total": 133.5,
+    "favorite": "Drexel Dragons",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 1.1,
+    "total": 3.7,
+    "value_rating": 1.1,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -4.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401921421",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921421",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T21:30Z",
+   "status": "pending",
+   "home": {
+    "name": "North Texas Mean Green",
+    "abbr": "UNT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "record": "7-3",
+    "rank": null
+   },
+   "away": {
+    "name": "Texas State Bobcats",
+    "abbr": "TXST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+    "record": "12-1",
+    "rank": null
+   },
+   "venue": "Ariat Arena",
+   "neutral_site": true,
+   "conference_game": false,
+   "broadcast": "ESPN2",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 4.9,
+    "total": 136.9,
+    "home_score": 66.0,
+    "away_score": 70.9,
+    "home_win_prob": 32.9,
+    "confidence": 65.4,
+    "tempo": 65.8,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Texas State Bobcats",
+     "abbr": "TXST",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 3.5,
+    "total": 133.5,
+    "favorite": "Texas State Bobcats",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.4,
+    "total": 3.4,
+    "value_rating": 1.4,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": -3.5
+   },
+   "result": null,
+   "tags": [
+    "tournament"
+   ]
+  },
+  {
+   "id": "cbb:401919789",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401919789",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Fairfield Stags",
+    "abbr": "FAIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+    "record": "7-4",
+    "rank": null
+   },
+   "away": {
+    "name": "Le Moyne Dolphins",
+    "abbr": "LEM",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+    "record": "4-8",
+    "rank": null
+   },
+   "venue": "Leo D. Mahoney Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -7.5,
+    "total": 137.5,
+    "home_score": 72.5,
+    "away_score": 65.0,
+    "home_win_prob": 75.1,
+    "confidence": 63.8,
+    "tempo": 68.6,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Fairfield Stags",
+     "abbr": "FAIR",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -6.5,
+    "total": 140.5,
+    "favorite": "Fairfield Stags",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 1.0,
+    "total": -3.0,
+    "value_rating": 1.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": 6.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401920352",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920352",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Sacramento State Hornets",
+    "abbr": "SAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+    "record": "2-6",
+    "rank": null
+   },
+   "away": {
+    "name": "Pepperdine Waves",
+    "abbr": "PEPP",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+    "record": "8-4",
+    "rank": null
+   },
+   "venue": "Hornet Pavilion",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 0.0,
+    "total": 152.5,
+    "home_score": 76.3,
+    "away_score": 76.3,
+    "home_win_prob": 49.9,
+    "confidence": 75.9,
+    "tempo": 69.5,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Pepperdine Waves",
+     "abbr": "PEPP",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 4.5,
+    "total": 153.5,
+    "favorite": "Pepperdine Waves",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 4.5,
+    "total": -1.0,
+    "value_rating": 4.5,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -4.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401921270",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921270",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Loyola Maryland Greyhounds",
+    "abbr": "L-MD",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+    "record": "3-7",
+    "rank": null
+   },
+   "away": {
+    "name": "Central Connecticut Blue Devils",
+    "abbr": "CCSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+    "record": "6-4",
+    "rank": null
+   },
+   "venue": "Reitz Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 1.0,
+    "total": 130.5,
+    "home_score": 64.8,
+    "away_score": 65.7,
+    "home_win_prob": 46.5,
+    "confidence": 62.1,
+    "tempo": 65.2,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Central Connecticut Blue Devils",
+     "abbr": "CCSU",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 1.5,
+    "total": 131.5,
+    "favorite": "Central Connecticut St Blue Devils",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.5,
+    "total": -1.0,
+    "value_rating": 0.5,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": -1.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401927376",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401927376",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Illinois State Redbirds",
+    "abbr": "ILST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+    "record": "6-5",
+    "rank": null
+   },
+   "away": {
+    "name": "North Dakota State Bison",
+    "abbr": "NDSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+    "record": "4-10",
+    "rank": null
+   },
+   "venue": "CEFCU Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -12.8,
+    "total": 152.5,
+    "home_score": 82.6,
+    "away_score": 69.9,
+    "home_win_prob": 87.7,
+    "confidence": 56.1,
+    "tempo": 66.4,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Illinois State Redbirds",
+     "abbr": "ILST",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -12.5,
+    "total": 148.5,
+    "favorite": "Illinois St Redbirds",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.3,
+    "total": 4.0,
+    "value_rating": 0.3,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": 12.5
+   },
+   "result": null,
+   "tags": []
+  },
+  {
+   "id": "cbb:401929360",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401929360",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Arkansas Razorbacks",
+    "abbr": "ARK",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+    "record": "7-3",
+    "rank": null
+   },
+   "away": {
+    "name": "UT Arlington Mavericks",
+    "abbr": "UTA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+    "record": "6-4",
+    "rank": null
+   },
+   "venue": "Bud Walton Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "SECN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -19.9,
+    "total": 151.5,
+    "home_score": 85.7,
+    "away_score": 65.8,
+    "home_win_prob": 96.5,
+    "confidence": 64.4,
+    "tempo": 69.3,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Arkansas Razorbacks",
+     "abbr": "ARK",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -23.5,
+    "total": 156.5,
+    "favorite": "Arkansas Razorbacks",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -3.6,
+    "total": -5.0,
+    "value_rating": 3.6,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 23.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value"
+   ]
+  },
+  {
+   "id": "cbb:401909779",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401909779",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T23:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Iowa State Cyclones",
+    "abbr": "ISU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+    "record": "7-3",
+    "rank": null
+   },
+   "away": {
+    "name": "North Carolina Central Eagles",
+    "abbr": "NCCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
+    "record": "3-9",
+    "rank": null
+   },
+   "venue": "Hilton Coliseum",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -34.0,
+    "total": 134.4,
+    "home_score": 84.2,
+    "away_score": 50.2,
+    "home_win_prob": 99.9,
+    "confidence": 74.0,
+    "tempo": 67.2,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Iowa State Cyclones",
+     "abbr": "ISU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -41.5,
+    "total": 136.5,
+    "favorite": "Iowa State Cyclones",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -7.5,
+    "total": -2.1,
+    "value_rating": 7.5,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 41.5
+   },
+   "result": null,
+   "tags": [
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401920729",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401920729",
+   "game_id_source": "espn",
+   "start_time": "2026-12-13T23:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Iowa Hawkeyes",
+    "abbr": "IOWA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "record": "6-4",
+    "rank": null
+   },
+   "away": {
+    "name": "Western Illinois Leathernecks",
+    "abbr": "WIU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+    "record": "3-10",
+    "rank": null
+   },
+   "venue": "Carver-Hawkeye Arena",
+   "neutral_site": false,
+   "conference_game": false,
+   "broadcast": "BTN",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -26.9,
+    "total": 135.3,
+    "home_score": 81.1,
+    "away_score": 54.2,
+    "home_win_prob": 99.3,
+    "confidence": 74.0,
+    "tempo": 63.5,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Iowa Hawkeyes",
+     "abbr": "IOWA",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -33.5,
+    "total": 132.5,
+    "favorite": "Iowa Hawkeyes",
+    "bookmaker": "draftkings",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -6.6,
+    "total": 2.8,
+    "value_rating": 6.6,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 33.5
+   },
+   "result": null,
+   "tags": [
+    "value",
+    "high_confidence"
+   ]
+  },
+  {
+   "id": "cbb:401917571",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401917571",
+   "game_id_source": "espn",
+   "start_time": "2026-12-14T00:00Z",
+   "status": "pending",
+   "home": {
+    "name": "McNeese Cowboys",
+    "abbr": "MCN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+    "record": "7-2",
+    "rank": null
+   },
+   "away": {
+    "name": "Loyola Marymount Lions",
+    "abbr": "LMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+    "record": "6-6",
+    "rank": null
+   },
+   "venue": "Lee's Family Forum",
+   "neutral_site": true,
+   "conference_game": false,
+   "broadcast": "BallerTV",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -3.4,
+    "total": 146.2,
+    "home_score": 74.8,
+    "away_score": 71.4,
+    "home_win_prob": 62.0,
+    "confidence": 62.5,
+    "tempo": 67.6,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "McNeese Cowboys",
+     "abbr": "MCN",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -2.5,
+    "total": 144.5,
+    "favorite": "MCN -2.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.9,
+    "total": 1.7,
+    "value_rating": 0.9,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": 2.5
+   },
+   "result": null,
+   "tags": [
+    "tournament"
+   ]
+  },
+  {
+   "id": "cbb:401921890",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-13",
+   "game_id": "401921890",
+   "game_id_source": "espn",
+   "start_time": "2026-12-14T01:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Washington Huskies",
+    "abbr": "WASH",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "record": "7-4",
+    "rank": null
+   },
+   "away": {
+    "name": "UCLA Bruins",
+    "abbr": "UCLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "record": "9-1",
+    "rank": 12
+   },
+   "venue": "Alaska Airlines Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "BTN",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 6.6,
+    "total": 148.5,
+    "home_score": 70.9,
+    "away_score": 77.6,
+    "home_win_prob": 27.3,
+    "confidence": 71.5,
+    "tempo": 67.9,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "UCLA Bruins",
+     "abbr": "UCLA",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 9.5,
+    "total": 145.5,
+    "favorite": "UCLA Bruins",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 2.9,
+    "total": 3.0,
+    "value_rating": 2.9,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -9.5
+   },
+   "result": null,
+   "tags": [
+    "high_confidence",
+    "conference"
+   ]
   }
  ]
 }
