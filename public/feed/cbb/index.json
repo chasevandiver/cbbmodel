@@ -7,7 +7,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-13T00:11:06.001624-05:00",
+ "generated_at": "2026-12-13T00:36:24.817602-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "files": {
@@ -21,8 +21,8 @@
    "label": "2026-27",
    "file": "season-2027.json",
    "records": 1705,
-   "final": 1669,
-   "pending": 31,
+   "final": 1670,
+   "pending": 30,
    "no_result": 5
   },
   {
@@ -41,7 +41,7 @@
   "pending": 28
  },
  "summary": {
-  "total_graded": 1669,
+  "total_graded": 1670,
   "ats_graded": 1380,
   "ats": {
    "w": 765,
@@ -51,15 +51,15 @@
   },
   "su": {
    "correct": 1242,
-   "total": 1669,
+   "total": 1670,
    "pct": 74.4
   },
   "ou": {
    "over": 794,
-   "under": 854,
+   "under": 855,
    "push": 0,
-   "model_correct": 844,
-   "model_gradeable": 1648,
+   "model_correct": 845,
+   "model_gradeable": 1649,
    "model_pct": 51.2
   },
   "by_confidence": {
@@ -101,11 +101,11 @@
    "beat_or_matched_pct": 79.2
   },
   "calibration": {
-   "n": 1648,
-   "model_mae": 9.58,
+   "n": 1649,
+   "model_mae": 9.57,
    "market_mae": 9.37,
-   "intercept": -0.7,
-   "model_weight": 0.311,
+   "intercept": -0.69,
+   "model_weight": 0.31,
    "market_weight": 0.753,
    "ats_by_edge": {
     "0-2": {
@@ -132,7 +132,7 @@
   }
  },
  "all_time": {
-  "total_graded": 2387,
+  "total_graded": 2388,
   "ats_graded": 1986,
   "ats": {
    "w": 1073,
@@ -142,15 +142,15 @@
   },
   "su": {
    "correct": 1710,
-   "total": 2387,
+   "total": 2388,
    "pct": 71.6
   },
   "ou": {
    "over": 1144,
-   "under": 1212,
+   "under": 1213,
    "push": 0,
-   "model_correct": 1201,
-   "model_gradeable": 2356,
+   "model_correct": 1202,
+   "model_gradeable": 2357,
    "model_pct": 51.0
   },
   "by_confidence": {
@@ -192,10 +192,10 @@
    "beat_or_matched_pct": 79.2
   },
   "calibration": {
-   "n": 2356,
+   "n": 2357,
    "model_mae": 9.97,
-   "market_mae": 9.24,
-   "intercept": -0.17,
+   "market_mae": 9.23,
+   "intercept": -0.16,
    "model_weight": 0.028,
    "market_weight": 0.967,
    "ats_by_edge": {
