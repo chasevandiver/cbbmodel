@@ -167808,16 +167808,159 @@
       "ou_result": "O",
       "model_ou_call": "U",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401917570",
+      "date": "2026-12-13T04:59Z",
+      "home_team": "Murray State Racers",
+      "away_team": "Santa Clara Broncos",
+      "home_abbr": "MUR",
+      "away_abbr": "SCU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "10-1",
+      "away_record": "8-3",
+      "home_location": "Murray State",
+      "away_location": "Santa Clara",
+      "home_rating_team": "Murray St.",
+      "away_rating_team": "Santa Clara",
+      "home_adj_em": 12.2,
+      "away_adj_em": 11.0,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Lee's Family Forum",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "CW",
+      "predicted_spread": 0.9,
+      "predicted_total": 158.5,
+      "home_projected_score": 79.7,
+      "away_projected_score": 78.8,
+      "home_win_prob": 53.2,
+      "away_win_prob": 46.8,
+      "confidence": 70.5,
+      "pick": "Murray State Racers",
+      "pick_abbr": "MUR",
+      "is_home_pick": true,
+      "projected_tempo": 74.2,
+      "factors": {
+        "efficiency_margin": 0.89,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": -3.5,
+        "over_under": 166.5,
+        "spread_holder": "MUR -3.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.6,
+      "model_vs_market": {
+        "spread_edge": -2.6,
+        "total_edge": -8.5
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 3.5,
+      "clv": null,
+      "actual_home_score": 83,
+      "actual_away_score": 65,
+      "actual_margin": 18,
+      "actual_total": 148,
+      "actual_winner": "Murray State Racers",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401929007",
+      "date": "2026-12-13T04:59Z",
+      "home_team": "Hawai'i Rainbow Warriors",
+      "away_team": "SE Louisiana Lions",
+      "home_abbr": "HAW",
+      "away_abbr": "SELA",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-3",
+      "away_record": "5-6",
+      "home_location": "Hawai'i",
+      "away_location": "SE Louisiana",
+      "home_rating_team": "Hawaii",
+      "away_rating_team": "Southeastern Louisiana",
+      "home_adj_em": -0.17,
+      "away_adj_em": -8.49,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Stan Sheriff Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "MW+",
+      "predicted_spread": 9.2,
+      "predicted_total": 139.9,
+      "home_projected_score": 74.5,
+      "away_projected_score": 65.3,
+      "home_win_prob": 79.8,
+      "away_win_prob": 20.2,
+      "confidence": 68.5,
+      "pick": "Hawai'i Rainbow Warriors",
+      "pick_abbr": "HAW",
+      "is_home_pick": true,
+      "projected_tempo": 66.9,
+      "factors": {
+        "efficiency_margin": 5.57,
+        "home_court": 3.6
+      },
+      "market": {
+        "spread": -11.5,
+        "over_under": 137.5,
+        "spread_holder": "Hawai'i Rainbow Warriors",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 2.4,
+      "model_vs_market": {
+        "spread_edge": -2.4,
+        "total_edge": 2.6
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -11.5,
+        "over_under": 136.5,
+        "spread_holder": "Hawai'i Rainbow Warriors",
+        "bookmaker": "draftkings",
+        "captured_at": "2026-12-12T12:06:40.080394-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 11.5,
+      "clv": 0.0,
+      "actual_home_score": 81,
+      "actual_away_score": 55,
+      "actual_margin": 26,
+      "actual_total": 136,
+      "actual_winner": "Hawai'i Rainbow Warriors",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "O",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1649,
-      "model_mae": 9.57,
+      "n": 1651,
+      "model_mae": 9.58,
       "market_mae": 9.37,
-      "intercept": -0.69,
-      "model_weight": 0.31,
-      "market_weight": 0.753,
+      "intercept": -0.67,
+      "model_weight": 0.304,
+      "market_weight": 0.758,
       "ats_by_edge": {
         "0-2": {
           "w": 331,
@@ -167826,8 +167969,8 @@
         },
         "2-4": {
           "w": 239,
-          "l": 217,
-          "pct": 52.4
+          "l": 219,
+          "pct": 52.2
         },
         "4-7": {
           "w": 144,
@@ -167842,10 +167985,10 @@
       }
     },
     "clv": {
-      "n": 862,
+      "n": 863,
       "avg": 0.21,
-      "beat_close_pct": 32.3,
-      "beat_or_matched_pct": 79.2
+      "beat_close_pct": 32.2,
+      "beat_or_matched_pct": 79.3
     },
     "clv_by_confidence": {
       "high": {
@@ -167855,7 +167998,7 @@
         "beat_or_matched_pct": 82.9
       },
       "medium": {
-        "n": 745,
+        "n": 746,
         "avg": 0.21,
         "beat_close_pct": 31.9,
         "beat_or_matched_pct": 78.7
@@ -167864,39 +168007,39 @@
         "n": 0
       }
     },
-    "total_graded": 1670,
-    "ats_graded": 1380,
+    "total_graded": 1672,
+    "ats_graded": 1382,
     "ats": {
       "w": 765,
-      "l": 615,
+      "l": 617,
       "p": 0,
       "pct": 55.4
     },
     "su": {
-      "correct": 1242,
-      "total": 1670,
+      "correct": 1244,
+      "total": 1672,
       "pct": 74.4
     },
     "ou": {
       "over": 794,
-      "under": 855,
+      "under": 857,
       "push": 0,
-      "model_correct": 845,
-      "model_gradeable": 1649,
+      "model_correct": 846,
+      "model_gradeable": 1651,
       "model_pct": 51.2
     },
     "by_confidence": {
       "high": {
         "w": 95,
-        "l": 103,
+        "l": 104,
         "p": 0,
-        "pct": 48.0
+        "pct": 47.7
       },
       "medium": {
         "w": 670,
-        "l": 512,
+        "l": 513,
         "p": 0,
-        "pct": 56.7
+        "pct": 56.6
       },
       "low": {
         "w": 0,
@@ -167921,12 +168064,12 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2357,
+        "n": 2359,
         "model_mae": 9.97,
-        "market_mae": 9.23,
-        "intercept": -0.16,
-        "model_weight": 0.028,
-        "market_weight": 0.967,
+        "market_mae": 9.24,
+        "intercept": -0.15,
+        "model_weight": 0.027,
+        "market_weight": 0.968,
         "ats_by_edge": {
           "0-2": {
             "w": 445,
@@ -167935,8 +168078,8 @@
           },
           "2-4": {
             "w": 334,
-            "l": 297,
-            "pct": 52.9
+            "l": 299,
+            "pct": 52.8
           },
           "4-7": {
             "w": 182,
@@ -167951,10 +168094,10 @@
         }
       },
       "clv": {
-        "n": 862,
+        "n": 863,
         "avg": 0.21,
-        "beat_close_pct": 32.3,
-        "beat_or_matched_pct": 79.2
+        "beat_close_pct": 32.2,
+        "beat_or_matched_pct": 79.3
       },
       "clv_by_confidence": {
         "high": {
@@ -167964,7 +168107,7 @@
           "beat_or_matched_pct": 82.9
         },
         "medium": {
-          "n": 745,
+          "n": 746,
           "avg": 0.21,
           "beat_close_pct": 31.9,
           "beat_or_matched_pct": 78.7
@@ -167973,39 +168116,39 @@
           "n": 0
         }
       },
-      "total_graded": 2388,
-      "ats_graded": 1986,
+      "total_graded": 2390,
+      "ats_graded": 1988,
       "ats": {
         "w": 1073,
-        "l": 913,
+        "l": 915,
         "p": 0,
         "pct": 54.0
       },
       "su": {
-        "correct": 1710,
-        "total": 2388,
+        "correct": 1712,
+        "total": 2390,
         "pct": 71.6
       },
       "ou": {
         "over": 1144,
-        "under": 1213,
+        "under": 1215,
         "push": 0,
-        "model_correct": 1202,
-        "model_gradeable": 2357,
+        "model_correct": 1203,
+        "model_gradeable": 2359,
         "model_pct": 51.0
       },
       "by_confidence": {
         "high": {
           "w": 195,
-          "l": 208,
+          "l": 209,
           "p": 0,
-          "pct": 48.4
+          "pct": 48.3
         },
         "medium": {
           "w": 837,
-          "l": 658,
+          "l": 659,
           "p": 0,
-          "pct": 56.0
+          "pct": 55.9
         },
         "low": {
           "w": 41,
@@ -168028,5 +168171,5 @@
       }
     }
   },
-  "generated_at": "2026-12-13T00:36:09.859609-05:00"
+  "generated_at": "2026-12-13T02:26:04.979856-05:00"
 }
