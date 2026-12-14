@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-14T10:13:03.775013-05:00",
+ "generated_at": "2026-12-14T12:48:04.991178-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-15",
@@ -410,29 +410,38 @@
     "home_score": 77.8,
     "away_score": 75.7,
     "home_win_prob": 57.4,
-    "confidence": 50.0,
+    "confidence": 74.2,
     "tempo": 68.2,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "NC State Wolfpack",
      "abbr": "NCSU",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 1.5,
+    "total": 151.5,
+    "favorite": "North Carolina Tar Heels",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": 3.6,
+    "total": 2.0,
+    "value_rating": 3.6,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -1.5
    },
    "result": null,
    "tags": [
+    "best_bet",
+    "value",
+    "high_confidence",
     "tournament",
     "conference"
    ]
@@ -1919,7 +1928,7 @@
     "home_score": 73.1,
     "away_score": 66.5,
     "home_win_prob": 72.5,
-    "confidence": 50.0,
+    "confidence": 64.3,
     "tempo": 66.0,
     "confidence_tier": "medium",
     "pick": {
@@ -1928,17 +1937,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -5.5,
+    "total": 137.5,
+    "favorite": "South Carolina Gamecocks",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.1,
+    "total": 2.0,
+    "value_rating": 1.1,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 5.5
    },
    "result": null,
    "tags": []
