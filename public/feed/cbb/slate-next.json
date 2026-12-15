@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-15T11:57:19.512764-05:00",
+ "generated_at": "2026-12-15T14:59:25.240163-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-16",
@@ -50,29 +50,39 @@
     "home_score": 89.2,
     "away_score": 62.9,
     "home_win_prob": 99.2,
-    "confidence": 40.0,
+    "confidence": 70.6,
     "tempo": 70.9,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Georgia Bulldogs",
      "abbr": "UGA",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -31.5,
+    "total": 159.5,
+    "favorite": "Georgia Bulldogs",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -5.1,
+    "total": -7.4,
+    "value_rating": 5.1,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 31.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401924708",
@@ -170,7 +180,7 @@
     "home_score": 91.1,
     "away_score": 70.6,
     "home_win_prob": 96.9,
-    "confidence": 40.0,
+    "confidence": 57.9,
     "tempo": 68.8,
     "confidence_tier": "medium",
     "pick": {
@@ -179,17 +189,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -22.5,
+    "total": 161.5,
+    "favorite": "Georgetown Hoyas",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -2.0,
+    "total": 0.2,
+    "value_rating": 2.0,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 22.5
    },
    "result": null,
    "tags": []
@@ -230,7 +246,7 @@
     "home_score": 67.7,
     "away_score": 71.3,
     "home_win_prob": 37.0,
-    "confidence": 50.0,
+    "confidence": 63.4,
     "tempo": 66.0,
     "confidence_tier": "medium",
     "pick": {
@@ -239,17 +255,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 4.5,
+    "total": 140.5,
+    "favorite": "Akron Zips",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.9,
+    "total": -1.5,
+    "value_rating": 0.9,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -4.5
    },
    "result": null,
    "tags": [
@@ -352,7 +374,7 @@
     "home_score": 82.1,
     "away_score": 71.1,
     "home_win_prob": 84.2,
-    "confidence": 45.0,
+    "confidence": 61.2,
     "tempo": 67.6,
     "confidence_tier": "medium",
     "pick": {
@@ -361,17 +383,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -9.5,
+    "total": 150.5,
+    "favorite": "Temple Owls",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.5,
+    "total": 2.7,
+    "value_rating": 1.5,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 9.5
    },
    "result": null,
    "tags": []
@@ -412,26 +440,32 @@
     "home_score": 79.4,
     "away_score": 56.4,
     "home_win_prob": 98.2,
-    "confidence": 39.0,
+    "confidence": 51.1,
     "tempo": 65.9,
-    "confidence_tier": "low",
+    "confidence_tier": "medium",
     "pick": {
      "team": "Rutgers Scarlet Knights",
      "abbr": "RUTG",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -23.5,
+    "total": 134.5,
+    "favorite": "Rutgers Scarlet Knights",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.5,
+    "total": 1.3,
+    "value_rating": 0.5,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 23.5
    },
    "result": null,
    "tags": []
@@ -532,29 +566,39 @@
     "home_score": 80.1,
     "away_score": 84.9,
     "home_win_prob": 32.9,
-    "confidence": 50.0,
+    "confidence": 74.5,
     "tempo": 72.2,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Alabama Crimson Tide",
      "abbr": "ALA",
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 8.5,
+    "total": 174.5,
+    "favorite": "Alabama Crimson Tide",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": 3.6,
+    "total": -9.5,
+    "value_rating": 3.6,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -8.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401909702",
@@ -652,7 +696,7 @@
     "home_score": 87.8,
     "away_score": 60.0,
     "home_win_prob": 99.4,
-    "confidence": 40.0,
+    "confidence": 64.9,
     "tempo": 68.4,
     "confidence_tier": "medium",
     "pick": {
@@ -661,20 +705,29 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -31.5,
+    "total": 143.5,
+    "favorite": "Syracuse Orange",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -3.7,
+    "total": 4.3,
+    "value_rating": 3.7,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 31.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value"
+   ]
   },
   {
    "id": "cbb:401911054",
@@ -712,7 +765,7 @@
     "home_score": 71.2,
     "away_score": 75.0,
     "home_win_prob": 36.6,
-    "confidence": 49.0,
+    "confidence": 62.0,
     "tempo": 68.8,
     "confidence_tier": "medium",
     "pick": {
@@ -721,17 +774,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 4.5,
+    "total": 149.5,
+    "favorite": "Ohio Bobcats",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.7,
+    "total": -3.3,
+    "value_rating": 0.7,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -4.5
    },
    "result": null,
    "tags": [
@@ -774,7 +833,7 @@
     "home_score": 77.7,
     "away_score": 79.7,
     "home_win_prob": 42.8,
-    "confidence": 49.0,
+    "confidence": 61.0,
     "tempo": 69.3,
     "confidence_tier": "medium",
     "pick": {
@@ -783,17 +842,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 2.5,
+    "total": 156.5,
+    "favorite": "Miami (OH) RedHawks",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.5,
+    "total": 0.9,
+    "value_rating": 0.5,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": -2.5
    },
    "result": null,
    "tags": [
@@ -956,7 +1021,7 @@
     "home_score": 72.3,
     "away_score": 70.9,
     "home_win_prob": 54.9,
-    "confidence": 50.0,
+    "confidence": 64.6,
     "tempo": 70.9,
     "confidence_tier": "medium",
     "pick": {
@@ -965,17 +1030,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -2.5,
+    "total": 152.5,
+    "favorite": "Georgia Southern Eagles",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -1.1,
+    "total": -9.3,
+    "value_rating": 1.1,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 2.5
    },
    "result": null,
    "tags": [
@@ -1018,7 +1089,7 @@
     "home_score": 79.5,
     "away_score": 71.2,
     "home_win_prob": 77.2,
-    "confidence": 50.0,
+    "confidence": 61.1,
     "tempo": 67.4,
     "confidence_tier": "medium",
     "pick": {
@@ -1027,17 +1098,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -8.5,
+    "total": 147.5,
+    "favorite": "James Madison Dukes",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.3,
+    "total": 3.2,
+    "value_rating": 0.3,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 8.5
    },
    "result": null,
    "tags": [
@@ -1080,7 +1157,7 @@
     "home_score": 70.8,
     "away_score": 68.6,
     "home_win_prob": 57.9,
-    "confidence": 50.0,
+    "confidence": 62.8,
     "tempo": 67.2,
     "confidence_tier": "medium",
     "pick": {
@@ -1089,17 +1166,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -1.5,
+    "total": 139.5,
+    "favorite": "Marshall Thundering Herd",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.7,
+    "total": 0.0,
+    "value_rating": 0.7,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 1.5
    },
    "result": null,
    "tags": [
@@ -1382,7 +1465,7 @@
     "home_score": 86.0,
     "away_score": 61.6,
     "home_win_prob": 98.7,
-    "confidence": 40.0,
+    "confidence": 66.4,
     "tempo": 64.4,
     "confidence_tier": "medium",
     "pick": {
@@ -1391,20 +1474,29 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -28.5,
+    "total": 137.5,
+    "favorite": "West Virginia Mountaineers",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -4.1,
+    "total": 10.2,
+    "value_rating": 4.1,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 28.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value"
+   ]
   },
   {
    "id": "cbb:401922236",
@@ -1622,7 +1714,7 @@
     "home_score": 78.2,
     "away_score": 70.9,
     "home_win_prob": 74.6,
-    "confidence": 50.0,
+    "confidence": 67.1,
     "tempo": 68.6,
     "confidence_tier": "medium",
     "pick": {
@@ -1631,17 +1723,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -5.5,
+    "total": 153.5,
+    "favorite": "Toledo Rockets",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.8,
+    "total": -4.5,
+    "value_rating": 1.8,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 5.5
    },
    "result": null,
    "tags": []
@@ -1924,29 +2022,36 @@
     "home_score": 71.9,
     "away_score": 65.1,
     "home_win_prob": 73.3,
-    "confidence": 50.0,
+    "confidence": 70.7,
     "tempo": 66.5,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -9.5,
+    "total": 135.5,
+    "favorite": "Louisiana Ragin' Cajuns",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -2.7,
+    "total": 1.4,
+    "value_rating": 2.7,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 9.5
    },
    "result": null,
    "tags": [
+    "high_confidence",
     "conference"
    ]
   },
@@ -1986,7 +2091,7 @@
     "home_score": 87.8,
     "away_score": 66.3,
     "home_win_prob": 97.4,
-    "confidence": 40.0,
+    "confidence": 62.3,
     "tempo": 69.1,
     "confidence_tier": "medium",
     "pick": {
@@ -1995,20 +2100,29 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -24.5,
+    "total": 153.5,
+    "favorite": "Oklahoma St Cowboys",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -3.1,
+    "total": 0.6,
+    "value_rating": 3.1,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 24.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value"
+   ]
   },
   {
    "id": "cbb:401919834",
@@ -2226,29 +2340,38 @@
     "home_score": 68.7,
     "away_score": 66.7,
     "home_win_prob": 57.4,
-    "confidence": 50.0,
+    "confidence": 74.3,
     "tempo": 65.7,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Troy Trojans",
      "abbr": "TROY",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 1.5,
+    "total": 134.5,
+    "favorite": "Louisiana Tech Bulldogs",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": 3.6,
+    "total": 0.9,
+    "value_rating": 3.6,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -1.5
    },
    "result": null,
    "tags": [
+    "best_bet",
+    "value",
+    "high_confidence",
     "conference"
    ]
   },
@@ -2348,7 +2471,7 @@
     "home_score": 74.3,
     "away_score": 62.9,
     "home_win_prob": 85.2,
-    "confidence": 45.0,
+    "confidence": 66.9,
     "tempo": 66.1,
     "confidence_tier": "medium",
     "pick": {
@@ -2357,20 +2480,28 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -8.5,
+    "total": 137.5,
+    "favorite": "Texas State Bobcats",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 3.0,
+    "total": -0.3,
+    "value_rating": 3.0,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 8.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "value"
+   ]
   },
   {
    "id": "cbb:401906873",
@@ -2408,7 +2539,7 @@
     "home_score": 84.9,
     "away_score": 72.5,
     "home_win_prob": 87.0,
-    "confidence": 45.0,
+    "confidence": 63.4,
     "tempo": 71.1,
     "confidence_tier": "medium",
     "pick": {
@@ -2417,17 +2548,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -14.5,
+    "total": 159.5,
+    "favorite": "Texas Longhorns",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -2.1,
+    "total": -2.1,
+    "value_rating": 2.1,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 14.5
    },
    "result": null,
    "tags": []
@@ -2468,7 +2605,7 @@
     "home_score": 76.2,
     "away_score": 67.8,
     "home_win_prob": 77.7,
-    "confidence": 50.0,
+    "confidence": 64.4,
     "tempo": 68.1,
     "confidence_tier": "medium",
     "pick": {
@@ -2477,17 +2614,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -9.5,
+    "total": 149.5,
+    "favorite": "Utah Utes",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -1.1,
+    "total": -5.4,
+    "value_rating": 1.1,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 9.5
    },
    "result": null,
    "tags": []
@@ -2588,7 +2731,7 @@
     "home_score": 83.1,
     "away_score": 71.9,
     "home_win_prob": 84.6,
-    "confidence": 45.0,
+    "confidence": 68.1,
     "tempo": 72.4,
     "confidence_tier": "medium",
     "pick": {
@@ -2597,20 +2740,29 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -14.5,
+    "total": 159.5,
+    "favorite": "Boise State Broncos",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -3.3,
+    "total": -4.4,
+    "value_rating": 3.3,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 14.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value"
+   ]
   },
   {
    "id": "cbb:401926075",
