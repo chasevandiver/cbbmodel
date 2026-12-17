@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-16T20:19:47.364107-05:00",
+ "generated_at": "2026-12-16T20:57:48.514027-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -145490,7 +145490,7 @@
    "game_id": "401909521",
    "game_id_source": "espn",
    "start_time": "2026-12-16T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
@@ -145549,7 +145549,19 @@
     "side": "away",
     "cover_line": 21.5
    },
-   "result": null,
+   "result": {
+    "home_score": 97,
+    "away_score": 79,
+    "margin_home": 18,
+    "total": 176,
+    "winner": "Georgetown Hoyas",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -145562,7 +145574,7 @@
    "game_id": "401911053",
    "game_id_source": "espn",
    "start_time": "2026-12-16T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Buffalo Bulls",
     "abbr": "BUF",
@@ -145621,7 +145633,19 @@
     "side": "home",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 85,
+    "margin_home": -12,
+    "total": 158,
+    "winner": "Akron Zips",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -145636,7 +145660,7 @@
    "game_id": "401917180",
    "game_id_source": "espn",
    "start_time": "2026-12-16T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
@@ -145689,7 +145713,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 67,
+    "margin_home": 18,
+    "total": 152,
+    "winner": "Penn State Nittany Lions",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -145702,7 +145738,7 @@
    "game_id": "401920242",
    "game_id_source": "espn",
    "start_time": "2026-12-16T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Temple Owls",
     "abbr": "TEM",
@@ -145761,7 +145797,19 @@
     "side": "home",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 81,
+    "away_score": 66,
+    "margin_home": 15,
+    "total": 147,
+    "winner": "Temple Owls",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -145774,7 +145822,7 @@
    "game_id": "401926136",
    "game_id_source": "espn",
    "start_time": "2026-12-16T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Rutgers Scarlet Knights",
     "abbr": "RUTG",
@@ -145833,7 +145881,19 @@
     "side": "none",
     "cover_line": 22.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 67,
+    "margin_home": 18,
+    "total": 152,
+    "winner": "Rutgers Scarlet Knights",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -146067,7 +146127,7 @@
    "game_id": "401909723",
    "game_id_source": "espn",
    "start_time": "2026-12-17T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Syracuse Orange",
     "abbr": "SYR",
@@ -146126,7 +146186,19 @@
     "side": "away",
     "cover_line": 31.5
    },
-   "result": null,
+   "result": {
+    "home_score": 104,
+    "away_score": 47,
+    "margin_home": 57,
+    "total": 151,
+    "winner": "Syracuse Orange",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -2.0
+   },
    "tags": [
     "best_bet",
     "value"
@@ -146508,7 +146580,7 @@
    "game_id": "401911946",
    "game_id_source": "espn",
    "start_time": "2026-12-17T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "James Madison Dukes",
     "abbr": "JMU",
@@ -146567,7 +146639,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 66,
+    "margin_home": 5,
+    "total": 137,
+    "winner": "James Madison Dukes",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -146656,7 +146740,7 @@
    "game_id": "401920199",
    "game_id_source": "espn",
    "start_time": "2026-12-17T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
@@ -146715,7 +146799,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 41,
+    "margin_home": 36,
+    "total": 118,
+    "winner": "Saint Joseph's Hawks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -147236,7 +147332,7 @@
    "game_id": "401928816",
    "game_id_source": "espn",
    "start_time": "2026-12-17T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Toledo Rockets",
     "abbr": "TOL",
@@ -147295,7 +147391,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 83,
+    "margin_home": 1,
+    "total": 167,
+    "winner": "Toledo Rockets",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": [
     "high_confidence"
    ]
@@ -148241,7 +148349,7 @@
     "total": 159.5,
     "favorite": "Texas Longhorns",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-16T20:19:32.265955-05:00"
+    "captured_at": "2026-12-16T20:57:33.329460-05:00"
    },
    "edge": {
     "spread": -2.1,
@@ -148313,7 +148421,7 @@
     "total": 151.5,
     "favorite": "Utah Utes",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-16T20:19:32.265955-05:00"
+    "captured_at": "2026-12-16T20:57:33.329460-05:00"
    },
    "edge": {
     "spread": -2.2,
@@ -148381,11 +148489,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": -34.5,
+    "spread_home": -35.5,
     "total": 148.5,
     "favorite": "Louisville Cardinals",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-16T20:19:32.265955-05:00"
+    "captured_at": "2026-12-16T20:57:33.329460-05:00"
    },
    "edge": {
     "spread": -6.9,
@@ -148460,7 +148568,7 @@
     "total": 162.5,
     "favorite": "Boise State Broncos",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-16T20:19:32.265955-05:00"
+    "captured_at": "2026-12-16T20:57:33.329460-05:00"
    },
    "edge": {
     "spread": -5.2,
@@ -148536,7 +148644,7 @@
     "total": 152.5,
     "favorite": "Oregon Ducks",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-16T20:19:32.265955-05:00"
+    "captured_at": "2026-12-16T20:57:33.329460-05:00"
    },
    "edge": {
     "spread": -4.2,
