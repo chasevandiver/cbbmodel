@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-16T22:26:43.324532-05:00",
+ "generated_at": "2026-12-17T01:32:43.817547-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-16",
@@ -3080,7 +3080,7 @@
    "game_id": "401911950",
    "game_id_source": "espn",
    "start_time": "2026-12-17T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Troy Trojans",
     "abbr": "TROY",
@@ -3139,7 +3139,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 73,
+    "margin_home": -3,
+    "total": 143,
+    "winner": "Louisiana Tech Bulldogs",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -3157,7 +3169,7 @@
    "game_id": "401916310",
    "game_id_source": "espn",
    "start_time": "2026-12-17T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Minnesota Golden Gophers",
     "abbr": "MINN",
@@ -3216,7 +3228,19 @@
     "side": "away",
     "cover_line": 29.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 55,
+    "margin_home": 17,
+    "total": 127,
+    "winner": "Minnesota Golden Gophers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value"
@@ -3232,7 +3256,7 @@
    "game_id": "401921069",
    "game_id_source": "espn",
    "start_time": "2026-12-17T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Texas State Bobcats",
     "abbr": "TXST",
@@ -3291,7 +3315,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 52,
+    "away_score": 64,
+    "margin_home": -12,
+    "total": 116,
+    "winner": "San Francisco Dons",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "value"
    ]
@@ -3306,7 +3342,7 @@
    "game_id": "401906873",
    "game_id_source": "espn",
    "start_time": "2026-12-17T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Texas Longhorns",
     "abbr": "TEX",
@@ -3365,7 +3401,19 @@
     "side": "away",
     "cover_line": 14.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 76,
+    "margin_home": 12,
+    "total": 164,
+    "winner": "Texas Longhorns",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -3378,7 +3426,7 @@
    "game_id": "401917576",
    "game_id_source": "espn",
    "start_time": "2026-12-17T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Utah Utes",
     "abbr": "UTAH",
@@ -3437,7 +3485,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 68,
+    "margin_home": 7,
+    "total": 143,
+    "winner": "Utah Utes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -3450,7 +3510,7 @@
    "game_id": "401918953",
    "game_id_source": "espn",
    "start_time": "2026-12-17T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Louisville Cardinals",
     "abbr": "LOU",
@@ -3509,7 +3569,19 @@
     "side": "away",
     "cover_line": 33.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 57,
+    "margin_home": 16,
+    "total": 130,
+    "winner": "Louisville Cardinals",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": -2.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -3525,7 +3597,7 @@
    "game_id": "401920437",
    "game_id_source": "espn",
    "start_time": "2026-12-17T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Boise State Broncos",
     "abbr": "BOIS",
@@ -3584,7 +3656,19 @@
     "side": "away",
     "cover_line": 16.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 53,
+    "margin_home": 34,
+    "total": 140,
+    "winner": "Boise State Broncos",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -3601,7 +3685,7 @@
    "game_id": "401926075",
    "game_id_source": "espn",
    "start_time": "2026-12-17T03:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oregon Ducks",
     "abbr": "ORE",
@@ -3660,7 +3744,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 100,
+    "away_score": 85,
+    "margin_home": 15,
+    "total": 185,
+    "winner": "Oregon Ducks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value"
