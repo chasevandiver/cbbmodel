@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:50:58.786756-05:00",
+  "generated_at": "2026-12-17T03:41:13.683637-05:00",
   "date": "20261217",
   "total_games": 14,
   "model_version": "4.1.0",
@@ -439,6 +439,60 @@
       "is_tournament_game": false
     },
     {
+      "game_id": "401921163",
+      "date": "2026-12-18T01:00Z",
+      "home_team": "Howard Bison",
+      "away_team": "North Carolina A&T Aggies",
+      "home_abbr": "HOW",
+      "away_abbr": "NCAT",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-6",
+      "away_record": "7-4",
+      "home_location": "Howard",
+      "away_location": "North Carolina A&T",
+      "home_rating_team": "Howard",
+      "away_rating_team": "North Carolina A&T",
+      "home_adj_em": -3.84,
+      "away_adj_em": -6.97,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Burr Gymnasium",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "BET",
+      "predicted_spread": 5.8,
+      "predicted_total": 139.6,
+      "home_projected_score": 72.7,
+      "away_projected_score": 66.9,
+      "home_win_prob": 70.0,
+      "away_win_prob": 30.0,
+      "confidence": 62.9,
+      "pick": "Howard Bison",
+      "pick_abbr": "HOW",
+      "is_home_pick": true,
+      "projected_tempo": 68.6,
+      "factors": {
+        "efficiency_margin": 2.14,
+        "home_court": 3.63
+      },
+      "market": {
+        "spread": -6.5,
+        "over_under": 145.5,
+        "spread_holder": "Howard Bison",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 0.7,
+      "model_vs_market": {
+        "spread_edge": -0.7,
+        "total_edge": -5.9
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
       "game_id": "401922513",
       "date": "2026-12-17T23:00Z",
       "home_team": "Murray State Racers",
@@ -601,60 +655,6 @@
       "is_tournament_game": false
     },
     {
-      "game_id": "401921163",
-      "date": "2026-12-18T01:00Z",
-      "home_team": "Howard Bison",
-      "away_team": "North Carolina A&T Aggies",
-      "home_abbr": "HOW",
-      "away_abbr": "NCAT",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "6-6",
-      "away_record": "7-4",
-      "home_location": "Howard",
-      "away_location": "North Carolina A&T",
-      "home_rating_team": "Howard",
-      "away_rating_team": "North Carolina A&T",
-      "home_adj_em": -3.84,
-      "away_adj_em": -6.97,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Burr Gymnasium",
-      "neutral_site": false,
-      "conference_game": false,
-      "broadcast": "BET",
-      "predicted_spread": 5.8,
-      "predicted_total": 139.6,
-      "home_projected_score": 72.7,
-      "away_projected_score": 66.9,
-      "home_win_prob": 70.0,
-      "away_win_prob": 30.0,
-      "confidence": 61.1,
-      "pick": "Howard Bison",
-      "pick_abbr": "HOW",
-      "is_home_pick": true,
-      "projected_tempo": 68.6,
-      "factors": {
-        "efficiency_margin": 2.14,
-        "home_court": 3.63
-      },
-      "market": {
-        "spread": -5.5,
-        "over_under": 145.5,
-        "spread_holder": "Howard Bison",
-        "bookmaker": "draftkings"
-      },
-      "value_rating": 0.3,
-      "model_vs_market": {
-        "spread_edge": 0.3,
-        "total_edge": -5.9
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
       "game_id": "401920927",
       "date": "2026-12-18T00:00Z",
       "home_team": "Nebraska Cornhuskers",
@@ -750,14 +750,14 @@
       },
       "market": {
         "spread": -21.5,
-        "over_under": 156.5,
+        "over_under": 158.5,
         "spread_holder": "Oregon St Beavers",
         "bookmaker": "fanduel"
       },
       "value_rating": 0.9,
       "model_vs_market": {
         "spread_edge": -0.9,
-        "total_edge": 0.2
+        "total_edge": -1.8
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -768,7 +768,7 @@
     "high_confidence": 3,
     "medium_confidence": 11,
     "low_confidence": 0,
-    "avg_confidence": 65.7,
+    "avg_confidence": 65.8,
     "value_plays": 5,
     "best_bets": 2,
     "with_market_line": 14,
