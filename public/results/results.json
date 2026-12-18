@@ -177842,21 +177842,89 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401911235",
+      "date": "2026-12-18T19:00Z",
+      "home_team": "Loyola Chicago Ramblers",
+      "away_team": "Florida Atlantic Owls",
+      "home_abbr": "LUC",
+      "away_abbr": "FAU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-4",
+      "away_record": "7-4",
+      "home_location": "Loyola Chicago",
+      "away_location": "Florida Atlantic",
+      "home_rating_team": "Loyola Chicago",
+      "away_rating_team": "Florida Atlantic",
+      "home_adj_em": 2.32,
+      "away_adj_em": 1.34,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Fifth Third Arena (TX)",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "CBSSN",
+      "predicted_spread": 0.7,
+      "predicted_total": 147.5,
+      "home_projected_score": 74.1,
+      "away_projected_score": 73.4,
+      "home_win_prob": 52.4,
+      "away_win_prob": 47.6,
+      "confidence": 67.3,
+      "pick": "Loyola Chicago Ramblers",
+      "pick_abbr": "LUC",
+      "is_home_pick": true,
+      "projected_tempo": 68.6,
+      "factors": {
+        "efficiency_margin": 0.67,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 149.5,
+        "spread_holder": "LUC -2.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.8,
+      "model_vs_market": {
+        "spread_edge": -1.8,
+        "total_edge": -2.0
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 2.5,
+      "clv": null,
+      "actual_home_score": 72,
+      "actual_away_score": 50,
+      "actual_margin": 22,
+      "actual_total": 122,
+      "actual_winner": "Loyola Chicago Ramblers",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1782,
-      "model_mae": 9.58,
-      "market_mae": 9.36,
-      "intercept": -0.7,
-      "model_weight": 0.327,
-      "market_weight": 0.744,
+      "n": 1783,
+      "model_mae": 9.59,
+      "market_mae": 9.37,
+      "intercept": -0.68,
+      "model_weight": 0.322,
+      "market_weight": 0.747,
       "ats_by_edge": {
         "0-2": {
           "w": 356,
-          "l": 254,
-          "pct": 58.4
+          "l": 255,
+          "pct": 58.3
         },
         "2-4": {
           "w": 258,
@@ -177898,26 +177966,26 @@
         "n": 0
       }
     },
-    "total_graded": 1805,
-    "ats_graded": 1500,
+    "total_graded": 1806,
+    "ats_graded": 1501,
     "ats": {
       "w": 825,
-      "l": 675,
+      "l": 676,
       "p": 0,
       "pct": 55.0
     },
     "su": {
-      "correct": 1355,
-      "total": 1805,
+      "correct": 1356,
+      "total": 1806,
       "pct": 75.1
     },
     "ou": {
       "over": 866,
-      "under": 916,
+      "under": 917,
       "push": 0,
-      "model_correct": 915,
-      "model_gradeable": 1782,
-      "model_pct": 51.3
+      "model_correct": 916,
+      "model_gradeable": 1783,
+      "model_pct": 51.4
     },
     "by_confidence": {
       "high": {
@@ -177928,9 +177996,9 @@
       },
       "medium": {
         "w": 714,
-        "l": 553,
+        "l": 554,
         "p": 0,
-        "pct": 56.4
+        "pct": 56.3
       },
       "low": {
         "w": 0,
@@ -177955,17 +178023,17 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2490,
-        "model_mae": 9.95,
+        "n": 2491,
+        "model_mae": 9.96,
         "market_mae": 9.24,
-        "intercept": -0.18,
+        "intercept": -0.16,
         "model_weight": 0.032,
         "market_weight": 0.968,
         "ats_by_edge": {
           "0-2": {
             "w": 470,
-            "l": 376,
-            "pct": 55.6
+            "l": 377,
+            "pct": 55.5
           },
           "2-4": {
             "w": 353,
@@ -178007,25 +178075,25 @@
           "n": 0
         }
       },
-      "total_graded": 2523,
-      "ats_graded": 2106,
+      "total_graded": 2524,
+      "ats_graded": 2107,
       "ats": {
         "w": 1133,
-        "l": 973,
+        "l": 974,
         "p": 0,
         "pct": 53.8
       },
       "su": {
-        "correct": 1823,
-        "total": 2523,
+        "correct": 1824,
+        "total": 2524,
         "pct": 72.3
       },
       "ou": {
         "over": 1216,
-        "under": 1274,
+        "under": 1275,
         "push": 0,
-        "model_correct": 1272,
-        "model_gradeable": 2490,
+        "model_correct": 1273,
+        "model_gradeable": 2491,
         "model_pct": 51.1
       },
       "by_confidence": {
@@ -178037,9 +178105,9 @@
         },
         "medium": {
           "w": 881,
-          "l": 699,
+          "l": 700,
           "p": 0,
-          "pct": 55.8
+          "pct": 55.7
         },
         "low": {
           "w": 41,
@@ -178062,5 +178130,5 @@
       }
     }
   },
-  "generated_at": "2026-12-18T15:11:58.868820-05:00"
+  "generated_at": "2026-12-18T16:45:30.893333-05:00"
 }
