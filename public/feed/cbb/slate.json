@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-17T20:03:45.017364-05:00",
+ "generated_at": "2026-12-17T20:43:49.837496-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-17",
@@ -23,7 +23,7 @@
    "game_id": "401922513",
    "game_id_source": "espn",
    "start_time": "2026-12-17T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Murray State Racers",
     "abbr": "MUR",
@@ -82,7 +82,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 95,
+    "away_score": 69,
+    "margin_home": 26,
+    "total": 164,
+    "winner": "Murray State Racers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
