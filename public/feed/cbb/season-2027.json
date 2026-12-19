@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-18T19:57:03.219540-05:00",
+ "generated_at": "2026-12-18T20:38:53.062355-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -150672,7 +150672,7 @@
    "game_id": "401911353",
    "game_id_source": "espn",
    "start_time": "2026-12-18T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida Gators",
     "abbr": "FLA",
@@ -150731,7 +150731,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 88,
+    "margin_home": 4,
+    "total": 180,
+    "winner": "Florida Gators",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": -1.0
+   },
    "tags": [
     "tournament"
    ]
@@ -150746,7 +150758,7 @@
    "game_id": "401911284",
    "game_id_source": "espn",
    "start_time": "2026-12-18T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
@@ -150805,7 +150817,19 @@
     "side": "none",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 91,
+    "margin_home": -9,
+    "total": 173,
+    "winner": "Binghamton Bearcats",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -150818,7 +150842,7 @@
    "game_id": "401926837",
    "game_id_source": "espn",
    "start_time": "2026-12-18T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
@@ -150877,7 +150901,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 53,
+    "margin_home": 33,
+    "total": 139,
+    "winner": "Stony Brook Seawolves",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value"
