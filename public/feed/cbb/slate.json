@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-18T20:38:53.062355-05:00",
+ "generated_at": "2026-12-18T21:30:04.664210-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-18",
@@ -695,7 +695,7 @@
    "game_id": "401909714",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Pittsburgh Panthers",
     "abbr": "PITT",
@@ -754,7 +754,19 @@
     "side": "away",
     "cover_line": 19.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 70,
+    "margin_home": 7,
+    "total": 147,
+    "winner": "Pittsburgh Panthers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value"
@@ -842,7 +854,7 @@
    "game_id": "401918984",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "East Carolina Pirates",
     "abbr": "ECU",
@@ -901,7 +913,19 @@
     "side": "none",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 89,
+    "margin_home": -9,
+    "total": 169,
+    "winner": "Campbell Fighting Camels",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -914,7 +938,7 @@
    "game_id": "401919765",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
@@ -973,7 +997,19 @@
     "side": "home",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 60,
+    "away_score": 68,
+    "margin_home": -8,
+    "total": 128,
+    "winner": "Fairleigh Dickinson Knights",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 2.0
+   },
    "tags": []
   },
   {
@@ -986,7 +1022,7 @@
    "game_id": "401919790",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
@@ -1045,7 +1081,19 @@
     "side": "none",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 67,
+    "away_score": 77,
+    "margin_home": -10,
+    "total": 144,
+    "winner": "Le Moyne Dolphins",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1058,7 +1106,7 @@
    "game_id": "401920562",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Charleston Cougars",
     "abbr": "COFC",
@@ -1111,7 +1159,19 @@
     "side": "away",
     "cover_line": 12.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 80,
+    "margin_home": 7,
+    "total": 167,
+    "winner": "Charleston Cougars",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
@@ -1126,7 +1186,7 @@
    "game_id": "401925777",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Davidson Wildcats",
     "abbr": "DAV",
@@ -1185,7 +1245,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 56,
+    "away_score": 45,
+    "margin_home": 11,
+    "total": 101,
+    "winner": "Davidson Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "tournament"
    ]
@@ -1200,7 +1272,7 @@
    "game_id": "401926150",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
@@ -1259,7 +1331,19 @@
     "side": "away",
     "cover_line": 12.5
    },
-   "result": null,
+   "result": {
+    "home_score": 74,
+    "away_score": 70,
+    "margin_home": 4,
+    "total": 144,
+    "winner": "Valparaiso Beacons",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 2.0
+   },
    "tags": [
     "high_confidence"
    ]
@@ -1274,7 +1358,7 @@
    "game_id": "401929388",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
@@ -1333,7 +1417,19 @@
     "side": "home",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 62,
+    "away_score": 69,
+    "margin_home": -7,
+    "total": 131,
+    "winner": "South Dakota State Jackrabbits",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "high_confidence"
    ]
@@ -1348,7 +1444,7 @@
    "game_id": "401919012",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tulane Green Wave",
     "abbr": "TULN",
@@ -1401,7 +1497,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 60,
+    "margin_home": 9,
+    "total": 129,
+    "winner": "Tulane Green Wave",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1414,7 +1522,7 @@
    "game_id": "401919037",
    "game_id_source": "espn",
    "start_time": "2026-12-19T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Wichita State Shockers",
     "abbr": "WICH",
@@ -1473,7 +1581,19 @@
     "side": "away",
     "cover_line": 26.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 65,
+    "margin_home": 26,
+    "total": 156,
+    "winner": "Wichita State Shockers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 2.0
+   },
    "tags": []
   },
   {
@@ -2112,10 +2232,10 @@
    },
    "closing": {
     "spread_home": 30.5,
-    "total": 133.5,
+    "total": 134.5,
     "favorite": "Iowa State Cyclones",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T19:56:48.049200-05:00"
+    "captured_at": "2026-12-18T21:29:49.609169-05:00"
    },
    "edge": {
     "spread": 7.1,
@@ -2191,7 +2311,7 @@
     "total": 143.5,
     "favorite": "Stanford Cardinal",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T19:56:48.049200-05:00"
+    "captured_at": "2026-12-18T21:29:49.609169-05:00"
    },
    "edge": {
     "spread": -1.6,
@@ -2263,7 +2383,7 @@
     "total": 144.5,
     "favorite": "Saint Mary's Gaels",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T19:56:48.049200-05:00"
+    "captured_at": "2026-12-18T21:29:49.609169-05:00"
    },
    "edge": {
     "spread": -2.6,
@@ -2331,11 +2451,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": 4.5,
+    "spread_home": 5.5,
     "total": 149.5,
     "favorite": "New Mexico Lobos",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T19:56:48.049200-05:00"
+    "captured_at": "2026-12-18T21:29:49.609169-05:00"
    },
    "edge": {
     "spread": 5.0,
@@ -2408,10 +2528,10 @@
    },
    "closing": {
     "spread_home": -13.5,
-    "total": 144.5,
+    "total": 145.5,
     "favorite": "Pacific Tigers",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-18T19:56:48.049200-05:00"
+    "captured_at": "2026-12-18T21:29:49.609169-05:00"
    },
    "edge": {
     "spread": -1.8,
