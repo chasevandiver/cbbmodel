@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T06:41:23.725039-05:00",
+ "generated_at": "2026-12-19T10:51:30.132435-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -156263,74 +156263,6 @@
    ]
   },
   {
-   "id": "cbb:401911956",
-   "sport": "cbb",
-   "league": "NCAAM",
-   "season": 2027,
-   "season_label": "2026-27",
-   "slate_date": "2026-12-19",
-   "game_id": "401911956",
-   "game_id_source": "espn",
-   "start_time": "2026-12-19T21:30Z",
-   "status": "pending",
-   "home": {
-    "name": "South Alabama Jaguars",
-    "abbr": "USA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-    "record": "7-6",
-    "rank": null
-   },
-   "away": {
-    "name": "Old Dominion Monarchs",
-    "abbr": "ODU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-    "record": "8-4",
-    "rank": null
-   },
-   "venue": "Mitchell Center",
-   "neutral_site": false,
-   "conference_game": true,
-   "broadcast": "ESPN+",
-   "model": {
-    "version": "4.1.0",
-    "spread_home": 0.5,
-    "total": 138.2,
-    "home_score": 68.8,
-    "away_score": 69.3,
-    "home_win_prob": 48.0,
-    "confidence": 63.8,
-    "tempo": 62.5,
-    "confidence_tier": "medium",
-    "pick": {
-     "team": "Old Dominion Monarchs",
-     "abbr": "ODU",
-     "side": "away"
-    }
-   },
-   "market": {
-    "spread_home": 1.5,
-    "total": 131.5,
-    "favorite": "Old Dominion Monarchs",
-    "bookmaker": "fanduel",
-    "captured_at": null
-   },
-   "closing": null,
-   "edge": {
-    "spread": 1.0,
-    "total": 6.7,
-    "value_rating": 1.0,
-    "is_best_bet": false
-   },
-   "bet": {
-    "side": "home",
-    "cover_line": -1.5
-   },
-   "result": null,
-   "tags": [
-    "conference"
-   ]
-  },
-  {
    "id": "cbb:401920353",
    "sport": "cbb",
    "league": "NCAAM",
@@ -157281,6 +157213,74 @@
    "result": null,
    "tags": [
     "tournament"
+   ]
+  },
+  {
+   "id": "cbb:401911956",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-19",
+   "game_id": "401911956",
+   "game_id_source": "espn",
+   "start_time": "2026-12-19T22:30Z",
+   "status": "pending",
+   "home": {
+    "name": "South Alabama Jaguars",
+    "abbr": "USA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+    "record": "7-6",
+    "rank": null
+   },
+   "away": {
+    "name": "Old Dominion Monarchs",
+    "abbr": "ODU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+    "record": "8-4",
+    "rank": null
+   },
+   "venue": "Mitchell Center",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 0.5,
+    "total": 138.2,
+    "home_score": 68.8,
+    "away_score": 69.3,
+    "home_win_prob": 48.0,
+    "confidence": 63.8,
+    "tempo": 62.5,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Old Dominion Monarchs",
+     "abbr": "ODU",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 1.5,
+    "total": 131.5,
+    "favorite": "Old Dominion Monarchs",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 1.0,
+    "total": 6.7,
+    "value_rating": 1.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -1.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
    ]
   },
   {
