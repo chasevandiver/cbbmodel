@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T10:51:30.132435-05:00",
+ "generated_at": "2026-12-19T11:57:47.292735-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-19",
@@ -25,17 +25,17 @@
    "start_time": "2026-12-19T17:00Z",
    "status": "pending",
    "home": {
-    "name": "Providence Friars",
-    "abbr": "PROV",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
-    "record": "8-4",
-    "rank": null
-   },
-   "away": {
     "name": "Syracuse Orange",
     "abbr": "SYR",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
     "record": "9-2",
+    "rank": null
+   },
+   "away": {
+    "name": "Providence Friars",
+    "abbr": "PROV",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
+    "record": "8-4",
     "rank": null
    },
    "venue": "TD Garden",
@@ -44,37 +44,37 @@
    "broadcast": "Fox",
    "model": {
     "version": "4.1.0",
-    "spread_home": -0.3,
+    "spread_home": 0.3,
     "total": 142.9,
-    "home_score": 71.6,
-    "away_score": 71.3,
-    "home_win_prob": 51.1,
-    "confidence": 72.8,
+    "home_score": 71.3,
+    "away_score": 71.6,
+    "home_win_prob": 48.9,
+    "confidence": 76.8,
     "tempo": 68.5,
     "confidence_tier": "high",
     "pick": {
      "team": "Providence Friars",
      "abbr": "PROV",
-     "side": "home"
+     "side": "away"
     }
    },
    "market": {
-    "spread_home": -3.5,
-    "total": 142.5,
-    "favorite": "Providence Friars",
-    "bookmaker": "fanduel",
+    "spread_home": 4.5,
+    "total": 141.5,
+    "favorite": "PROV -4.5",
+    "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -3.2,
-    "total": 0.4,
-    "value_rating": 3.2,
+    "spread": 4.2,
+    "total": 1.4,
+    "value_rating": 4.2,
     "is_best_bet": true
    },
    "bet": {
-    "side": "away",
-    "cover_line": 3.5
+    "side": "home",
+    "cover_line": -4.5
    },
    "result": null,
    "tags": [
