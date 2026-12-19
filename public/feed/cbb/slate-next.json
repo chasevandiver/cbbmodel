@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T14:23:41.187926-05:00",
+ "generated_at": "2026-12-19T16:02:54.277384-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-20",
@@ -230,7 +230,7 @@
     "home_score": 70.3,
     "away_score": 82.2,
     "home_win_prob": 14.1,
-    "confidence": 45.0,
+    "confidence": 56.4,
     "tempo": 69.2,
     "confidence_tier": "medium",
     "pick": {
@@ -239,17 +239,23 @@
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 11.5,
+    "total": 150.5,
+    "favorite": "Houston Cougars",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -0.4,
+    "total": 2.0,
+    "value_rating": 0.4,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": -11.5
    },
    "result": null,
    "tags": [
@@ -292,7 +298,7 @@
     "home_score": 79.3,
     "away_score": 68.4,
     "home_win_prob": 83.8,
-    "confidence": 45.0,
+    "confidence": 69.6,
     "tempo": 67.9,
     "confidence_tier": "medium",
     "pick": {
@@ -301,20 +307,28 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -14.5,
+    "total": 147.5,
+    "favorite": "Oklahoma St Cowboys",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -3.7,
+    "total": 0.2,
+    "value_rating": 3.7,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 14.5
    },
    "result": null,
    "tags": [
+    "best_bet",
+    "value",
     "tournament"
    ]
   },
@@ -1800,29 +1814,37 @@
     "home_score": 75.3,
     "away_score": 90.6,
     "home_win_prob": 8.3,
-    "confidence": 40.0,
+    "confidence": 74.0,
     "tempo": 71.4,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Illinois Fighting Illini",
      "abbr": "ILL",
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 21.5,
+    "total": 169.5,
+    "favorite": "Illinois Fighting Illini",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 6.3,
+    "total": -3.6,
+    "value_rating": 6.3,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -21.5
    },
    "result": null,
    "tags": [
+    "value",
+    "high_confidence",
     "tournament"
    ]
   },
