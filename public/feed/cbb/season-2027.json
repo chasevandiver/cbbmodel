@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T16:02:54.277384-05:00",
+ "generated_at": "2026-12-19T16:39:29.012610-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -154000,7 +154000,7 @@
    "game_id": "401911056",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Akron Zips",
     "abbr": "AKR",
@@ -154053,7 +154053,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 77,
+    "margin_home": 14,
+    "total": 168,
+    "winner": "Akron Zips",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -154068,7 +154080,7 @@
    "game_id": "401911057",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
@@ -154121,7 +154133,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 73,
+    "margin_home": 6,
+    "total": 152,
+    "winner": "Ohio Bobcats",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -154294,7 +154318,7 @@
    "game_id": "401917973",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Stetson Hatters",
     "abbr": "STET",
@@ -154347,7 +154371,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 84,
+    "margin_home": 3,
+    "total": 171,
+    "winner": "Stetson Hatters",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -154364,7 +154400,7 @@
    "game_id": "401918999",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Florida Bulls",
     "abbr": "USF",
@@ -154417,7 +154453,19 @@
     "side": "away",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 90,
+    "margin_home": -8,
+    "total": 172,
+    "winner": "Kennesaw State Owls",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -154430,7 +154478,7 @@
    "game_id": "401920200",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
@@ -154483,7 +154531,19 @@
     "side": "away",
     "cover_line": 23.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 56,
+    "margin_home": 16,
+    "total": 128,
+    "winner": "Saint Joseph's Hawks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
@@ -154499,7 +154559,7 @@
    "game_id": "401921247",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
@@ -154552,7 +154612,19 @@
     "side": "none",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 60,
+    "away_score": 71,
+    "margin_home": -11,
+    "total": 131,
+    "winner": "Presbyterian Blue Hose",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -154565,7 +154637,7 @@
    "game_id": "401922058",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
@@ -154618,7 +154690,19 @@
     "side": "home",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 64,
+    "margin_home": 28,
+    "total": 156,
+    "winner": "UNC Wilmington Seahawks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -154935,7 +155019,7 @@
    "game_id": "401917174",
    "game_id_source": "espn",
    "start_time": "2026-12-19T19:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
@@ -154994,7 +155078,19 @@
     "side": "home",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 45,
+    "margin_home": 23,
+    "total": 113,
+    "winner": "Penn State Nittany Lions",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
