@@ -180064,11 +180064,86 @@
       "ou_result": "O",
       "model_ou_call": "U",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401917578",
+      "date": "2026-12-19T04:00Z",
+      "home_team": "Pacific Tigers",
+      "away_team": "Southern Jaguars",
+      "home_abbr": "PAC",
+      "away_abbr": "SOU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-5",
+      "away_record": "2-9",
+      "home_location": "Pacific",
+      "away_location": "Southern",
+      "home_rating_team": "Pacific",
+      "away_rating_team": "Southern",
+      "home_adj_em": 2.42,
+      "away_adj_em": -12.21,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Alex G. Spanos Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 12.7,
+      "predicted_total": 141.4,
+      "home_projected_score": 77.0,
+      "away_projected_score": 64.4,
+      "home_win_prob": 87.5,
+      "away_win_prob": 12.5,
+      "confidence": 62.4,
+      "pick": "Pacific Tigers",
+      "pick_abbr": "PAC",
+      "is_home_pick": true,
+      "projected_tempo": 68.4,
+      "factors": {
+        "efficiency_margin": 10.0,
+        "home_court": 2.65
+      },
+      "market": {
+        "spread": -14.5,
+        "over_under": 145.5,
+        "spread_holder": "Pacific Tigers",
+        "bookmaker": "draftkings"
+      },
+      "value_rating": 1.8,
+      "model_vs_market": {
+        "spread_edge": -1.8,
+        "total_edge": -4.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -13.5,
+        "over_under": 145.5,
+        "spread_holder": "Pacific Tigers",
+        "bookmaker": "draftkings",
+        "captured_at": "2026-12-18T21:29:49.609169-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 14.5,
+      "clv": 1.0,
+      "actual_home_score": 88,
+      "actual_away_score": 83,
+      "actual_margin": 5,
+      "actual_total": 171,
+      "actual_winner": "Pacific Tigers",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1812,
+      "n": 1813,
       "model_mae": 9.6,
       "market_mae": 9.4,
       "intercept": -0.57,
@@ -180076,7 +180151,7 @@
       "market_weight": 0.747,
       "ats_by_edge": {
         "0-2": {
-          "w": 362,
+          "w": 363,
           "l": 257,
           "pct": 58.5
         },
@@ -180098,9 +180173,9 @@
       }
     },
     "clv": {
-      "n": 991,
+      "n": 992,
       "avg": 0.18,
-      "beat_close_pct": 31.5,
+      "beat_close_pct": 31.6,
       "beat_or_matched_pct": 78.1
     },
     "clv_by_confidence": {
@@ -180111,34 +180186,34 @@
         "beat_or_matched_pct": 80.1
       },
       "medium": {
-        "n": 835,
+        "n": 836,
         "avg": 0.18,
-        "beat_close_pct": 30.9,
-        "beat_or_matched_pct": 77.7
+        "beat_close_pct": 31.0,
+        "beat_or_matched_pct": 77.8
       },
       "low": {
         "n": 0
       }
     },
-    "total_graded": 1835,
-    "ats_graded": 1523,
+    "total_graded": 1836,
+    "ats_graded": 1524,
     "ats": {
-      "w": 840,
+      "w": 841,
       "l": 683,
       "p": 0,
       "pct": 55.2
     },
     "su": {
-      "correct": 1379,
-      "total": 1835,
-      "pct": 75.1
+      "correct": 1380,
+      "total": 1836,
+      "pct": 75.2
     },
     "ou": {
-      "over": 885,
+      "over": 886,
       "under": 927,
       "push": 0,
       "model_correct": 926,
-      "model_gradeable": 1812,
+      "model_gradeable": 1813,
       "model_pct": 51.1
     },
     "by_confidence": {
@@ -180149,10 +180224,10 @@
         "pct": 48.3
       },
       "medium": {
-        "w": 723,
+        "w": 724,
         "l": 558,
         "p": 0,
-        "pct": 56.4
+        "pct": 56.5
       },
       "low": {
         "w": 0,
@@ -180177,7 +180252,7 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2520,
+        "n": 2521,
         "model_mae": 9.96,
         "market_mae": 9.26,
         "intercept": -0.1,
@@ -180185,7 +180260,7 @@
         "market_weight": 0.963,
         "ats_by_edge": {
           "0-2": {
-            "w": 476,
+            "w": 477,
             "l": 379,
             "pct": 55.7
           },
@@ -180207,9 +180282,9 @@
         }
       },
       "clv": {
-        "n": 991,
+        "n": 992,
         "avg": 0.18,
-        "beat_close_pct": 31.5,
+        "beat_close_pct": 31.6,
         "beat_or_matched_pct": 78.1
       },
       "clv_by_confidence": {
@@ -180220,34 +180295,34 @@
           "beat_or_matched_pct": 80.1
         },
         "medium": {
-          "n": 835,
+          "n": 836,
           "avg": 0.18,
-          "beat_close_pct": 30.9,
-          "beat_or_matched_pct": 77.7
+          "beat_close_pct": 31.0,
+          "beat_or_matched_pct": 77.8
         },
         "low": {
           "n": 0
         }
       },
-      "total_graded": 2553,
-      "ats_graded": 2129,
+      "total_graded": 2554,
+      "ats_graded": 2130,
       "ats": {
-        "w": 1148,
+        "w": 1149,
         "l": 981,
         "p": 0,
         "pct": 53.9
       },
       "su": {
-        "correct": 1847,
-        "total": 2553,
-        "pct": 72.3
+        "correct": 1848,
+        "total": 2554,
+        "pct": 72.4
       },
       "ou": {
-        "over": 1235,
+        "over": 1236,
         "under": 1285,
         "push": 0,
         "model_correct": 1283,
-        "model_gradeable": 2520,
+        "model_gradeable": 2521,
         "model_pct": 50.9
       },
       "by_confidence": {
@@ -180258,10 +180333,10 @@
           "pct": 48.5
         },
         "medium": {
-          "w": 890,
+          "w": 891,
           "l": 704,
           "p": 0,
-          "pct": 55.8
+          "pct": 55.9
         },
         "low": {
           "w": 41,
@@ -180284,5 +180359,5 @@
       }
     }
   },
-  "generated_at": "2026-12-19T00:41:46.060265-05:00"
+  "generated_at": "2026-12-19T03:16:12.578947-05:00"
 }
