@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-18T18:25:46.138149-05:00",
+ "generated_at": "2026-12-18T19:57:03.219540-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-18",
@@ -181,7 +181,7 @@
    "game_id": "401911463",
    "game_id_source": "espn",
    "start_time": "2026-12-18T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
@@ -240,7 +240,19 @@
     "side": "away",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 96,
+    "away_score": 83,
+    "margin_home": 13,
+    "total": 179,
+    "winner": "Nevada Wolf Pack",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -255,7 +267,7 @@
    "game_id": "401921828",
    "game_id_source": "espn",
    "start_time": "2026-12-18T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
@@ -314,7 +326,19 @@
     "side": "away",
     "cover_line": 38.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 66,
+    "margin_home": 27,
+    "total": 159,
+    "winner": "Vanderbilt Commodores",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -330,7 +354,7 @@
    "game_id": "401916294",
    "game_id_source": "espn",
    "start_time": "2026-12-18T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Indiana Hoosiers",
     "abbr": "IU",
@@ -389,7 +413,19 @@
     "side": "none",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 57,
+    "margin_home": 35,
+    "total": 149,
+    "winner": "Indiana Hoosiers",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1523,11 +1559,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": -7.5,
+    "spread_home": -8.5,
     "total": 154.5,
     "favorite": "LSU Tigers",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": 1.0,
@@ -1595,11 +1631,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": 2.5,
+    "spread_home": 1.5,
     "total": 130.5,
     "favorite": "Belmont Bruins",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": -1.2,
@@ -1673,7 +1709,7 @@
     "total": 155.5,
     "favorite": "Southern Illinois Salukis",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": -3.4,
@@ -1747,10 +1783,10 @@
    },
    "closing": {
     "spread_home": -4.5,
-    "total": 154.5,
+    "total": 151.5,
     "favorite": "UC Riverside Highlanders",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": 0.5,
@@ -1818,11 +1854,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": -10.5,
+    "spread_home": -11.5,
     "total": 157.5,
     "favorite": "Air Force Falcons",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": -7.2,
@@ -1897,7 +1933,7 @@
     "total": 139.5,
     "favorite": "Pepperdine Waves",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": 2.6,
@@ -1971,7 +2007,7 @@
     "total": 148.5,
     "favorite": "UC Santa Barbara Gauchos",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": 0.4,
@@ -2040,10 +2076,10 @@
    },
    "closing": {
     "spread_home": 30.5,
-    "total": 132.5,
+    "total": 133.5,
     "favorite": "Iowa State Cyclones",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": 7.1,
@@ -2119,7 +2155,7 @@
     "total": 143.5,
     "favorite": "Stanford Cardinal",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": -1.6,
@@ -2188,10 +2224,10 @@
    },
    "closing": {
     "spread_home": -21.5,
-    "total": 143.5,
+    "total": 144.5,
     "favorite": "Saint Mary's Gaels",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": -2.6,
@@ -2263,7 +2299,7 @@
     "total": 149.5,
     "favorite": "New Mexico Lobos",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": 5.0,
@@ -2335,11 +2371,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": -14.5,
-    "total": 145.5,
+    "spread_home": -13.5,
+    "total": 144.5,
     "favorite": "Pacific Tigers",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-18T18:25:45.360648-05:00"
+    "captured_at": "2026-12-18T19:56:48.049200-05:00"
    },
    "edge": {
     "spread": -1.8,
