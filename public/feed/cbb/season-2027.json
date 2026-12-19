@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T13:21:20.785537-05:00",
+ "generated_at": "2026-12-19T14:23:41.187926-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -152958,7 +152958,7 @@
    "game_id": "401909540",
    "game_id_source": "espn",
    "start_time": "2026-12-19T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Syracuse Orange",
     "abbr": "SYR",
@@ -153011,7 +153011,19 @@
     "side": "home",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 60,
+    "margin_home": 20,
+    "total": 140,
+    "winner": "Syracuse Orange",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -153029,7 +153041,7 @@
    "game_id": "401909793",
    "game_id_source": "espn",
    "start_time": "2026-12-19T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ohio State Buckeyes",
     "abbr": "OSU",
@@ -153082,7 +153094,19 @@
     "side": "none",
     "cover_line": -6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 90,
+    "margin_home": -8,
+    "total": 172,
+    "winner": "Kansas Jayhawks",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -153097,7 +153121,7 @@
    "game_id": "401911268",
    "game_id_source": "espn",
    "start_time": "2026-12-19T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
@@ -153150,7 +153174,19 @@
     "side": "home",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 67,
+    "margin_home": -3,
+    "total": 131,
+    "winner": "Mercyhurst Lakers",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -153163,7 +153199,7 @@
    "game_id": "401919741",
    "game_id_source": "espn",
    "start_time": "2026-12-19T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
@@ -153216,7 +153252,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 53,
+    "margin_home": 18,
+    "total": 124,
+    "winner": "South Dakota Coyotes",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
@@ -153231,7 +153279,7 @@
    "game_id": "401920571",
    "game_id_source": "espn",
    "start_time": "2026-12-19T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
@@ -153284,7 +153332,19 @@
     "side": "away",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 69,
+    "margin_home": -3,
+    "total": 135,
+    "winner": "Seton Hall Pirates",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -154761,7 +154821,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -14.5,
+    "total": 152.5,
+    "favorite": "Penn State Nittany Lions",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.2,
     "total": -2.9,
@@ -154827,7 +154893,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -20.5,
+    "total": 145.5,
+    "favorite": "Texas State Bobcats",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.2,
     "total": -0.2,
@@ -154893,7 +154965,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 7.5,
+    "total": 162.5,
+    "favorite": "Butler Bulldogs",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.4,
     "total": -6.2,
@@ -154961,7 +155039,13 @@
     "bookmaker": "draftkings",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -13.5,
+    "total": 176.5,
+    "favorite": "Arkansas St Red Wolves",
+    "bookmaker": "draftkings",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.8,
     "total": -18.3,
@@ -155029,7 +155113,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 3.5,
+    "total": 150.5,
+    "favorite": "James Madison Dukes",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.3,
     "total": -0.1,
@@ -155097,7 +155187,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 141.5,
+    "favorite": "Austin Peay Governors",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.3,
     "total": 0.6,
@@ -155163,7 +155259,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 148.5,
+    "favorite": "VCU Rams",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.5,
     "total": 1.9,
@@ -155231,7 +155333,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -13.5,
+    "total": 134.5,
+    "favorite": "Northern Illinois Huskies",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.6,
     "total": 12.2,
@@ -155297,7 +155405,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 148.5,
+    "favorite": "UMKC Kangaroos",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.6,
     "total": -1.7,
@@ -155363,7 +155477,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 148.5,
+    "favorite": "Rice Owls",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.1,
     "total": -1.8,
@@ -155429,7 +155549,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -12.5,
+    "total": 162.5,
+    "favorite": "Longwood Lancers",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.7,
     "total": -7.7,
@@ -155563,7 +155689,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 129.5,
+    "favorite": "George Mason Patriots",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.5,
     "total": 1.7,
@@ -155631,7 +155763,13 @@
     "bookmaker": "draftkings",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -13.5,
+    "total": 146.5,
+    "favorite": "Tennessee St Tigers",
+    "bookmaker": "draftkings",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -3.2,
     "total": -2.0,
@@ -155700,7 +155838,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 6.5,
+    "total": 140.5,
+    "favorite": "West Virginia Mountaineers",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.9,
     "total": 5.1,
@@ -155768,7 +155912,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -8.5,
+    "total": 142.5,
+    "favorite": "East Tennessee St Buccaneers",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.1,
     "total": 0.5,
@@ -155836,7 +155986,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -4.5,
+    "total": 150.5,
+    "favorite": "Furman Paladins",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.8,
     "total": 1.7,
@@ -155904,7 +156060,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -2.5,
+    "total": 131.5,
+    "favorite": "Louisiana Tech Bulldogs",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -3.3,
     "total": 1.6,
@@ -155975,7 +156137,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 3.5,
+    "total": 132.5,
+    "favorite": "Marshall Thundering Herd",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.1,
     "total": 0.5,
@@ -156043,7 +156211,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -6.5,
+    "total": 144.5,
+    "favorite": "Auburn Tigers",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.5,
     "total": -0.6,
@@ -156111,7 +156285,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 6.5,
+    "total": 165.5,
+    "favorite": "Queens University Royals",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.6,
     "total": -4.9,
@@ -156177,7 +156357,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -8.5,
+    "total": 140.5,
+    "favorite": "Drexel Dragons",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.8,
     "total": 0.2,
@@ -156243,7 +156429,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -1.5,
+    "total": 136.5,
+    "favorite": "Troy Trojans",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 3.1,
     "total": 4.0,
@@ -156314,7 +156506,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 154.5,
+    "favorite": "Fresno St Bulldogs",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.0,
     "total": -1.9,
@@ -156380,7 +156578,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 2.5,
+    "total": 153.5,
+    "favorite": "Virginia Tech Hokies",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -2.2,
     "total": 4.0,
@@ -156448,7 +156652,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -27.5,
+    "total": 150.5,
+    "favorite": "USC Trojans",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -5.2,
     "total": -1.6,
@@ -156584,7 +156794,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -33.5,
+    "total": 146.5,
+    "favorite": "UCLA Bruins",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -7.3,
     "total": 1.1,
@@ -156653,7 +156869,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -6.5,
+    "total": 150.5,
+    "favorite": "Houston Christian Huskies",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.8,
     "total": 5.4,
@@ -156789,7 +157011,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 8.5,
+    "total": 135.5,
+    "favorite": "McNeese Cowboys",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.8,
     "total": 4.5,
@@ -156857,7 +157085,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -4.5,
+    "total": 155.5,
+    "favorite": "Samford Bulldogs",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 2.0,
     "total": 0.3,
@@ -156925,7 +157159,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -37.5,
+    "total": 148.5,
+    "favorite": "TCU Horned Frogs",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -5.6,
     "total": -4.4,
@@ -157063,7 +157303,13 @@
     "bookmaker": "draftkings",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 150.5,
+    "favorite": "Gonzaga Bulldogs",
+    "bookmaker": "draftkings",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -2.1,
     "total": 1.9,
@@ -157131,7 +157377,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -4.5,
+    "total": 139.5,
+    "favorite": "Incarnate Word Cardinals",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.4,
     "total": 1.5,
@@ -157199,7 +157451,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -6.5,
+    "total": 139.5,
+    "favorite": "Purdue Boilermakers",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -1.1,
     "total": 0.8,
@@ -157267,7 +157525,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 131.5,
+    "favorite": "Old Dominion Monarchs",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.0,
     "total": 6.7,
@@ -157335,7 +157599,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 144.5,
+    "favorite": "Stephen F. Austin Lumberjacks",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.3,
     "total": 0.1,
@@ -157403,7 +157673,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -1.5,
+    "total": 139.5,
+    "favorite": "Liberty Flames",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.2,
     "total": 5.2,
@@ -157537,7 +157813,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -1.5,
+    "total": 141.5,
+    "favorite": "East Texas A&M Lions",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.9,
     "total": 3.5,
@@ -157605,7 +157887,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -8.5,
+    "total": 166.5,
+    "favorite": "UT-Arlington Mavericks",
+    "bookmaker": "betmgm",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -1.0,
     "total": -7.8,
@@ -157671,7 +157959,13 @@
     "bookmaker": "draftkings",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -6.5,
+    "total": 158.5,
+    "favorite": "Arizona Wildcats",
+    "bookmaker": "draftkings",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.5,
     "total": -2.5,
@@ -157739,7 +158033,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -6.5,
+    "total": 149.5,
+    "favorite": "Marquette Golden Eagles",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 2.4,
     "total": -5.6,
@@ -157807,7 +158107,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 144.5,
+    "favorite": "Ole Miss Rebels",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -4.4,
     "total": 6.6,
@@ -157878,7 +158184,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -4.5,
+    "total": 148.5,
+    "favorite": "Utah Utes",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -1.8,
     "total": -3.1,
@@ -158012,7 +158324,13 @@
     "bookmaker": "draftkings",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 10.5,
+    "total": 149.5,
+    "favorite": "Wyoming Cowboys",
+    "bookmaker": "draftkings",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 3.3,
     "total": -4.4,
@@ -158082,7 +158400,13 @@
     "bookmaker": "draftkings",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 151.5,
+    "favorite": "Central Arkansas Bears",
+    "bookmaker": "draftkings",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.9,
     "total": -3.2,
@@ -158148,7 +158472,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 148.5,
+    "favorite": "Creighton Bluejays",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.8,
     "total": -1.0,
@@ -158216,7 +158546,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -10.5,
+    "total": 146.5,
+    "favorite": "St. John's Red Storm",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": -0.1,
     "total": -1.9,
@@ -158284,7 +158620,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 12.5,
+    "total": 153.5,
+    "favorite": "Utah State Aggies",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 1.2,
     "total": -0.9,
@@ -158486,7 +158828,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 7.5,
+    "total": 148.5,
+    "favorite": "Baylor Bears",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 4.1,
     "total": 3.3,
@@ -158556,7 +158904,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 6.5,
+    "total": 157.5,
+    "favorite": "BYU Cougars",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-19T14:23:25.783448-05:00"
+   },
    "edge": {
     "spread": 0.5,
     "total": -1.1,
