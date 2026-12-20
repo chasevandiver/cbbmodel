@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-20T14:40:28.223673-05:00",
+ "generated_at": "2026-12-20T16:20:15.532789-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-20",
@@ -264,7 +264,7 @@
    "game_id": "401909703",
    "game_id_source": "espn",
    "start_time": "2026-12-20T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida State Seminoles",
     "abbr": "FSU",
@@ -317,7 +317,19 @@
     "side": "none",
     "cover_line": -12.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 81,
+    "margin_home": -11,
+    "total": 151,
+    "winner": "Houston Cougars",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -332,7 +344,7 @@
    "game_id": "401919045",
    "game_id_source": "espn",
    "start_time": "2026-12-20T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
@@ -385,7 +397,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 96,
+    "away_score": 71,
+    "margin_home": 25,
+    "total": 167,
+    "winner": "Oklahoma State Cowboys",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -403,7 +427,7 @@
    "game_id": "401920910",
    "game_id_source": "espn",
    "start_time": "2026-12-20T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
@@ -456,7 +480,19 @@
     "side": "away",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 99,
+    "away_score": 94,
+    "margin_home": 5,
+    "total": 193,
+    "winner": "Bryant Bulldogs",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -473,7 +509,7 @@
    "game_id": "401923313",
    "game_id_source": "espn",
    "start_time": "2026-12-20T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
@@ -526,7 +562,19 @@
     "side": "home",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 55,
+    "away_score": 64,
+    "margin_home": -9,
+    "total": 119,
+    "winner": "Manhattan Jaspers",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -543,7 +591,7 @@
    "game_id": "401923404",
    "game_id_source": "espn",
    "start_time": "2026-12-20T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
@@ -596,7 +644,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 61,
+    "away_score": 84,
+    "margin_home": -23,
+    "total": 145,
+    "winner": "Boston University Terriers",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -613,7 +673,7 @@
    "game_id": "401906789",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgia Bulldogs",
     "abbr": "UGA",
@@ -666,7 +726,19 @@
     "side": "away",
     "cover_line": 30.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 50,
+    "margin_home": 21,
+    "total": 121,
+    "winner": "Georgia Bulldogs",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
@@ -682,7 +754,7 @@
    "game_id": "401911207",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Fordham Rams",
     "abbr": "FOR",
@@ -735,7 +807,19 @@
     "side": "away",
     "cover_line": 17.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 57,
+    "margin_home": 18,
+    "total": 132,
+    "winner": "Fordham Rams",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -748,7 +832,7 @@
    "game_id": "401916311",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Minnesota Golden Gophers",
     "abbr": "MINN",
@@ -801,7 +885,19 @@
     "side": "away",
     "cover_line": 36.5
    },
-   "result": null,
+   "result": {
+    "home_score": 113,
+    "away_score": 59,
+    "margin_home": 54,
+    "total": 172,
+    "winner": "Minnesota Golden Gophers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -817,7 +913,7 @@
    "game_id": "401920243",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Dartmouth Big Green",
     "abbr": "DART",
@@ -870,7 +966,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 63,
+    "margin_home": 26,
+    "total": 152,
+    "winner": "Dartmouth Big Green",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -883,7 +991,7 @@
    "game_id": "401920699",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
@@ -936,7 +1044,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 43,
+    "away_score": 74,
+    "margin_home": -31,
+    "total": 117,
+    "winner": "Vermont Catamounts",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -953,7 +1073,7 @@
    "game_id": "401922026",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
@@ -1006,7 +1126,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 68,
+    "margin_home": 21,
+    "total": 157,
+    "winner": "North Dakota State Bison",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1019,7 +1151,7 @@
    "game_id": "401924848",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
@@ -1072,7 +1204,19 @@
     "side": "away",
     "cover_line": 16.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 79,
+    "margin_home": -3,
+    "total": 155,
+    "winner": "Niagara Purple Eagles",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1085,7 +1229,7 @@
    "game_id": "401926760",
    "game_id_source": "espn",
    "start_time": "2026-12-20T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida International Panthers",
     "abbr": "FIU",
@@ -1138,7 +1282,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 71,
+    "margin_home": 22,
+    "total": 164,
+    "winner": "Florida International Panthers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -1728,7 +1884,7 @@
     "total": 155.5,
     "favorite": "Oregon Ducks",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-20T14:40:12.916238-05:00"
+    "captured_at": "2026-12-20T16:19:59.699489-05:00"
    },
    "edge": {
     "spread": 0.2,
@@ -1934,7 +2090,7 @@
     "total": 149.5,
     "favorite": "Montana St Bobcats",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-20T14:40:12.916238-05:00"
+    "captured_at": "2026-12-20T16:19:59.699489-05:00"
    },
    "edge": {
     "spread": 1.0,
@@ -2006,7 +2162,7 @@
     "total": 140.5,
     "favorite": "Arizona St Sun Devils",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-20T14:40:12.916238-05:00"
+    "captured_at": "2026-12-20T16:19:59.699489-05:00"
    },
    "edge": {
     "spread": -5.3,
@@ -2151,7 +2307,7 @@
     "total": 170.5,
     "favorite": "Illinois Fighting Illini",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-20T14:40:12.916238-05:00"
+    "captured_at": "2026-12-20T16:19:59.699489-05:00"
    },
    "edge": {
     "spread": 5.2,
@@ -2296,7 +2452,7 @@
     "total": 140.5,
     "favorite": "UTEP Miners",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-20T14:40:12.916238-05:00"
+    "captured_at": "2026-12-20T16:19:59.699489-05:00"
    },
    "edge": {
     "spread": -2.2,
@@ -2368,7 +2524,7 @@
     "total": 141.5,
     "favorite": "Hawai'i Rainbow Warriors",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-20T14:40:12.916238-05:00"
+    "captured_at": "2026-12-20T16:19:59.699489-05:00"
    },
    "edge": {
     "spread": -0.7,
