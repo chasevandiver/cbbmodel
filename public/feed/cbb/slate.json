@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T19:00:28.986793-05:00",
+ "generated_at": "2026-12-19T19:14:18.824246-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-19",
@@ -4732,7 +4732,7 @@
    "game_id": "401911829",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Samford Bulldogs",
     "abbr": "SAM",
@@ -4791,7 +4791,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 74,
+    "margin_home": -2,
+    "total": 146,
+    "winner": "Wofford Terriers",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -4806,7 +4818,7 @@
    "game_id": "401919053",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
@@ -4865,7 +4877,19 @@
     "side": "away",
     "cover_line": 36.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 67,
+    "margin_home": 23,
+    "total": 157,
+    "winner": "TCU Horned Frogs",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -5024,7 +5048,7 @@
    "game_id": "401924995",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
@@ -5083,7 +5107,19 @@
     "side": "none",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 62,
+    "away_score": 64,
+    "margin_home": -2,
+    "total": 126,
+    "winner": "Nicholls Colonels",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -5172,7 +5208,7 @@
    "game_id": "401911956",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Alabama Jaguars",
     "abbr": "USA",
@@ -5231,7 +5267,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 56,
+    "away_score": 84,
+    "margin_home": -28,
+    "total": 140,
+    "winner": "Old Dominion Monarchs",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -6014,11 +6062,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": 10.5,
+    "spread_home": 9.5,
     "total": 149.5,
     "favorite": "Wyoming Cowboys",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": 3.3,
@@ -6090,11 +6138,11 @@
     "captured_at": null
    },
    "closing": {
-    "spread_home": 1.5,
-    "total": 151.5,
+    "spread_home": 2.5,
+    "total": 153.5,
     "favorite": "Central Arkansas Bears",
     "bookmaker": "draftkings",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": 1.9,
@@ -6166,7 +6214,7 @@
     "total": 148.5,
     "favorite": "Creighton Bluejays",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": 0.8,
@@ -6240,7 +6288,7 @@
     "total": 146.5,
     "favorite": "St. John's Red Storm",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": -0.1,
@@ -6314,7 +6362,7 @@
     "total": 154.5,
     "favorite": "Utah State Aggies",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": 1.2,
@@ -6522,7 +6570,7 @@
     "total": 148.5,
     "favorite": "Baylor Bears",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": 4.1,
@@ -6598,7 +6646,7 @@
     "total": 157.5,
     "favorite": "BYU Cougars",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T17:51:00.714740-05:00"
+    "captured_at": "2026-12-19T19:14:03.190489-05:00"
    },
    "edge": {
     "spread": 0.5,
