@@ -7,7 +7,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T21:12:31.508551-05:00",
+ "generated_at": "2026-12-20T00:36:38.149801-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "files": {
@@ -26,8 +26,8 @@
    "label": "2026-27",
    "file": "season-2027.json",
    "records": 1924,
-   "final": 1908,
-   "pending": 11,
+   "final": 1919,
+   "pending": 0,
    "no_result": 5
   },
   {
@@ -43,40 +43,40 @@
  "slate": {
   "date": "2026-12-19",
   "total_games": 83,
-  "pending": 11
+  "pending": 0
  },
  "summary": {
-  "total_graded": 1908,
-  "ats_graded": 1577,
+  "total_graded": 1919,
+  "ats_graded": 1586,
   "ats": {
-   "w": 866,
-   "l": 711,
+   "w": 870,
+   "l": 716,
    "p": 0,
    "pct": 54.9
   },
   "su": {
-   "correct": 1426,
-   "total": 1908,
+   "correct": 1434,
+   "total": 1919,
    "pct": 74.7
   },
   "ou": {
-   "over": 921,
-   "under": 964,
+   "over": 925,
+   "under": 971,
    "push": 0,
-   "model_correct": 966,
-   "model_gradeable": 1885,
-   "model_pct": 51.2
+   "model_correct": 974,
+   "model_gradeable": 1896,
+   "model_pct": 51.4
   },
   "by_confidence": {
    "high": {
-    "w": 122,
-    "l": 132,
+    "w": 123,
+    "l": 134,
     "p": 0,
-    "pct": 48.0
+    "pct": 47.9
    },
    "medium": {
-    "w": 744,
-    "l": 579,
+    "w": 747,
+    "l": 582,
     "p": 0,
     "pct": 56.2
    },
@@ -88,45 +88,45 @@
    }
   },
   "value_plays": {
-   "w": 313,
-   "l": 279,
+   "w": 314,
+   "l": 281,
    "p": 0,
-   "pct": 52.9
+   "pct": 52.8
   },
   "best_bets": {
-   "w": 207,
-   "l": 187,
+   "w": 208,
+   "l": 189,
    "p": 0,
-   "pct": 52.5
+   "pct": 52.4
   },
   "clv": {
-   "n": 1021,
+   "n": 1027,
    "avg": 0.18,
-   "beat_close_pct": 31.3,
+   "beat_close_pct": 31.4,
    "beat_or_matched_pct": 78.4
   },
   "calibration": {
-   "n": 1885,
-   "model_mae": 9.69,
-   "market_mae": 9.49,
-   "intercept": -0.75,
-   "model_weight": 0.329,
-   "market_weight": 0.743,
+   "n": 1896,
+   "model_mae": 9.68,
+   "market_mae": 9.48,
+   "intercept": -0.7,
+   "model_weight": 0.316,
+   "market_weight": 0.752,
    "ats_by_edge": {
     "0-2": {
-     "w": 378,
-     "l": 271,
-     "pct": 58.2
+     "w": 381,
+     "l": 273,
+     "pct": 58.3
     },
     "2-4": {
-     "w": 270,
-     "l": 257,
+     "w": 271,
+     "l": 258,
      "pct": 51.2
     },
     "4-7": {
      "w": 165,
-     "l": 124,
-     "pct": 57.1
+     "l": 126,
+     "pct": 56.7
     },
     "7+": {
      "w": 53,
@@ -137,37 +137,37 @@
   }
  },
  "all_time": {
-  "total_graded": 2626,
-  "ats_graded": 2183,
+  "total_graded": 2637,
+  "ats_graded": 2192,
   "ats": {
-   "w": 1174,
-   "l": 1009,
+   "w": 1178,
+   "l": 1014,
    "p": 0,
-   "pct": 53.8
+   "pct": 53.7
   },
   "su": {
-   "correct": 1894,
-   "total": 2626,
+   "correct": 1902,
+   "total": 2637,
    "pct": 72.1
   },
   "ou": {
-   "over": 1271,
-   "under": 1322,
+   "over": 1275,
+   "under": 1329,
    "push": 0,
-   "model_correct": 1323,
-   "model_gradeable": 2593,
-   "model_pct": 51.0
+   "model_correct": 1331,
+   "model_gradeable": 2604,
+   "model_pct": 51.1
   },
   "by_confidence": {
    "high": {
-    "w": 222,
-    "l": 237,
+    "w": 223,
+    "l": 239,
     "p": 0,
-    "pct": 48.4
+    "pct": 48.3
    },
    "medium": {
-    "w": 911,
-    "l": 725,
+    "w": 914,
+    "l": 728,
     "p": 0,
     "pct": 55.7
    },
@@ -179,45 +179,45 @@
    }
   },
   "value_plays": {
-   "w": 458,
-   "l": 409,
+   "w": 459,
+   "l": 411,
    "p": 0,
    "pct": 52.8
   },
   "best_bets": {
-   "w": 244,
-   "l": 218,
+   "w": 245,
+   "l": 220,
    "p": 0,
-   "pct": 52.8
+   "pct": 52.7
   },
   "clv": {
-   "n": 1021,
+   "n": 1027,
    "avg": 0.18,
-   "beat_close_pct": 31.3,
+   "beat_close_pct": 31.4,
    "beat_or_matched_pct": 78.4
   },
   "calibration": {
-   "n": 2593,
-   "model_mae": 10.02,
+   "n": 2604,
+   "model_mae": 10.01,
    "market_mae": 9.33,
-   "intercept": -0.22,
-   "model_weight": 0.034,
+   "intercept": -0.2,
+   "model_weight": 0.032,
    "market_weight": 0.968,
    "ats_by_edge": {
     "0-2": {
-     "w": 492,
-     "l": 393,
+     "w": 495,
+     "l": 395,
      "pct": 55.6
     },
     "2-4": {
-     "w": 365,
-     "l": 337,
+     "w": 366,
+     "l": 338,
      "pct": 52.0
     },
     "4-7": {
      "w": 203,
-     "l": 158,
-     "pct": 56.2
+     "l": 160,
+     "pct": 55.9
     },
     "7+": {
      "w": 114,

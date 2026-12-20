@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T21:12:31.508551-05:00",
+ "generated_at": "2026-12-20T00:36:38.149801-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-19",
@@ -5922,7 +5922,7 @@
    "game_id": "401918964",
    "game_id_source": "espn",
    "start_time": "2026-12-20T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
@@ -5981,7 +5981,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 66,
+    "margin_home": 18,
+    "total": 150,
+    "winner": "Ole Miss Rebels",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -6083,7 +6095,7 @@
    "game_id": "401917579",
    "game_id_source": "espn",
    "start_time": "2026-12-20T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
@@ -6136,7 +6148,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 48,
+    "margin_home": 30,
+    "total": 126,
+    "winner": "Seattle U Redhawks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -6151,7 +6175,7 @@
    "game_id": "401917580",
    "game_id_source": "espn",
    "start_time": "2026-12-20T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Portland Pilots",
     "abbr": "PORT",
@@ -6210,7 +6234,19 @@
     "side": "home",
     "cover_line": -10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 59,
+    "away_score": 63,
+    "margin_home": -4,
+    "total": 122,
+    "winner": "Wyoming Cowboys",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -6227,7 +6263,7 @@
    "game_id": "401917945",
    "game_id_source": "espn",
    "start_time": "2026-12-20T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
@@ -6286,7 +6322,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 96,
+    "margin_home": -3,
+    "total": 189,
+    "winner": "Central Arkansas Bears",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -1.0
+   },
    "tags": []
   },
   {
@@ -6299,7 +6347,7 @@
    "game_id": "401920572",
    "game_id_source": "espn",
    "start_time": "2026-12-20T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Creighton Bluejays",
     "abbr": "CREI",
@@ -6358,7 +6406,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 77,
+    "margin_home": 9,
+    "total": 163,
+    "winner": "Creighton Bluejays",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -6373,7 +6433,7 @@
    "game_id": "401920466",
    "game_id_source": "espn",
    "start_time": "2026-12-20T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "St. John's Red Storm",
     "abbr": "SJU",
@@ -6432,7 +6492,19 @@
     "side": "none",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 61,
+    "margin_home": 11,
+    "total": 133,
+    "winner": "St. John's Red Storm",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -6447,7 +6519,7 @@
    "game_id": "401925870",
    "game_id_source": "espn",
    "start_time": "2026-12-20T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
@@ -6506,7 +6578,19 @@
     "side": "home",
     "cover_line": -12.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 80,
+    "margin_home": -11,
+    "total": 149,
+    "winner": "Utah State Aggies",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -6521,7 +6605,7 @@
    "game_id": "401917581",
    "game_id_source": "espn",
    "start_time": "2026-12-20T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
@@ -6574,7 +6658,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 59,
+    "away_score": 73,
+    "margin_home": -14,
+    "total": 132,
+    "winner": "Cal State Bakersfield Roadrunners",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -6587,7 +6683,7 @@
    "game_id": "401918081",
    "game_id_source": "espn",
    "start_time": "2026-12-20T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
@@ -6640,7 +6736,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 63,
+    "away_score": 50,
+    "margin_home": 13,
+    "total": 113,
+    "winner": "Cincinnati Bearcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -6655,7 +6763,7 @@
    "game_id": "401909756",
    "game_id_source": "espn",
    "start_time": "2026-12-20T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Washington Huskies",
     "abbr": "WASH",
@@ -6714,7 +6822,19 @@
     "side": "home",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 79,
+    "margin_home": -9,
+    "total": 149,
+    "winner": "Baylor Bears",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -6731,7 +6851,7 @@
    "game_id": "401921677",
    "game_id_source": "espn",
    "start_time": "2026-12-20T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
@@ -6790,7 +6910,19 @@
     "side": "none",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 69,
+    "margin_home": 1,
+    "total": 139,
+    "winner": "San Diego State Aztecs",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
