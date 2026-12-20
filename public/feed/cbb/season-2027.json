@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-19T19:14:18.824246-05:00",
+ "generated_at": "2026-12-19T21:12:31.508551-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -157841,7 +157841,7 @@
    "game_id": "401920714",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
@@ -157894,7 +157894,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 81,
+    "away_score": 84,
+    "margin_home": -3,
+    "total": 165,
+    "winner": "Southeast Missouri State Redhawks",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
@@ -157909,7 +157921,7 @@
    "game_id": "401921675",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Michigan State Spartans",
     "abbr": "MSU",
@@ -157968,7 +157980,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 74,
+    "margin_home": 2,
+    "total": 150,
+    "winner": "Michigan State Spartans",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 3.0
+   },
    "tags": [
     "tournament"
    ]
@@ -158069,7 +158093,7 @@
    "game_id": "401909768",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Purdue Boilermakers",
     "abbr": "PUR",
@@ -158128,7 +158152,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 70,
+    "margin_home": 7,
+    "total": 147,
+    "winner": "Purdue Boilermakers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "tournament"
    ]
@@ -158229,7 +158265,7 @@
    "game_id": "401925092",
    "game_id_source": "espn",
    "start_time": "2026-12-19T22:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
@@ -158288,7 +158324,19 @@
     "side": "none",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 74,
+    "away_score": 70,
+    "margin_home": 4,
+    "total": 144,
+    "winner": "UT Rio Grande Valley Vaqueros",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -158303,7 +158351,7 @@
    "game_id": "401911193",
    "game_id_source": "espn",
    "start_time": "2026-12-19T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Liberty Flames",
     "abbr": "LIB",
@@ -158362,7 +158410,19 @@
     "side": "none",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 81,
+    "margin_home": 4,
+    "total": 166,
+    "winner": "Liberty Flames",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -158375,7 +158435,7 @@
    "game_id": "401911215",
    "game_id_source": "espn",
    "start_time": "2026-12-19T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
@@ -158428,7 +158488,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 75,
+    "margin_home": 4,
+    "total": 154,
+    "winner": "George Washington Revolutionaries",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -158443,7 +158515,7 @@
    "game_id": "401920822",
    "game_id_source": "espn",
    "start_time": "2026-12-19T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
@@ -158502,7 +158574,19 @@
     "side": "away",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 96,
+    "margin_home": -17,
+    "total": 175,
+    "winner": "SE Louisiana Lions",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "conference"
    ]
@@ -158517,7 +158601,7 @@
    "game_id": "401922228",
    "game_id_source": "espn",
    "start_time": "2026-12-19T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
@@ -158576,7 +158660,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 100,
+    "margin_home": -21,
+    "total": 179,
+    "winner": "North Florida Ospreys",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -158589,7 +158685,7 @@
    "game_id": "401909747",
    "game_id_source": "espn",
    "start_time": "2026-12-19T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
@@ -158648,7 +158744,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 81,
+    "away_score": 72,
+    "margin_home": 9,
+    "total": 153,
+    "winner": "Arizona Wildcats",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -158663,7 +158771,7 @@
    "game_id": "401920573",
    "game_id_source": "espn",
    "start_time": "2026-12-19T23:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Marquette Golden Eagles",
     "abbr": "MARQ",
@@ -158722,7 +158830,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 53,
+    "margin_home": 22,
+    "total": 128,
+    "winner": "Marquette Golden Eagles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": [
     "conference"
    ]
@@ -158814,7 +158934,7 @@
    "game_id": "401921761",
    "game_id_source": "espn",
    "start_time": "2026-12-20T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Utah Utes",
     "abbr": "UTAH",
@@ -158873,7 +158993,19 @@
     "side": "away",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 79,
+    "margin_home": -11,
+    "total": 147,
+    "winner": "Sam Houston Bearkats",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 0.0
+   },
    "tags": []
   },
   {
@@ -159505,7 +159637,7 @@
     "total": 148.5,
     "favorite": "Baylor Bears",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T19:14:03.190489-05:00"
+    "captured_at": "2026-12-19T21:12:16.248963-05:00"
    },
    "edge": {
     "spread": 4.1,
@@ -159581,7 +159713,7 @@
     "total": 157.5,
     "favorite": "BYU Cougars",
     "bookmaker": "fanduel",
-    "captured_at": "2026-12-19T19:14:03.190489-05:00"
+    "captured_at": "2026-12-19T21:12:16.248963-05:00"
    },
    "edge": {
     "spread": 0.5,
