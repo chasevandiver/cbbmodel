@@ -187884,6 +187884,74 @@
       "ou_model_correct": false
     },
     {
+      "game_id": "401923266",
+      "date": "2026-12-20T23:00Z",
+      "home_team": "Florida Atlantic Owls",
+      "away_team": "Colorado State Rams",
+      "home_abbr": "FAU",
+      "away_abbr": "CSU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-5",
+      "away_record": "8-5",
+      "home_location": "Florida Atlantic",
+      "away_location": "Colorado State",
+      "home_rating_team": "Florida Atlantic",
+      "away_rating_team": "Colorado St.",
+      "home_adj_em": 0.16,
+      "away_adj_em": 6.24,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Fifth Third Arena (TX)",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "CBSSN",
+      "predicted_spread": -4.2,
+      "predicted_total": 157.2,
+      "home_projected_score": 76.5,
+      "away_projected_score": 80.7,
+      "home_win_prob": 35.0,
+      "away_win_prob": 65.0,
+      "confidence": 65.1,
+      "pick": "Colorado State Rams",
+      "pick_abbr": "CSU",
+      "is_home_pick": false,
+      "projected_tempo": 69.6,
+      "factors": {
+        "efficiency_margin": -4.24,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": 5.5,
+        "over_under": 156.5,
+        "spread_holder": "CSU -5.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.3,
+      "model_vs_market": {
+        "spread_edge": -1.3,
+        "total_edge": 0.7
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -5.5,
+      "clv": null,
+      "actual_home_score": 96,
+      "actual_away_score": 74,
+      "actual_margin": 22,
+      "actual_total": 170,
+      "actual_winner": "Florida Atlantic Owls",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
+    },
+    {
       "game_id": "401925884",
       "date": "2026-12-20T23:00Z",
       "home_team": "Montana State Bobcats",
@@ -187961,17 +188029,17 @@
   ],
   "summary": {
     "calibration": {
-      "n": 1922,
-      "model_mae": 9.74,
-      "market_mae": 9.52,
-      "intercept": -0.68,
-      "model_weight": 0.299,
+      "n": 1923,
+      "model_mae": 9.75,
+      "market_mae": 9.53,
+      "intercept": -0.65,
+      "model_weight": 0.297,
       "market_weight": 0.767,
       "ats_by_edge": {
         "0-2": {
-          "w": 384,
+          "w": 385,
           "l": 277,
-          "pct": 58.1
+          "pct": 58.2
         },
         "2-4": {
           "w": 273,
@@ -188013,25 +188081,25 @@
         "n": 0
       }
     },
-    "total_graded": 1945,
-    "ats_graded": 1610,
+    "total_graded": 1946,
+    "ats_graded": 1611,
     "ats": {
-      "w": 880,
+      "w": 881,
       "l": 730,
       "p": 0,
       "pct": 54.7
     },
     "su": {
       "correct": 1453,
-      "total": 1945,
+      "total": 1946,
       "pct": 74.7
     },
     "ou": {
-      "over": 939,
+      "over": 940,
       "under": 983,
       "push": 0,
-      "model_correct": 986,
-      "model_gradeable": 1922,
+      "model_correct": 987,
+      "model_gradeable": 1923,
       "model_pct": 51.3
     },
     "by_confidence": {
@@ -188042,7 +188110,7 @@
         "pct": 47.0
       },
       "medium": {
-        "w": 753,
+        "w": 754,
         "l": 587,
         "p": 0,
         "pct": 56.2
@@ -188070,17 +188138,17 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2630,
+        "n": 2631,
         "model_mae": 10.05,
-        "market_mae": 9.36,
-        "intercept": -0.19,
-        "model_weight": 0.031,
-        "market_weight": 0.972,
+        "market_mae": 9.37,
+        "intercept": -0.17,
+        "model_weight": 0.03,
+        "market_weight": 0.971,
         "ats_by_edge": {
           "0-2": {
-            "w": 498,
+            "w": 499,
             "l": 399,
-            "pct": 55.5
+            "pct": 55.6
           },
           "2-4": {
             "w": 368,
@@ -188122,25 +188190,25 @@
           "n": 0
         }
       },
-      "total_graded": 2663,
-      "ats_graded": 2216,
+      "total_graded": 2664,
+      "ats_graded": 2217,
       "ats": {
-        "w": 1188,
+        "w": 1189,
         "l": 1028,
         "p": 0,
         "pct": 53.6
       },
       "su": {
         "correct": 1921,
-        "total": 2663,
+        "total": 2664,
         "pct": 72.1
       },
       "ou": {
-        "over": 1289,
+        "over": 1290,
         "under": 1341,
         "push": 0,
-        "model_correct": 1343,
-        "model_gradeable": 2630,
+        "model_correct": 1344,
+        "model_gradeable": 2631,
         "model_pct": 51.1
       },
       "by_confidence": {
@@ -188151,7 +188219,7 @@
           "pct": 47.8
         },
         "medium": {
-          "w": 920,
+          "w": 921,
           "l": 733,
           "p": 0,
           "pct": 55.7
@@ -188177,5 +188245,5 @@
       }
     }
   },
-  "generated_at": "2026-12-20T19:50:06.278980-05:00"
+  "generated_at": "2026-12-20T20:32:03.352422-05:00"
 }
