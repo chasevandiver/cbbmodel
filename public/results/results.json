@@ -188025,15 +188025,158 @@
       "ou_result": "U",
       "model_ou_call": "U",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401917582",
+      "date": "2026-12-21T00:00Z",
+      "home_team": "Arizona State Sun Devils",
+      "away_team": "San Diego Toreros",
+      "home_abbr": "ASU",
+      "away_abbr": "USD",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-3",
+      "away_record": "9-3",
+      "home_location": "Arizona State",
+      "away_location": "San Diego",
+      "home_rating_team": "Arizona St.",
+      "away_rating_team": "San Diego",
+      "home_adj_em": 13.36,
+      "away_adj_em": 6.21,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Desert Financial Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 8.2,
+      "predicted_total": 143.4,
+      "home_projected_score": 75.8,
+      "away_projected_score": 67.6,
+      "home_win_prob": 77.1,
+      "away_win_prob": 22.9,
+      "confidence": 81.4,
+      "pick": "Arizona State Sun Devils",
+      "pick_abbr": "ASU",
+      "is_home_pick": true,
+      "projected_tempo": 66.3,
+      "factors": {
+        "efficiency_margin": 4.74,
+        "home_court": 3.42
+      },
+      "market": {
+        "spread": -13.5,
+        "over_under": 140.5,
+        "spread_holder": "Arizona St Sun Devils",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 5.3,
+      "model_vs_market": {
+        "spread_edge": -5.3,
+        "total_edge": 2.9
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -13.5,
+        "over_under": 140.5,
+        "spread_holder": "Arizona St Sun Devils",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-20T18:09:56.569305-05:00"
+      },
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 13.5,
+      "clv": 0.0,
+      "actual_home_score": 78,
+      "actual_away_score": 59,
+      "actual_margin": 19,
+      "actual_total": 137,
+      "actual_winner": "Arizona State Sun Devils",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "O",
+      "ou_model_correct": false
+    },
+    {
+      "game_id": "401929397",
+      "date": "2026-12-21T00:00Z",
+      "home_team": "Kent State Golden Flashes",
+      "away_team": "Omaha Mavericks",
+      "home_abbr": "KENT",
+      "away_abbr": "OMA",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-3",
+      "away_record": "6-7",
+      "home_location": "Kent State",
+      "away_location": "Omaha",
+      "home_rating_team": "Kent St.",
+      "away_rating_team": "Nebraska Omaha",
+      "home_adj_em": 0.3,
+      "away_adj_em": -9.72,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Don Haskins Center",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "YouTube",
+      "predicted_spread": 6.8,
+      "predicted_total": 144.2,
+      "home_projected_score": 75.5,
+      "away_projected_score": 68.7,
+      "home_win_prob": 73.1,
+      "away_win_prob": 26.9,
+      "confidence": 70.9,
+      "pick": "Kent State Golden Flashes",
+      "pick_abbr": "KENT",
+      "is_home_pick": true,
+      "projected_tempo": 67.8,
+      "factors": {
+        "efficiency_margin": 6.79,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": -9.5,
+        "over_under": 144.5,
+        "spread_holder": "KENT -9.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.7,
+      "model_vs_market": {
+        "spread_edge": -2.7,
+        "total_edge": -0.3
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 9.5,
+      "clv": null,
+      "actual_home_score": 56,
+      "actual_away_score": 63,
+      "actual_margin": -7,
+      "actual_total": 119,
+      "actual_winner": "Omaha Mavericks",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1923,
+      "n": 1925,
       "model_mae": 9.75,
-      "market_mae": 9.53,
+      "market_mae": 9.54,
       "intercept": -0.65,
-      "model_weight": 0.297,
+      "model_weight": 0.298,
       "market_weight": 0.767,
       "ats_by_edge": {
         "0-2": {
@@ -188042,14 +188185,14 @@
           "pct": 58.2
         },
         "2-4": {
-          "w": 273,
+          "w": 274,
           "l": 261,
-          "pct": 51.1
+          "pct": 51.2
         },
         "4-7": {
           "w": 169,
-          "l": 132,
-          "pct": 56.1
+          "l": 133,
+          "pct": 56.0
         },
         "7+": {
           "w": 54,
@@ -188059,17 +188202,17 @@
       }
     },
     "clv": {
-      "n": 1035,
+      "n": 1036,
       "avg": 0.18,
       "beat_close_pct": 31.4,
       "beat_or_matched_pct": 78.6
     },
     "clv_by_confidence": {
       "high": {
-        "n": 169,
+        "n": 170,
         "avg": 0.19,
-        "beat_close_pct": 35.5,
-        "beat_or_matched_pct": 81.1
+        "beat_close_pct": 35.3,
+        "beat_or_matched_pct": 81.2
       },
       "medium": {
         "n": 866,
@@ -188081,33 +188224,33 @@
         "n": 0
       }
     },
-    "total_graded": 1946,
-    "ats_graded": 1611,
+    "total_graded": 1948,
+    "ats_graded": 1613,
     "ats": {
-      "w": 881,
-      "l": 730,
+      "w": 882,
+      "l": 731,
       "p": 0,
       "pct": 54.7
     },
     "su": {
-      "correct": 1453,
-      "total": 1946,
-      "pct": 74.7
+      "correct": 1454,
+      "total": 1948,
+      "pct": 74.6
     },
     "ou": {
       "over": 940,
-      "under": 983,
+      "under": 985,
       "push": 0,
-      "model_correct": 987,
-      "model_gradeable": 1923,
+      "model_correct": 988,
+      "model_gradeable": 1925,
       "model_pct": 51.3
     },
     "by_confidence": {
       "high": {
-        "w": 127,
-        "l": 143,
+        "w": 128,
+        "l": 144,
         "p": 0,
-        "pct": 47.0
+        "pct": 47.1
       },
       "medium": {
         "w": 754,
@@ -188124,25 +188267,25 @@
     },
     "value_plays": {
       "w": 320,
-      "l": 291,
+      "l": 292,
       "p": 0,
-      "pct": 52.4
+      "pct": 52.3
     },
     "best_bets": {
       "w": 213,
-      "l": 197,
+      "l": 198,
       "p": 0,
-      "pct": 52.0
+      "pct": 51.8
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2631,
+        "n": 2633,
         "model_mae": 10.05,
         "market_mae": 9.37,
-        "intercept": -0.17,
-        "model_weight": 0.03,
+        "intercept": -0.18,
+        "model_weight": 0.031,
         "market_weight": 0.971,
         "ats_by_edge": {
           "0-2": {
@@ -188151,14 +188294,14 @@
             "pct": 55.6
           },
           "2-4": {
-            "w": 368,
+            "w": 369,
             "l": 341,
-            "pct": 51.9
+            "pct": 52.0
           },
           "4-7": {
             "w": 207,
-            "l": 166,
-            "pct": 55.5
+            "l": 167,
+            "pct": 55.3
           },
           "7+": {
             "w": 115,
@@ -188168,17 +188311,17 @@
         }
       },
       "clv": {
-        "n": 1035,
+        "n": 1036,
         "avg": 0.18,
         "beat_close_pct": 31.4,
         "beat_or_matched_pct": 78.6
       },
       "clv_by_confidence": {
         "high": {
-          "n": 169,
+          "n": 170,
           "avg": 0.19,
-          "beat_close_pct": 35.5,
-          "beat_or_matched_pct": 81.1
+          "beat_close_pct": 35.3,
+          "beat_or_matched_pct": 81.2
         },
         "medium": {
           "n": 866,
@@ -188190,31 +188333,31 @@
           "n": 0
         }
       },
-      "total_graded": 2664,
-      "ats_graded": 2217,
+      "total_graded": 2666,
+      "ats_graded": 2219,
       "ats": {
-        "w": 1189,
-        "l": 1028,
+        "w": 1190,
+        "l": 1029,
         "p": 0,
         "pct": 53.6
       },
       "su": {
-        "correct": 1921,
-        "total": 2664,
+        "correct": 1922,
+        "total": 2666,
         "pct": 72.1
       },
       "ou": {
         "over": 1290,
-        "under": 1341,
+        "under": 1343,
         "push": 0,
-        "model_correct": 1344,
-        "model_gradeable": 2631,
+        "model_correct": 1345,
+        "model_gradeable": 2633,
         "model_pct": 51.1
       },
       "by_confidence": {
         "high": {
-          "w": 227,
-          "l": 248,
+          "w": 228,
+          "l": 249,
           "p": 0,
           "pct": 47.8
         },
@@ -188233,17 +188376,17 @@
       },
       "value_plays": {
         "w": 465,
-        "l": 421,
+        "l": 422,
         "p": 0,
-        "pct": 52.5
+        "pct": 52.4
       },
       "best_bets": {
         "w": 250,
-        "l": 228,
+        "l": 229,
         "p": 0,
-        "pct": 52.3
+        "pct": 52.2
       }
     }
   },
-  "generated_at": "2026-12-20T20:32:03.352422-05:00"
+  "generated_at": "2026-12-20T21:29:51.464683-05:00"
 }
