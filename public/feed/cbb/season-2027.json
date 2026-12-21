@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-20T21:29:51.656627-05:00",
+ "generated_at": "2026-12-21T01:14:39.302005-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -162265,7 +162265,7 @@
    "game_id": "401913533",
    "game_id_source": "espn",
    "start_time": "2026-12-21T00:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Missouri Tigers",
     "abbr": "MIZ",
@@ -162324,7 +162324,19 @@
     "side": "home",
     "cover_line": -20.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 103,
+    "margin_home": -12,
+    "total": 194,
+    "winner": "Illinois Fighting Illini",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": 1.0
+   },
    "tags": [
     "best_bet",
     "value",
@@ -162342,7 +162354,7 @@
    "game_id": "401911236",
    "game_id_source": "espn",
    "start_time": "2026-12-21T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
@@ -162395,7 +162407,19 @@
     "side": "home",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 89,
+    "margin_home": -3,
+    "total": 175,
+    "winner": "Nevada Wolf Pack",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -162410,7 +162434,7 @@
    "game_id": "401930158",
    "game_id_source": "espn",
    "start_time": "2026-12-21T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UTEP Miners",
     "abbr": "UTEP",
@@ -162469,7 +162493,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 67,
+    "margin_home": 13,
+    "total": 147,
+    "winner": "UTEP Miners",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": []
   },
   {
@@ -162482,7 +162518,7 @@
    "game_id": "401929008",
    "game_id_source": "espn",
    "start_time": "2026-12-21T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
@@ -162541,7 +162577,19 @@
     "side": "away",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 72,
+    "margin_home": -2,
+    "total": 142,
+    "winner": "UC Irvine Anteaters",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": -3.0
+   },
    "tags": []
   }
  ]
