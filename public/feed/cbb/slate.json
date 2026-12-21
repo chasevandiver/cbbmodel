@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-21T06:41:22.858395-05:00",
+ "generated_at": "2026-12-21T15:11:38.967678-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-21",
@@ -28,14 +28,14 @@
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
-    "record": "1-12",
+    "record": "2-12",
     "rank": null
    },
    "away": {
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
-    "record": "3-9",
+    "record": "3-10",
     "rank": null
    },
    "venue": "McDermott Center",
@@ -96,14 +96,14 @@
     "name": "Miami Hurricanes",
     "abbr": "MIA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-    "record": "10-3",
-    "rank": 19
+    "record": "11-3",
+    "rank": 18
    },
    "away": {
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
-    "record": "5-9",
+    "record": "5-10",
     "rank": null
    },
    "venue": "Watsco Center",
@@ -386,7 +386,7 @@
    "venue": "Fredrick C. Hobdy Assembly Center",
    "neutral_site": false,
    "conference_game": false,
-   "broadcast": "",
+   "broadcast": "SWAC TV",
    "model": {
     "version": "4.1.0",
     "spread_home": 5.6,
@@ -1191,7 +1191,7 @@
     "abbr": "USU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
     "record": "11-1",
-    "rank": 18
+    "rank": 17
    },
    "venue": "Fifth Third Arena (TX)",
    "neutral_site": true,
@@ -1320,7 +1320,7 @@
     "abbr": "FLA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
     "record": "10-2",
-    "rank": 7
+    "rank": 8
    },
    "away": {
     "name": "Florida A&M Rattlers",
@@ -1396,7 +1396,7 @@
     "abbr": "TTU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
     "record": "9-2",
-    "rank": 17
+    "rank": 16
    },
    "venue": "Madison Square Garden",
    "neutral_site": true,
@@ -2338,50 +2338,56 @@
    "start_time": "2026-12-22T00:00Z",
    "status": "pending",
    "home": {
-    "name": "Omaha Mavericks",
-    "abbr": "OMA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
-    "record": "6-8",
-    "rank": null
-   },
-   "away": {
     "name": "Howard Bison",
     "abbr": "HOW",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
     "record": "7-7",
     "rank": null
    },
+   "away": {
+    "name": "Omaha Mavericks",
+    "abbr": "OMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+    "record": "6-8",
+    "rank": null
+   },
    "venue": "Don Haskins Center",
    "neutral_site": true,
    "conference_game": false,
-   "broadcast": "",
+   "broadcast": "YouTube",
    "model": {
     "version": "4.1.0",
-    "spread_home": 4.5,
+    "spread_home": -4.5,
     "total": 139.2,
-    "home_score": 67.3,
-    "away_score": 71.9,
-    "home_win_prob": 34.0,
-    "confidence": 50.0,
+    "home_score": 71.9,
+    "away_score": 67.3,
+    "home_win_prob": 66.0,
+    "confidence": 64.2,
     "tempo": 68.8,
     "confidence_tier": "medium",
     "pick": {
      "team": "Howard Bison",
      "abbr": "HOW",
-     "side": "away"
+     "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -3.5,
+    "total": 142.5,
+    "favorite": "Howard Bison",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 1.0,
+    "total": -3.3,
+    "value_rating": 1.0,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 3.5
    },
    "result": null,
    "tags": [
@@ -3224,7 +3230,7 @@
    "venue": "Don Haskins Center",
    "neutral_site": false,
    "conference_game": false,
-   "broadcast": "",
+   "broadcast": "YouTube",
    "model": {
     "version": "4.1.0",
     "spread_home": -3.6,
@@ -3232,7 +3238,7 @@
     "home_score": 72.9,
     "away_score": 69.3,
     "home_win_prob": 62.8,
-    "confidence": 50.0,
+    "confidence": 60.3,
     "tempo": 66.7,
     "confidence_tier": "medium",
     "pick": {
@@ -3241,17 +3247,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -3.5,
+    "total": 141.5,
+    "favorite": "UTEP Miners",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.1,
+    "total": 0.8,
+    "value_rating": 0.1,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 3.5
    },
    "result": null,
    "tags": []
