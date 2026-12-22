@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-22T16:08:34.284370-05:00",
+ "generated_at": "2026-12-22T17:52:23.660712-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-23",
@@ -50,7 +50,7 @@
     "home_score": 66.9,
     "away_score": 64.4,
     "home_win_prob": 58.9,
-    "confidence": 50.0,
+    "confidence": 60.1,
     "tempo": 67.4,
     "confidence_tier": "medium",
     "pick": {
@@ -59,17 +59,23 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -2.5,
+    "total": 131.5,
+    "favorite": "WAG -2.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": 0.0,
+    "total": -0.2,
+    "value_rating": 0.0,
     "is_best_bet": false
    },
    "bet": {
     "side": "none",
-    "cover_line": null
+    "cover_line": 2.5
    },
    "result": null,
    "tags": []
@@ -110,29 +116,39 @@
     "home_score": 71.3,
     "away_score": 74.4,
     "home_win_prob": 39.0,
-    "confidence": 50.0,
+    "confidence": 73.7,
     "tempo": 69.5,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Ohio Bobcats",
      "abbr": "OHIO",
      "side": "away"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": 6.5,
+    "total": 147.5,
+    "favorite": "OHIO -6.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": 3.4,
+    "total": -1.8,
+    "value_rating": 3.4,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": -6.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401920578",
@@ -181,7 +197,7 @@
    },
    "market": {
     "spread_home": -15.5,
-    "total": 150.5,
+    "total": 149.5,
     "favorite": "CONN -15.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -189,7 +205,7 @@
    "closing": null,
    "edge": {
     "spread": -3.0,
-    "total": 4.9,
+    "total": 5.9,
     "value_rating": 3.0,
     "is_best_bet": true
    },
@@ -251,7 +267,7 @@
    },
    "market": {
     "spread_home": 2.5,
-    "total": 164.5,
+    "total": 163.5,
     "favorite": "UNM -2.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -259,7 +275,7 @@
    "closing": null,
    "edge": {
     "spread": 2.3,
-    "total": -6.2,
+    "total": -5.2,
     "value_rating": 2.3,
     "is_best_bet": false
    },
@@ -444,7 +460,7 @@
     "home_score": 80.0,
     "away_score": 66.2,
     "home_win_prob": 89.5,
-    "confidence": 45.0,
+    "confidence": 69.8,
     "tempo": 67.0,
     "confidence_tier": "medium",
     "pick": {
@@ -453,20 +469,29 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -17.5,
+    "total": 143.5,
+    "favorite": "DAY -17.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": -3.7,
+    "total": 2.7,
+    "value_rating": 3.7,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 17.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value"
+   ]
   },
   {
    "id": "cbb:401920577",
@@ -575,29 +600,38 @@
     "home_score": 81.0,
     "away_score": 65.8,
     "home_win_prob": 91.7,
-    "confidence": 40.0,
+    "confidence": 74.0,
     "tempo": 66.3,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Arizona State Sun Devils",
      "abbr": "ASU",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -22.5,
+    "total": 146.5,
+    "favorite": "ASU -22.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -7.2,
+    "total": 0.3,
+    "value_rating": 7.2,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 22.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "value",
+    "high_confidence"
+   ]
   }
  ]
 }
