@@ -191860,11 +191860,86 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401932059",
+      "date": "2026-12-22T02:00Z",
+      "home_team": "UTEP Miners",
+      "away_team": "Kent State Golden Flashes",
+      "home_abbr": "UTEP",
+      "away_abbr": "KENT",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-3",
+      "away_record": "9-3",
+      "home_location": "UTEP",
+      "away_location": "Kent State",
+      "home_rating_team": "UTEP",
+      "away_rating_team": "Kent St.",
+      "home_adj_em": 0.98,
+      "away_adj_em": 0.32,
+      "home_rest_days": 1,
+      "away_rest_days": 1,
+      "venue": "Don Haskins Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "YouTube",
+      "predicted_spread": 3.6,
+      "predicted_total": 142.5,
+      "home_projected_score": 73.0,
+      "away_projected_score": 69.4,
+      "home_win_prob": 62.8,
+      "away_win_prob": 37.2,
+      "confidence": 60.3,
+      "pick": "UTEP Miners",
+      "pick_abbr": "UTEP",
+      "is_home_pick": true,
+      "projected_tempo": 66.8,
+      "factors": {
+        "efficiency_margin": 0.44,
+        "home_court": 3.16
+      },
+      "market": {
+        "spread": -3.5,
+        "over_under": 141.5,
+        "spread_holder": "UTEP Miners",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 0.1,
+      "model_vs_market": {
+        "spread_edge": 0.1,
+        "total_edge": 0.8
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -3.5,
+        "over_under": 141.5,
+        "spread_holder": "UTEP Miners",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-21T20:59:30.419146-05:00"
+      },
+      "graded": true,
+      "bet_side": "none",
+      "cover_line": 3.5,
+      "clv": null,
+      "actual_home_score": 61,
+      "actual_away_score": 65,
+      "actual_margin": -4,
+      "actual_total": 126,
+      "actual_winner": "Kent State Golden Flashes",
+      "model_correct_winner": false,
+      "ats_result": null,
+      "ou_result": "U",
+      "model_ou_call": "O",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1976,
+      "n": 1977,
       "model_mae": 9.72,
       "market_mae": 9.51,
       "intercept": -0.58,
@@ -191916,7 +191991,7 @@
         "n": 0
       }
     },
-    "total_graded": 1999,
+    "total_graded": 2000,
     "ats_graded": 1658,
     "ats": {
       "w": 907,
@@ -191926,16 +192001,16 @@
     },
     "su": {
       "correct": 1495,
-      "total": 1999,
+      "total": 2000,
       "pct": 74.8
     },
     "ou": {
       "over": 966,
-      "under": 1010,
+      "under": 1011,
       "push": 0,
       "model_correct": 1015,
-      "model_gradeable": 1976,
-      "model_pct": 51.4
+      "model_gradeable": 1977,
+      "model_pct": 51.3
     },
     "by_confidence": {
       "high": {
@@ -191973,7 +192048,7 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2684,
+        "n": 2685,
         "model_mae": 10.02,
         "market_mae": 9.36,
         "intercept": -0.14,
@@ -192025,7 +192100,7 @@
           "n": 0
         }
       },
-      "total_graded": 2717,
+      "total_graded": 2718,
       "ats_graded": 2264,
       "ats": {
         "w": 1215,
@@ -192035,15 +192110,15 @@
       },
       "su": {
         "correct": 1963,
-        "total": 2717,
+        "total": 2718,
         "pct": 72.2
       },
       "ou": {
         "over": 1316,
-        "under": 1368,
+        "under": 1369,
         "push": 0,
         "model_correct": 1372,
-        "model_gradeable": 2684,
+        "model_gradeable": 2685,
         "model_pct": 51.1
       },
       "by_confidence": {
@@ -192080,5 +192155,5 @@
       }
     }
   },
-  "generated_at": "2026-12-21T23:05:02.239946-05:00"
+  "generated_at": "2026-12-22T01:59:56.023310-05:00"
 }
