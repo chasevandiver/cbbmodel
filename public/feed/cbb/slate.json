@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-22T15:24:28.501818-05:00",
+ "generated_at": "2026-12-22T16:08:34.284370-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-22",
@@ -23,7 +23,7 @@
    "game_id": "401911387",
    "game_id_source": "espn",
    "start_time": "2026-12-22T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
@@ -76,7 +76,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 98,
+    "away_score": 78,
+    "margin_home": 20,
+    "total": 176,
+    "winner": "IU Indianapolis Jaguars",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -89,7 +101,7 @@
    "game_id": "401918460",
    "game_id_source": "espn",
    "start_time": "2026-12-22T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "William & Mary Tribe",
     "abbr": "W&M",
@@ -142,7 +154,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 80,
+    "margin_home": 8,
+    "total": 168,
+    "winner": "William & Mary Tribe",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -155,7 +179,7 @@
    "game_id": "401919013",
    "game_id_source": "espn",
    "start_time": "2026-12-22T17:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tulane Green Wave",
     "abbr": "TULN",
@@ -208,7 +232,19 @@
     "side": "home",
     "cover_line": -9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 93,
+    "margin_home": -5,
+    "total": 181,
+    "winner": "Western Kentucky Hilltoppers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -223,7 +259,7 @@
    "game_id": "401918965",
    "game_id_source": "espn",
    "start_time": "2026-12-22T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "NC State Wolfpack",
     "abbr": "NCSU",
@@ -276,7 +312,19 @@
     "side": "away",
     "cover_line": 29.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 42,
+    "margin_home": 46,
+    "total": 130,
+    "winner": "NC State Wolfpack",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -292,7 +340,7 @@
    "game_id": "401921759",
    "game_id_source": "espn",
    "start_time": "2026-12-22T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UCF Knights",
     "abbr": "UCF",
@@ -345,7 +393,19 @@
     "side": "none",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 48,
+    "margin_home": 35,
+    "total": 131,
+    "winner": "UCF Knights",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -358,7 +418,7 @@
    "game_id": "401921807",
    "game_id_source": "espn",
    "start_time": "2026-12-22T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kentucky Wildcats",
     "abbr": "UK",
@@ -411,7 +471,19 @@
     "side": "away",
     "cover_line": 28.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 66,
+    "margin_home": 25,
+    "total": 157,
+    "winner": "Kentucky Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -424,7 +496,7 @@
    "game_id": "401923314",
    "game_id_source": "espn",
    "start_time": "2026-12-22T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
@@ -477,7 +549,19 @@
     "side": "home",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 70,
+    "margin_home": -4,
+    "total": 136,
+    "winner": "Fairfield Stags",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -494,7 +578,7 @@
    "game_id": "401918082",
    "game_id_source": "espn",
    "start_time": "2026-12-22T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Clemson Tigers",
     "abbr": "CLEM",
@@ -547,7 +631,19 @@
     "side": "away",
     "cover_line": 14.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 61,
+    "margin_home": 11,
+    "total": 133,
+    "winner": "Clemson Tigers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -630,7 +726,7 @@
    "game_id": "401925778",
    "game_id_source": "espn",
    "start_time": "2026-12-22T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Davidson Wildcats",
     "abbr": "DAV",
@@ -683,7 +779,19 @@
     "side": "home",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 98,
+    "away_score": 79,
+    "margin_home": 19,
+    "total": 177,
+    "winner": "Davidson Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
