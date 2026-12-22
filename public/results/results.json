@@ -189345,21 +189345,89 @@
       "ou_result": "U",
       "model_ou_call": "U",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401917583",
+      "date": "2026-12-21T22:30Z",
+      "home_team": "Santa Clara Broncos",
+      "away_team": "Boise State Broncos",
+      "home_abbr": "SCU",
+      "away_abbr": "BOIS",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-5",
+      "away_record": "9-3",
+      "home_location": "Santa Clara",
+      "away_location": "Boise State",
+      "home_rating_team": "Santa Clara",
+      "away_rating_team": "Boise St.",
+      "home_adj_em": 9.14,
+      "away_adj_em": 11.91,
+      "home_rest_days": 7,
+      "away_rest_days": 5,
+      "venue": "Pavilion (CA)",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "YouTube",
+      "predicted_spread": -2.0,
+      "predicted_total": 160.8,
+      "home_projected_score": 79.4,
+      "away_projected_score": 81.4,
+      "home_win_prob": 42.7,
+      "away_win_prob": 57.3,
+      "confidence": 65.9,
+      "pick": "Boise State Broncos",
+      "pick_abbr": "BOIS",
+      "is_home_pick": false,
+      "projected_tempo": 73.2,
+      "factors": {
+        "efficiency_margin": -2.03,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": 3.5,
+        "over_under": 167.5,
+        "spread_holder": "BOIS -3.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.5,
+      "model_vs_market": {
+        "spread_edge": -1.5,
+        "total_edge": -6.7
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -3.5,
+      "clv": null,
+      "actual_home_score": 83,
+      "actual_away_score": 75,
+      "actual_margin": 8,
+      "actual_total": 158,
+      "actual_winner": "Santa Clara Broncos",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 1942,
+      "n": 1943,
       "model_mae": 9.73,
       "market_mae": 9.52,
-      "intercept": -0.6,
+      "intercept": -0.59,
       "model_weight": 0.294,
-      "market_weight": 0.766,
+      "market_weight": 0.765,
       "ats_by_edge": {
         "0-2": {
-          "w": 389,
+          "w": 390,
           "l": 278,
-          "pct": 58.3
+          "pct": 58.4
         },
         "2-4": {
           "w": 275,
@@ -189401,26 +189469,26 @@
         "n": 0
       }
     },
-    "total_graded": 1965,
-    "ats_graded": 1629,
+    "total_graded": 1966,
+    "ats_graded": 1630,
     "ats": {
-      "w": 893,
+      "w": 894,
       "l": 736,
       "p": 0,
       "pct": 54.8
     },
     "su": {
       "correct": 1470,
-      "total": 1965,
+      "total": 1966,
       "pct": 74.8
     },
     "ou": {
       "over": 949,
-      "under": 993,
+      "under": 994,
       "push": 0,
-      "model_correct": 995,
-      "model_gradeable": 1942,
-      "model_pct": 51.2
+      "model_correct": 996,
+      "model_gradeable": 1943,
+      "model_pct": 51.3
     },
     "by_confidence": {
       "high": {
@@ -189430,7 +189498,7 @@
         "pct": 47.3
       },
       "medium": {
-        "w": 761,
+        "w": 762,
         "l": 589,
         "p": 0,
         "pct": 56.4
@@ -189458,7 +189526,7 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2650,
+        "n": 2651,
         "model_mae": 10.03,
         "market_mae": 9.36,
         "intercept": -0.14,
@@ -189466,9 +189534,9 @@
         "market_weight": 0.967,
         "ats_by_edge": {
           "0-2": {
-            "w": 503,
+            "w": 504,
             "l": 400,
-            "pct": 55.7
+            "pct": 55.8
           },
           "2-4": {
             "w": 370,
@@ -189510,25 +189578,25 @@
           "n": 0
         }
       },
-      "total_graded": 2683,
-      "ats_graded": 2235,
+      "total_graded": 2684,
+      "ats_graded": 2236,
       "ats": {
-        "w": 1201,
+        "w": 1202,
         "l": 1034,
         "p": 0,
-        "pct": 53.7
+        "pct": 53.8
       },
       "su": {
         "correct": 1938,
-        "total": 2683,
+        "total": 2684,
         "pct": 72.2
       },
       "ou": {
         "over": 1299,
-        "under": 1351,
+        "under": 1352,
         "push": 0,
-        "model_correct": 1352,
-        "model_gradeable": 2650,
+        "model_correct": 1353,
+        "model_gradeable": 2651,
         "model_pct": 51.0
       },
       "by_confidence": {
@@ -189539,7 +189607,7 @@
           "pct": 47.9
         },
         "medium": {
-          "w": 928,
+          "w": 929,
           "l": 735,
           "p": 0,
           "pct": 55.8
@@ -189565,5 +189633,5 @@
       }
     }
   },
-  "generated_at": "2026-12-21T19:16:20.779928-05:00"
+  "generated_at": "2026-12-21T19:59:03.335276-05:00"
 }
