@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-22T17:52:23.660712-05:00",
+ "generated_at": "2026-12-22T18:31:11.335070-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-22",
@@ -1050,7 +1050,7 @@
    "game_id": "401909724",
    "game_id_source": "espn",
    "start_time": "2026-12-22T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Syracuse Orange",
     "abbr": "SYR",
@@ -1103,7 +1103,19 @@
     "side": "away",
     "cover_line": 29.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 44,
+    "margin_home": 48,
+    "total": 136,
+    "winner": "Syracuse Orange",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -1120,7 +1132,7 @@
    "game_id": "401909736",
    "game_id_source": "espn",
    "start_time": "2026-12-22T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Wake Forest Demon Deacons",
     "abbr": "WAKE",
@@ -1173,7 +1185,19 @@
     "side": "away",
     "cover_line": 18.5
    },
-   "result": null,
+   "result": {
+    "home_score": 94,
+    "away_score": 76,
+    "margin_home": 18,
+    "total": 170,
+    "winner": "Wake Forest Demon Deacons",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1186,7 +1210,7 @@
    "game_id": "401911317",
    "game_id_source": "espn",
    "start_time": "2026-12-22T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Brown Bears",
     "abbr": "BRWN",
@@ -1239,7 +1263,19 @@
     "side": "none",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 71,
+    "margin_home": 7,
+    "total": 149,
+    "winner": "Brown Bears",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1333,7 +1369,7 @@
    "game_id": "401917584",
    "game_id_source": "espn",
    "start_time": "2026-12-22T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "San Diego Toreros",
     "abbr": "USD",
@@ -1386,7 +1422,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 72,
+    "margin_home": 4,
+    "total": 148,
+    "winner": "San Diego Toreros",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1558,7 +1606,7 @@
    "game_id": "401926139",
    "game_id_source": "espn",
    "start_time": "2026-12-22T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UCLA Bruins",
     "abbr": "UCLA",
@@ -1611,7 +1659,19 @@
     "side": "away",
     "cover_line": 29.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 50,
+    "margin_home": 32,
+    "total": 132,
+    "winner": "UCLA Bruins",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1624,7 +1684,7 @@
    "game_id": "401929376",
    "game_id_source": "espn",
    "start_time": "2026-12-22T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
@@ -1677,7 +1737,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 56,
+    "margin_home": 29,
+    "total": 141,
+    "winner": "Ole Miss Rebels",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
