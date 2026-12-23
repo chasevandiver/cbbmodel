@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-22T19:13:37.910702-05:00",
+ "generated_at": "2026-12-22T20:51:05.520651-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -168434,7 +168434,7 @@
    "game_id": "401909704",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida State Seminoles",
     "abbr": "FSU",
@@ -168487,7 +168487,19 @@
     "side": "away",
     "cover_line": 22.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 73,
+    "margin_home": 3,
+    "total": 149,
+    "winner": "Florida State Seminoles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -168503,7 +168515,7 @@
    "game_id": "401909794",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kansas Jayhawks",
     "abbr": "KU",
@@ -168556,7 +168568,19 @@
     "side": "away",
     "cover_line": 32.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 61,
+    "margin_home": 30,
+    "total": 152,
+    "winner": "Kansas Jayhawks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -168569,7 +168593,7 @@
    "game_id": "401911062",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Rhode Island Rams",
     "abbr": "URI",
@@ -168622,7 +168646,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 67,
+    "away_score": 59,
+    "margin_home": 8,
+    "total": 126,
+    "winner": "Rhode Island Rams",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -168635,7 +168671,7 @@
    "game_id": "401911833",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Wofford Terriers",
     "abbr": "WOF",
@@ -168688,7 +168724,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 84,
+    "margin_home": -12,
+    "total": 156,
+    "winner": "Western Carolina Catamounts",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -168703,7 +168751,7 @@
    "game_id": "401912219",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
@@ -168756,7 +168804,19 @@
     "side": "home",
     "cover_line": 4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 57,
+    "margin_home": 16,
+    "total": 130,
+    "winner": "Pennsylvania Quakers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -168769,7 +168829,7 @@
    "game_id": "401917588",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
@@ -168822,7 +168882,19 @@
     "side": "home",
     "cover_line": -7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 67,
+    "margin_home": 4,
+    "total": 138,
+    "winner": "Loyola Marymount Lions",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
@@ -168837,7 +168909,7 @@
    "game_id": "401918063",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "California Golden Bears",
     "abbr": "CAL",
@@ -168890,7 +168962,19 @@
     "side": "away",
     "cover_line": 16.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 57,
+    "margin_home": 16,
+    "total": 130,
+    "winner": "California Golden Bears",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
@@ -168906,7 +168990,7 @@
    "game_id": "401919814",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
@@ -168959,7 +169043,19 @@
     "side": "away",
     "cover_line": 28.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 49,
+    "margin_home": 37,
+    "total": 135,
+    "winner": "San Diego State Aztecs",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -168976,7 +169072,7 @@
    "game_id": "401921164",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Charlotte 49ers",
     "abbr": "CLT",
@@ -169029,7 +169125,19 @@
     "side": "none",
     "cover_line": 14.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 70,
+    "margin_home": 19,
+    "total": 159,
+    "winner": "Charlotte 49ers",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -169042,7 +169150,7 @@
    "game_id": "401921813",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "LSU Tigers",
     "abbr": "LSU",
@@ -169095,7 +169203,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 66,
+    "margin_home": 17,
+    "total": 149,
+    "winner": "LSU Tigers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -169108,7 +169228,7 @@
    "game_id": "401925759",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Michigan State Spartans",
     "abbr": "MSU",
@@ -169161,7 +169281,19 @@
     "side": "away",
     "cover_line": 26.5
    },
-   "result": null,
+   "result": {
+    "home_score": 100,
+    "away_score": 57,
+    "margin_home": 43,
+    "total": 157,
+    "winner": "Michigan State Spartans",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -169174,7 +169306,7 @@
    "game_id": "401925903",
    "game_id_source": "espn",
    "start_time": "2026-12-22T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Drexel Dragons",
     "abbr": "DREX",
@@ -169227,7 +169359,19 @@
     "side": "home",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 73,
+    "margin_home": 4,
+    "total": 150,
+    "winner": "Drexel Dragons",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
