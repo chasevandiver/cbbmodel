@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-22T22:32:26.793566-05:00",
+ "generated_at": "2026-12-23T01:30:10.430218-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -171547,7 +171547,7 @@
    "game_id": "401920574",
    "game_id_source": "espn",
    "start_time": "2026-12-23T01:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Xavier Musketeers",
     "abbr": "XAV",
@@ -171600,7 +171600,19 @@
     "side": "away",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 65,
+    "margin_home": 6,
+    "total": 136,
+    "winner": "Xavier Musketeers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "high_confidence",
     "conference"
@@ -171697,7 +171709,7 @@
    "game_id": "401917585",
    "game_id_source": "espn",
    "start_time": "2026-12-23T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
@@ -171750,7 +171762,19 @@
     "side": "away",
     "cover_line": 18.5
    },
-   "result": null,
+   "result": {
+    "home_score": 87,
+    "away_score": 72,
+    "margin_home": 15,
+    "total": 159,
+    "winner": "Saint Mary's Gaels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -171763,7 +171787,7 @@
    "game_id": "401921745",
    "game_id_source": "espn",
    "start_time": "2026-12-23T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "BYU Cougars",
     "abbr": "BYU",
@@ -171816,7 +171840,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 78,
+    "away_score": 49,
+    "margin_home": 29,
+    "total": 127,
+    "winner": "BYU Cougars",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
@@ -171832,7 +171868,7 @@
    "game_id": "401921762",
    "game_id_source": "espn",
    "start_time": "2026-12-23T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Utah Utes",
     "abbr": "UTAH",
@@ -171885,7 +171921,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 58,
+    "margin_home": 10,
+    "total": 126,
+    "winner": "Utah Utes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -171898,7 +171946,7 @@
    "game_id": "401922520",
    "game_id_source": "espn",
    "start_time": "2026-12-23T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
@@ -171951,7 +171999,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 75,
+    "margin_home": 7,
+    "total": 157,
+    "winner": "Valparaiso Beacons",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -171969,7 +172029,7 @@
    "game_id": "401911529",
    "game_id_source": "espn",
    "start_time": "2026-12-23T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
@@ -172022,7 +172082,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 71,
+    "margin_home": 14,
+    "total": 156,
+    "winner": "Seattle U Redhawks",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value"
@@ -172038,7 +172110,7 @@
    "game_id": "401917586",
    "game_id_source": "espn",
    "start_time": "2026-12-23T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
@@ -172091,7 +172163,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 83,
+    "margin_home": -8,
+    "total": 158,
+    "winner": "Pacific Tigers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -172104,7 +172188,7 @@
    "game_id": "401920127",
    "game_id_source": "espn",
    "start_time": "2026-12-23T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UNLV Rebels",
     "abbr": "UNLV",
@@ -172157,7 +172241,19 @@
     "side": "away",
     "cover_line": 11.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 89,
+    "margin_home": 3,
+    "total": 181,
+    "winner": "UNLV Rebels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -172170,7 +172266,7 @@
    "game_id": "401920303",
    "game_id_source": "espn",
    "start_time": "2026-12-23T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
@@ -172223,7 +172319,19 @@
     "side": "none",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 74,
+    "margin_home": 16,
+    "total": 164,
+    "winner": "Cal State Northridge Matadors",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -172236,7 +172344,7 @@
    "game_id": "401920725",
    "game_id_source": "espn",
    "start_time": "2026-12-23T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
@@ -172289,7 +172397,19 @@
     "side": "none",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 59,
+    "away_score": 65,
+    "margin_home": -6,
+    "total": 124,
+    "winner": "Washington State Cougars",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
@@ -172304,7 +172424,7 @@
    "game_id": "401926775",
    "game_id_source": "espn",
    "start_time": "2026-12-23T03:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "USC Trojans",
     "abbr": "USC",
@@ -172357,7 +172477,19 @@
     "side": "away",
     "cover_line": 22.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 62,
+    "margin_home": 20,
+    "total": 144,
+    "winner": "USC Trojans",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
