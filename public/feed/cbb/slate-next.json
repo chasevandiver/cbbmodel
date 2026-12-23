@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-22T20:51:05.520651-05:00",
+ "generated_at": "2026-12-22T22:32:26.793566-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-23",
@@ -116,9 +116,9 @@
     "home_score": 71.3,
     "away_score": 74.4,
     "home_win_prob": 39.0,
-    "confidence": 73.7,
+    "confidence": 69.7,
     "tempo": 69.5,
-    "confidence_tier": "high",
+    "confidence_tier": "medium",
     "pick": {
      "team": "Ohio Bobcats",
      "abbr": "OHIO",
@@ -126,29 +126,25 @@
     }
    },
    "market": {
-    "spread_home": 6.5,
+    "spread_home": 5.5,
     "total": 147.5,
-    "favorite": "OHIO -6.5",
+    "favorite": "OHIO -5.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": 3.4,
+    "spread": 2.4,
     "total": -1.8,
-    "value_rating": 3.4,
-    "is_best_bet": true
+    "value_rating": 2.4,
+    "is_best_bet": false
    },
    "bet": {
     "side": "home",
-    "cover_line": -6.5
+    "cover_line": -5.5
    },
    "result": null,
-   "tags": [
-    "best_bet",
-    "value",
-    "high_confidence"
-   ]
+   "tags": []
   },
   {
    "id": "cbb:401920578",
@@ -186,7 +182,7 @@
     "home_score": 83.9,
     "away_score": 71.5,
     "home_win_prob": 87.1,
-    "confidence": 67.2,
+    "confidence": 63.2,
     "tempo": 68.2,
     "confidence_tier": "medium",
     "pick": {
@@ -196,27 +192,25 @@
     }
    },
    "market": {
-    "spread_home": -15.5,
+    "spread_home": -14.5,
     "total": 148.5,
-    "favorite": "CONN -15.5",
+    "favorite": "CONN -14.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -3.0,
+    "spread": -2.0,
     "total": 6.9,
-    "value_rating": 3.0,
-    "is_best_bet": true
+    "value_rating": 2.0,
+    "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 15.5
+    "cover_line": 14.5
    },
    "result": null,
    "tags": [
-    "best_bet",
-    "value",
     "conference"
    ]
   },
