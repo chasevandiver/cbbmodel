@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-23T17:43:59.849625-05:00",
+ "generated_at": "2026-12-23T18:29:00.576260-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -172827,7 +172827,7 @@
    "game_id": "401929173",
    "game_id_source": "espn",
    "start_time": "2026-12-23T20:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Boise State Broncos",
     "abbr": "BOIS",
@@ -172880,7 +172880,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 61,
+    "away_score": 73,
+    "margin_home": -12,
+    "total": 134,
+    "winner": "New Mexico Lobos",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "tournament"
    ]
