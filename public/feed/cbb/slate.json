@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-23T14:55:47.167517-05:00",
+ "generated_at": "2026-12-23T15:57:36.446458-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-23",
@@ -23,7 +23,7 @@
    "game_id": "401920874",
    "game_id_source": "espn",
    "start_time": "2026-12-23T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Wagner Seahawks",
     "abbr": "WAG",
@@ -76,7 +76,19 @@
     "side": "none",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 69,
+    "margin_home": 2,
+    "total": 140,
+    "winner": "Wagner Seahawks",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {

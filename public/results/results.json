@@ -197035,11 +197035,79 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401920874",
+      "date": "2026-12-23T18:00Z",
+      "home_team": "Wagner Seahawks",
+      "away_team": "NJIT Highlanders",
+      "home_abbr": "WAG",
+      "away_abbr": "NJIT",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "3-9",
+      "away_record": "3-11",
+      "home_location": "Wagner",
+      "away_location": "NJIT",
+      "home_rating_team": "Wagner",
+      "away_rating_team": "NJIT",
+      "home_adj_em": -17.23,
+      "away_adj_em": -16.94,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Spiro Sports Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "NEC Front Row",
+      "predicted_spread": 2.4,
+      "predicted_total": 131.2,
+      "home_projected_score": 66.8,
+      "away_projected_score": 64.4,
+      "home_win_prob": 58.8,
+      "away_win_prob": 41.2,
+      "confidence": 60.3,
+      "pick": "Wagner Seahawks",
+      "pick_abbr": "WAG",
+      "is_home_pick": true,
+      "projected_tempo": 67.4,
+      "factors": {
+        "efficiency_margin": -0.2,
+        "home_court": 2.63
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 131.5,
+        "spread_holder": "WAG -2.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 0.1,
+      "model_vs_market": {
+        "spread_edge": -0.1,
+        "total_edge": -0.3
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "none",
+      "cover_line": 2.5,
+      "clv": null,
+      "actual_home_score": 71,
+      "actual_away_score": 69,
+      "actual_margin": 2,
+      "actual_total": 140,
+      "actual_winner": "Wagner Seahawks",
+      "model_correct_winner": true,
+      "ats_result": null,
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 2052,
+      "n": 2053,
       "model_mae": 9.65,
       "market_mae": 9.45,
       "intercept": -0.54,
@@ -197091,7 +197159,7 @@
         "n": 0
       }
     },
-    "total_graded": 2075,
+    "total_graded": 2076,
     "ats_graded": 1719,
     "ats": {
       "w": 945,
@@ -197100,16 +197168,16 @@
       "pct": 55.0
     },
     "su": {
-      "correct": 1559,
-      "total": 2075,
+      "correct": 1560,
+      "total": 2076,
       "pct": 75.1
     },
     "ou": {
-      "over": 1001,
+      "over": 1002,
       "under": 1051,
       "push": 0,
       "model_correct": 1055,
-      "model_gradeable": 2052,
+      "model_gradeable": 2053,
       "model_pct": 51.4
     },
     "by_confidence": {
@@ -197148,9 +197216,9 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2760,
+        "n": 2761,
         "model_mae": 9.97,
-        "market_mae": 9.32,
+        "market_mae": 9.31,
         "intercept": -0.1,
         "model_weight": 0.035,
         "market_weight": 0.965,
@@ -197200,7 +197268,7 @@
           "n": 0
         }
       },
-      "total_graded": 2793,
+      "total_graded": 2794,
       "ats_graded": 2325,
       "ats": {
         "w": 1253,
@@ -197209,17 +197277,17 @@
         "pct": 53.9
       },
       "su": {
-        "correct": 2027,
-        "total": 2793,
+        "correct": 2028,
+        "total": 2794,
         "pct": 72.6
       },
       "ou": {
-        "over": 1351,
+        "over": 1352,
         "under": 1409,
         "push": 0,
         "model_correct": 1412,
-        "model_gradeable": 2760,
-        "model_pct": 51.2
+        "model_gradeable": 2761,
+        "model_pct": 51.1
       },
       "by_confidence": {
         "high": {
@@ -197255,5 +197323,5 @@
       }
     }
   },
-  "generated_at": "2026-12-23T14:55:25.005794-05:00"
+  "generated_at": "2026-12-23T15:57:36.295430-05:00"
 }
