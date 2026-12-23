@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-23T01:51:34.173969-05:00",
+ "generated_at": "2026-12-23T03:57:33.804769-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-22",
@@ -5916,7 +5916,7 @@
    "game_id": "401925666",
    "game_id_source": "espn",
    "start_time": "2026-12-23T04:59Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
@@ -5969,7 +5969,19 @@
     "side": "away",
     "cover_line": 22.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 67,
+    "margin_home": 12,
+    "total": 146,
+    "winner": "Hawai'i Rainbow Warriors",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
