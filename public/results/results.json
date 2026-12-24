@@ -197307,26 +197307,230 @@
       "ou_result": "U",
       "model_ou_call": "U",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401917589",
+      "date": "2026-12-23T23:00Z",
+      "home_team": "Oregon State Beavers",
+      "away_team": "Santa Clara Broncos",
+      "home_abbr": "ORST",
+      "away_abbr": "SCU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "13-1",
+      "away_record": "9-5",
+      "home_location": "Oregon State",
+      "away_location": "Santa Clara",
+      "home_rating_team": "Oregon St.",
+      "away_rating_team": "Santa Clara",
+      "home_adj_em": 10.82,
+      "away_adj_em": 9.66,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Pavilion (CA)",
+      "neutral_site": true,
+      "conference_game": false,
+      "broadcast": "USA Net",
+      "predicted_spread": 0.8,
+      "predicted_total": 164.5,
+      "home_projected_score": 82.6,
+      "away_projected_score": 81.8,
+      "home_win_prob": 53.0,
+      "away_win_prob": 47.0,
+      "confidence": 66.7,
+      "pick": "Oregon State Beavers",
+      "pick_abbr": "ORST",
+      "is_home_pick": true,
+      "projected_tempo": 71.9,
+      "factors": {
+        "efficiency_margin": 0.83,
+        "home_court": 0.0
+      },
+      "market": {
+        "spread": -2.5,
+        "over_under": 167.5,
+        "spread_holder": "ORST -2.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.7,
+      "model_vs_market": {
+        "spread_edge": -1.7,
+        "total_edge": -3.0
+      },
+      "is_best_bet": false,
+      "is_tournament_game": true,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 2.5,
+      "clv": null,
+      "actual_home_score": 85,
+      "actual_away_score": 100,
+      "actual_margin": -15,
+      "actual_total": 185,
+      "actual_winner": "Santa Clara Broncos",
+      "model_correct_winner": false,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
+    },
+    {
+      "game_id": "401920576",
+      "date": "2026-12-23T23:00Z",
+      "home_team": "Butler Bulldogs",
+      "away_team": "Marquette Golden Eagles",
+      "home_abbr": "BTLR",
+      "away_abbr": "MARQ",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-5",
+      "away_record": "9-4",
+      "home_location": "Butler",
+      "away_location": "Marquette",
+      "home_rating_team": "Butler",
+      "away_rating_team": "Marquette",
+      "home_adj_em": 10.55,
+      "away_adj_em": 24.91,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Hinkle Fieldhouse",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "FS1",
+      "predicted_spread": -6.4,
+      "predicted_total": 142.4,
+      "home_projected_score": 68.0,
+      "away_projected_score": 74.4,
+      "home_win_prob": 28.0,
+      "away_win_prob": 72.0,
+      "confidence": 68.3,
+      "pick": "Marquette Golden Eagles",
+      "pick_abbr": "MARQ",
+      "is_home_pick": false,
+      "projected_tempo": 68.2,
+      "factors": {
+        "efficiency_margin": -9.79,
+        "home_court": 3.37
+      },
+      "market": {
+        "spread": 8.5,
+        "over_under": 146.5,
+        "spread_holder": "MARQ -8.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.1,
+      "model_vs_market": {
+        "spread_edge": -2.1,
+        "total_edge": -4.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -8.5,
+      "clv": null,
+      "actual_home_score": 77,
+      "actual_away_score": 80,
+      "actual_margin": -3,
+      "actual_total": 157,
+      "actual_winner": "Marquette Golden Eagles",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
+    },
+    {
+      "game_id": "401911194",
+      "date": "2026-12-24T00:00Z",
+      "home_team": "Dayton Flyers",
+      "away_team": "SE Louisiana Lions",
+      "home_abbr": "DAY",
+      "away_abbr": "SELA",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-7",
+      "away_record": "6-8",
+      "home_location": "Dayton",
+      "away_location": "SE Louisiana",
+      "home_rating_team": "Dayton",
+      "away_rating_team": "Southeastern Louisiana",
+      "home_adj_em": 5.35,
+      "away_adj_em": -9.69,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "UD Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 13.8,
+      "predicted_total": 145.9,
+      "home_projected_score": 79.9,
+      "away_projected_score": 66.0,
+      "home_win_prob": 89.6,
+      "away_win_prob": 10.4,
+      "confidence": 69.7,
+      "pick": "Dayton Flyers",
+      "pick_abbr": "DAY",
+      "is_home_pick": true,
+      "projected_tempo": 67.0,
+      "factors": {
+        "efficiency_margin": 10.07,
+        "home_court": 3.75
+      },
+      "market": {
+        "spread": -17.5,
+        "over_under": 142.5,
+        "spread_holder": "DAY -17.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 3.7,
+      "model_vs_market": {
+        "spread_edge": -3.7,
+        "total_edge": 3.4
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 17.5,
+      "clv": null,
+      "actual_home_score": 71,
+      "actual_away_score": 54,
+      "actual_margin": 17,
+      "actual_total": 125,
+      "actual_winner": "Dayton Flyers",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "U",
+      "model_ou_call": "O",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 2056,
-      "model_mae": 9.66,
+      "n": 2059,
+      "model_mae": 9.65,
       "market_mae": 9.45,
-      "intercept": -0.55,
-      "model_weight": 0.313,
-      "market_weight": 0.752,
+      "intercept": -0.56,
+      "model_weight": 0.316,
+      "market_weight": 0.75,
       "ats_by_edge": {
         "0-2": {
-          "w": 412,
+          "w": 413,
           "l": 289,
           "pct": 58.8
         },
         "2-4": {
-          "w": 288,
+          "w": 290,
           "l": 283,
-          "pct": 50.4
+          "pct": 50.6
         },
         "4-7": {
           "w": 185,
@@ -197363,26 +197567,26 @@
         "n": 0
       }
     },
-    "total_graded": 2079,
-    "ats_graded": 1722,
+    "total_graded": 2082,
+    "ats_graded": 1725,
     "ats": {
-      "w": 945,
+      "w": 948,
       "l": 777,
       "p": 0,
-      "pct": 54.9
+      "pct": 55.0
     },
     "su": {
-      "correct": 1563,
-      "total": 2079,
+      "correct": 1565,
+      "total": 2082,
       "pct": 75.2
     },
     "ou": {
-      "over": 1004,
-      "under": 1052,
+      "over": 1006,
+      "under": 1053,
       "push": 0,
       "model_correct": 1057,
-      "model_gradeable": 2056,
-      "model_pct": 51.4
+      "model_gradeable": 2059,
+      "model_pct": 51.3
     },
     "by_confidence": {
       "high": {
@@ -197392,10 +197596,10 @@
         "pct": 48.4
       },
       "medium": {
-        "w": 794,
+        "w": 797,
         "l": 616,
         "p": 0,
-        "pct": 56.3
+        "pct": 56.4
       },
       "low": {
         "w": 0,
@@ -197405,37 +197609,37 @@
       }
     },
     "value_plays": {
-      "w": 347,
+      "w": 348,
       "l": 313,
       "p": 0,
       "pct": 52.6
     },
     "best_bets": {
-      "w": 230,
+      "w": 231,
       "l": 214,
       "p": 0,
-      "pct": 51.8
+      "pct": 51.9
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2764,
+        "n": 2767,
         "model_mae": 9.97,
         "market_mae": 9.31,
-        "intercept": -0.11,
-        "model_weight": 0.034,
+        "intercept": -0.12,
+        "model_weight": 0.035,
         "market_weight": 0.966,
         "ats_by_edge": {
           "0-2": {
-            "w": 526,
+            "w": 527,
             "l": 411,
-            "pct": 56.1
+            "pct": 56.2
           },
           "2-4": {
-            "w": 383,
+            "w": 385,
             "l": 363,
-            "pct": 51.3
+            "pct": 51.5
           },
           "4-7": {
             "w": 223,
@@ -197472,26 +197676,26 @@
           "n": 0
         }
       },
-      "total_graded": 2797,
-      "ats_graded": 2328,
+      "total_graded": 2800,
+      "ats_graded": 2331,
       "ats": {
-        "w": 1253,
+        "w": 1256,
         "l": 1075,
         "p": 0,
-        "pct": 53.8
+        "pct": 53.9
       },
       "su": {
-        "correct": 2031,
-        "total": 2797,
+        "correct": 2033,
+        "total": 2800,
         "pct": 72.6
       },
       "ou": {
-        "over": 1354,
-        "under": 1410,
+        "over": 1356,
+        "under": 1411,
         "push": 0,
         "model_correct": 1414,
-        "model_gradeable": 2764,
-        "model_pct": 51.2
+        "model_gradeable": 2767,
+        "model_pct": 51.1
       },
       "by_confidence": {
         "high": {
@@ -197501,10 +197705,10 @@
           "pct": 48.5
         },
         "medium": {
-          "w": 961,
+          "w": 964,
           "l": 762,
           "p": 0,
-          "pct": 55.8
+          "pct": 55.9
         },
         "low": {
           "w": 41,
@@ -197514,18 +197718,18 @@
         }
       },
       "value_plays": {
-        "w": 492,
+        "w": 493,
         "l": 443,
         "p": 0,
-        "pct": 52.6
+        "pct": 52.7
       },
       "best_bets": {
-        "w": 267,
+        "w": 268,
         "l": 245,
         "p": 0,
-        "pct": 52.1
+        "pct": 52.2
       }
     }
   },
-  "generated_at": "2026-12-23T18:29:00.382805-05:00"
+  "generated_at": "2026-12-23T21:01:41.295573-05:00"
 }
