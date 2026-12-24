@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-23T21:01:41.467237-05:00",
+ "generated_at": "2026-12-23T22:37:18.035982-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-23",
@@ -584,7 +584,7 @@
    "game_id": "401920577",
    "game_id_source": "espn",
    "start_time": "2026-12-24T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Seton Hall Pirates",
     "abbr": "HALL",
@@ -637,7 +637,19 @@
     "side": "home",
     "cover_line": -8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 75,
+    "margin_home": -7,
+    "total": 143,
+    "winner": "St. John's Red Storm",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -655,7 +667,7 @@
    "game_id": "401921738",
    "game_id_source": "espn",
    "start_time": "2026-12-24T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Arizona State Sun Devils",
     "abbr": "ASU",
@@ -708,7 +720,19 @@
     "side": "away",
     "cover_line": 21.5
    },
-   "result": null,
+   "result": {
+    "home_score": 72,
+    "away_score": 60,
+    "margin_home": 12,
+    "total": 132,
+    "winner": "Arizona State Sun Devils",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
