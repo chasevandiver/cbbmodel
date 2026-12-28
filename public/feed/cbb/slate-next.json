@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-27T18:33:12.068911-05:00",
+ "generated_at": "2026-12-27T20:46:44.872833-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-28",
@@ -252,9 +252,9 @@
     "home_score": 83.8,
     "away_score": 69.1,
     "home_win_prob": 90.9,
-    "confidence": 66.3,
+    "confidence": 70.3,
     "tempo": 67.3,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Mississippi State Bulldogs",
      "abbr": "MSST",
@@ -262,25 +262,29 @@
     }
    },
    "market": {
-    "spread_home": -17.5,
+    "spread_home": -18.5,
     "total": 153.5,
-    "favorite": "MSST -17.5",
+    "favorite": "MSST -18.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -2.8,
+    "spread": -3.8,
     "total": -0.6,
-    "value_rating": 2.8,
-    "is_best_bet": false
+    "value_rating": 3.8,
+    "is_best_bet": true
    },
    "bet": {
     "side": "away",
-    "cover_line": 17.5
+    "cover_line": 18.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401917946",
@@ -463,22 +467,22 @@
     }
    },
    "market": {
-    "spread_home": -26.5,
-    "total": 144.5,
-    "favorite": "OU -26.5",
+    "spread_home": -27.5,
+    "total": 143.5,
+    "favorite": "OU -27.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -6.1,
-    "total": -2.6,
-    "value_rating": 6.1,
+    "spread": -7.1,
+    "total": -1.6,
+    "value_rating": 7.1,
     "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 26.5
+    "cover_line": 27.5
    },
    "result": null,
    "tags": [
