@@ -7,22 +7,27 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-28T18:47:45.338078-05:00",
+ "generated_at": "2026-12-28T19:20:12.528831-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "files": {
   "slate": "slate.json",
-  "season": "season-2027.json"
+  "season": "season-2027.json",
+  "next": "slate-next.json"
  },
- "next": null,
+ "next": {
+  "date": "2026-12-29",
+  "total_games": 55,
+  "with_line": 36
+ },
  "seasons": [
   {
    "season": 2027,
    "label": "2026-27",
    "file": "season-2027.json",
    "records": 2100,
-   "final": 2084,
-   "pending": 11,
+   "final": 2085,
+   "pending": 10,
    "no_result": 5
   },
   {
@@ -38,10 +43,10 @@
  "slate": {
   "date": "2026-12-28",
   "total_games": 11,
-  "pending": 11
+  "pending": 10
  },
  "summary": {
-  "total_graded": 2084,
+  "total_graded": 2085,
   "ats_graded": 1727,
   "ats": {
    "w": 950,
@@ -50,16 +55,16 @@
    "pct": 55.0
   },
   "su": {
-   "correct": 1567,
-   "total": 2084,
+   "correct": 1568,
+   "total": 2085,
    "pct": 75.2
   },
   "ou": {
-   "over": 1007,
+   "over": 1008,
    "under": 1054,
    "push": 0,
    "model_correct": 1057,
-   "model_gradeable": 2061,
+   "model_gradeable": 2062,
    "model_pct": 51.3
   },
   "by_confidence": {
@@ -101,12 +106,12 @@
    "beat_or_matched_pct": 78.6
   },
   "calibration": {
-   "n": 2061,
+   "n": 2062,
    "model_mae": 9.65,
    "market_mae": 9.44,
    "intercept": -0.56,
-   "model_weight": 0.318,
-   "market_weight": 0.748,
+   "model_weight": 0.316,
+   "market_weight": 0.749,
    "ats_by_edge": {
     "0-2": {
      "w": 413,
@@ -132,7 +137,7 @@
   }
  },
  "all_time": {
-  "total_graded": 2802,
+  "total_graded": 2803,
   "ats_graded": 2333,
   "ats": {
    "w": 1258,
@@ -141,17 +146,17 @@
    "pct": 53.9
   },
   "su": {
-   "correct": 2035,
-   "total": 2802,
+   "correct": 2036,
+   "total": 2803,
    "pct": 72.6
   },
   "ou": {
-   "over": 1357,
+   "over": 1358,
    "under": 1412,
    "push": 0,
    "model_correct": 1414,
-   "model_gradeable": 2769,
-   "model_pct": 51.1
+   "model_gradeable": 2770,
+   "model_pct": 51.0
   },
   "by_confidence": {
    "high": {
@@ -192,7 +197,7 @@
    "beat_or_matched_pct": 78.6
   },
   "calibration": {
-   "n": 2769,
+   "n": 2770,
    "model_mae": 9.96,
    "market_mae": 9.31,
    "intercept": -0.12,

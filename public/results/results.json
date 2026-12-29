@@ -197647,16 +197647,84 @@
       "ou_result": "U",
       "model_ou_call": "O",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401911388",
+      "date": "2026-12-28T22:00Z",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
+      "home_abbr": "ODU",
+      "away_abbr": "CHSO",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "10-4",
+      "away_record": "7-8",
+      "home_location": "Old Dominion",
+      "away_location": "Charleston Southern",
+      "home_rating_team": "Old Dominion",
+      "away_rating_team": "Charleston Southern",
+      "home_adj_em": 2.12,
+      "away_adj_em": -12.14,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Chartway Arena",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "ESPN+",
+      "predicted_spread": 12.8,
+      "predicted_total": 143.3,
+      "home_projected_score": 78.1,
+      "away_projected_score": 65.3,
+      "home_win_prob": 87.8,
+      "away_win_prob": 12.2,
+      "confidence": 56.2,
+      "pick": "Old Dominion Monarchs",
+      "pick_abbr": "ODU",
+      "is_home_pick": true,
+      "projected_tempo": 66.9,
+      "factors": {
+        "efficiency_margin": 9.55,
+        "home_court": 3.26
+      },
+      "market": {
+        "spread": -12.5,
+        "over_under": 144.5,
+        "spread_holder": "ODU -12.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 0.3,
+      "model_vs_market": {
+        "spread_edge": 0.3,
+        "total_edge": -1.2
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "none",
+      "cover_line": 12.5,
+      "clv": null,
+      "actual_home_score": 84,
+      "actual_away_score": 83,
+      "actual_margin": 1,
+      "actual_total": 167,
+      "actual_winner": "Old Dominion Monarchs",
+      "model_correct_winner": true,
+      "ats_result": null,
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 2061,
+      "n": 2062,
       "model_mae": 9.65,
       "market_mae": 9.44,
       "intercept": -0.56,
-      "model_weight": 0.318,
-      "market_weight": 0.748,
+      "model_weight": 0.316,
+      "market_weight": 0.749,
       "ats_by_edge": {
         "0-2": {
           "w": 413,
@@ -197703,7 +197771,7 @@
         "n": 0
       }
     },
-    "total_graded": 2084,
+    "total_graded": 2085,
     "ats_graded": 1727,
     "ats": {
       "w": 950,
@@ -197712,16 +197780,16 @@
       "pct": 55.0
     },
     "su": {
-      "correct": 1567,
-      "total": 2084,
+      "correct": 1568,
+      "total": 2085,
       "pct": 75.2
     },
     "ou": {
-      "over": 1007,
+      "over": 1008,
       "under": 1054,
       "push": 0,
       "model_correct": 1057,
-      "model_gradeable": 2061,
+      "model_gradeable": 2062,
       "model_pct": 51.3
     },
     "by_confidence": {
@@ -197760,7 +197828,7 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2769,
+        "n": 2770,
         "model_mae": 9.96,
         "market_mae": 9.31,
         "intercept": -0.12,
@@ -197812,7 +197880,7 @@
           "n": 0
         }
       },
-      "total_graded": 2802,
+      "total_graded": 2803,
       "ats_graded": 2333,
       "ats": {
         "w": 1258,
@@ -197821,17 +197889,17 @@
         "pct": 53.9
       },
       "su": {
-        "correct": 2035,
-        "total": 2802,
+        "correct": 2036,
+        "total": 2803,
         "pct": 72.6
       },
       "ou": {
-        "over": 1357,
+        "over": 1358,
         "under": 1412,
         "push": 0,
         "model_correct": 1414,
-        "model_gradeable": 2769,
-        "model_pct": 51.1
+        "model_gradeable": 2770,
+        "model_pct": 51.0
       },
       "by_confidence": {
         "high": {
@@ -197867,5 +197935,5 @@
       }
     }
   },
-  "generated_at": "2026-12-28T18:47:22.765604-05:00"
+  "generated_at": "2026-12-28T19:20:12.125811-05:00"
 }
