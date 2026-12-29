@@ -63,8 +63,9 @@ def fetch_scores(date_str):
         comp = (event.get("competitions") or [{}])[0]
         if not (comp.get("status") or {}).get("type", {}).get("completed"):
             continue
-        sides = {}
+        sides, names = {}, {}
         for c in comp.get("competitors", []):
+            names[c.get("homeAway")] = (c.get("team") or {}).get("displayName", "")
             try:
                 sides[c.get("homeAway")] = int(c.get("score") or 0)
             except ValueError:
@@ -76,8 +77,25 @@ def fetch_scores(date_str):
             "away_score": sides["away"],
             "total": sides["home"] + sides["away"],
             "margin": sides["home"] - sides["away"],
+            "home_name": names.get("home", ""),
+            "away_name": names.get("away", ""),
         }
     return scores
+
+
+def align_sides(pick, result):
+    """
+    The final score from the pick's point of view. ESPN re-designates home and away on some
+    neutral-site games, sometimes after the game (27 times through 2026-12-28). A pick is
+    frozen at tip-off, so its projection and line are relative to the designation it was
+    published with; if ESPN has since swapped the teams, swap the score to match.
+    """
+    if (result.get("home_name") and result.get("home_name") == pick.get("away_team")
+            and result.get("away_name") == pick.get("home_team")):
+        return {**result, "home_score": result["away_score"], "away_score": result["home_score"],
+                "margin": -result["margin"],
+                "home_name": result["away_name"], "away_name": result["home_name"]}
+    return result
 
 
 def market_line(pick):
@@ -304,6 +322,7 @@ def grade_date(date_str, games):
         if not result:
             print(f"  [PENDING] {pick['away_team']} @ {pick['home_team']} — no final score")
             continue
+        result = align_sides(pick, result)
         g = grade_pick(pick, result)
         games.append(g)
         graded += 1

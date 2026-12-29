@@ -300,6 +300,7 @@ def fetch_schedule(date_str):
             "conference_game": bool(comp.get("conferenceCompetition", False)),
             "broadcast": (broadcasts[0].get("names") or [""])[0] if broadcasts else "",
             "status": (event.get("status") or {}).get("type", {}).get("name", ""),
+            "state": (event.get("status") or {}).get("type", {}).get("state", ""),   # pre | in | post
             "odds": _espn_odds(comp),
         })
     return games
@@ -633,20 +634,56 @@ def build_output(predictions, date_str, ratings):
     }
 
 
-def preserve_pick_time_lines(predictions, date_str):
+def has_started(game, now):
     """
-    When a day's picks are regenerated, keep the market line from the first run that had one
-    (the pick-time line) and any closing-line snapshots. Otherwise every rerun would reset the
-    baseline that closing-line value is measured against.
+    True once a game has tipped, or is over. ESPN's status state is "pre" until tip-off.
+    The scheduled start is only the fallback for a missing state: ESPN gives a game with no
+    announced time a placeholder start that can already be in the past on the morning run.
+    """
+    state = game.get("state")
+    if state in ("in", "post"):
+        return True
+    if state == "pre":
+        return False
+    try:
+        return datetime.fromisoformat(game["date"].replace("Z", "+00:00")) <= now
+    except (KeyError, ValueError, AttributeError):
+        return False
+
+
+def preserve_pick_time_lines(predictions, date_str, started=frozenset()):
+    """
+    Reconcile a rerun with the picks already published for the day. Edits `predictions` in
+    place and returns (kept, frozen, dropped).
+
+    A game that has tipped (its id is in `started`) keeps its published pick whole:
+    projection, line, edge, confidence and closing line. A rerun after tip prices it from
+    ratings that can already include its own result, while the line stays at pick time, so
+    the tracker would choose the bet side with hindsight. Through 2026-12-28 that happened
+    to 203 graded picks, 168 of which moved toward the final score. A game that has tipped
+    and was never published is left out: it has no pre-tip pick to grade.
+
+    A game that has not tipped is repriced, and keeps the market line from the first run
+    that had one (the pick-time line) and any closing-line snapshots. Otherwise every rerun
+    would reset the baseline that closing-line value is measured against.
     """
     path = os.path.join(OUTPUT_DIR, f"picks_{date_str}.json")
-    if not os.path.exists(path):
-        return 0
-    with open(path) as f:
-        previous = {p["game_id"]: p for p in json.load(f).get("picks", [])}
-    kept = 0
+    previous = {}
+    if os.path.exists(path):
+        with open(path) as f:
+            previous = {p["game_id"]: p for p in json.load(f).get("picks", [])}
+    kept = frozen = dropped = 0
+    reconciled = []
     for pick in predictions:
         old = previous.get(pick["game_id"])
+        if pick["game_id"] in started:
+            if old:
+                reconciled.append(old)
+                frozen += 1
+            else:
+                dropped += 1
+            continue
+        reconciled.append(pick)
         if not old:
             continue
         if old.get("home_team") != pick["home_team"]:
@@ -664,8 +701,9 @@ def preserve_pick_time_lines(predictions, date_str):
             kept += 1
         if old.get("closing_line"):
             pick["closing_line"] = old["closing_line"]
+    predictions[:] = reconciled
     predictions.sort(key=lambda p: p["confidence"], reverse=True)
-    return kept
+    return kept, frozen, dropped
 
 
 def early_path(date_str):
@@ -860,9 +898,14 @@ def price(args, today):
             print(f"  [SKIP] {s}")
 
     if args.output == "json" and not args.early:
-        kept = preserve_pick_time_lines(predictions, date_str)
+        now = datetime.now(EASTERN)
+        started = {g["game_id"] for g in games if has_started(g, now)}
+        kept, frozen, dropped = preserve_pick_time_lines(predictions, date_str, started)
         if kept:
             print(f"       kept pick-time lines from the earlier run for {kept} games")
+        if frozen or dropped:
+            print(f"       {frozen} games already tipped: published pick kept as is"
+                  f" ({dropped} tipped with no published pick, left out)")
     output = build_output(predictions, date_str, ratings)
     if args.output == "console":
         print_console(predictions)
