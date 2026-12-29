@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-28T21:50:12.599430-05:00",
+ "generated_at": "2026-12-28T23:03:42.086889-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -173791,7 +173791,7 @@
    "game_id": "401906814",
    "game_id_source": "espn",
    "start_time": "2026-12-29T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Oklahoma Sooners",
     "abbr": "OU",
@@ -173844,7 +173844,19 @@
     "side": "away",
     "cover_line": 27.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 60,
+    "margin_home": 9,
+    "total": 129,
+    "winner": "Oklahoma Sooners",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -173860,7 +173872,7 @@
    "game_id": "401921814",
    "game_id_source": "espn",
    "start_time": "2026-12-29T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "LSU Tigers",
     "abbr": "LSU",
@@ -173913,7 +173925,19 @@
     "side": "away",
     "cover_line": 20.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 63,
+    "margin_home": 23,
+    "total": 149,
+    "winner": "LSU Tigers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -173926,7 +173950,7 @@
    "game_id": "401922258",
    "game_id_source": "espn",
    "start_time": "2026-12-29T01:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Tarleton State Texans",
     "abbr": "TAR",
@@ -173979,7 +174003,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 70,
+    "margin_home": 7,
+    "total": 147,
+    "winner": "Tarleton State Texans",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "value",
     "high_confidence"
@@ -173995,7 +174031,7 @@
    "game_id": "401909749",
    "game_id_source": "espn",
    "start_time": "2026-12-29T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
@@ -174048,7 +174084,19 @@
     "side": "away",
     "cover_line": 36.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 61,
+    "margin_home": 30,
+    "total": 152,
+    "winner": "Arizona Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
