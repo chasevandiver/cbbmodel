@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-28T20:38:38.985287-05:00",
+ "generated_at": "2026-12-28T21:04:09.456547-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-28",
@@ -101,7 +101,7 @@
    "game_id": "401911400",
    "game_id_source": "espn",
    "start_time": "2026-12-29T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kentucky Wildcats",
     "abbr": "UK",
@@ -154,7 +154,19 @@
     "side": "away",
     "cover_line": 30.5
    },
-   "result": null,
+   "result": {
+    "home_score": 73,
+    "away_score": 60,
+    "margin_home": 13,
+    "total": 133,
+    "winner": "Kentucky Wildcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -167,7 +179,7 @@
    "game_id": "401921041",
    "game_id_source": "espn",
    "start_time": "2026-12-29T00:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
@@ -220,7 +232,19 @@
     "side": "away",
     "cover_line": 34.5
    },
-   "result": null,
+   "result": {
+    "home_score": 94,
+    "away_score": 49,
+    "margin_home": 45,
+    "total": 143,
+    "winner": "Ole Miss Rebels",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
