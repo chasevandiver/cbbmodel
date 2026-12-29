@@ -7,7 +7,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-29T00:41:38.505734-05:00",
+ "generated_at": "2026-12-29T02:38:15.195059-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "files": {
@@ -26,8 +26,8 @@
    "label": "2026-27",
    "file": "season-2027.json",
    "records": 2100,
-   "final": 2094,
-   "pending": 1,
+   "final": 2095,
+   "pending": 0,
    "no_result": 5
   },
   {
@@ -43,28 +43,28 @@
  "slate": {
   "date": "2026-12-28",
   "total_games": 11,
-  "pending": 1
+  "pending": 0
  },
  "summary": {
-  "total_graded": 2094,
-  "ats_graded": 1753,
+  "total_graded": 2095,
+  "ats_graded": 1754,
   "ats": {
    "w": 943,
-   "l": 810,
+   "l": 811,
    "p": 0,
    "pct": 53.8
   },
   "su": {
-   "correct": 1569,
-   "total": 2094,
+   "correct": 1570,
+   "total": 2095,
    "pct": 74.9
   },
   "ou": {
    "over": 1025,
-   "under": 1069,
+   "under": 1070,
    "push": 0,
-   "model_correct": 1047,
-   "model_gradeable": 2094,
+   "model_correct": 1048,
+   "model_gradeable": 2095,
    "model_pct": 50.0
   },
   "by_confidence": {
@@ -76,7 +76,7 @@
    },
    "medium": {
     "w": 785,
-    "l": 645,
+    "l": 646,
     "p": 0,
     "pct": 54.9
    },
@@ -106,7 +106,7 @@
    "beat_or_matched_pct": 78.5
   },
   "calibration": {
-   "n": 2094,
+   "n": 2095,
    "model_mae": 9.7,
    "market_mae": 9.43,
    "intercept": -0.43,
@@ -120,8 +120,8 @@
     },
     "2-4": {
      "w": 288,
-     "l": 292,
-     "pct": 49.7
+     "l": 293,
+     "pct": 49.6
     },
     "4-7": {
      "w": 179,
@@ -137,25 +137,25 @@
   }
  },
  "all_time": {
-  "total_graded": 2812,
-  "ats_graded": 2359,
+  "total_graded": 2813,
+  "ats_graded": 2360,
   "ats": {
    "w": 1251,
-   "l": 1108,
+   "l": 1109,
    "p": 0,
    "pct": 53.0
   },
   "su": {
-   "correct": 2037,
-   "total": 2812,
+   "correct": 2038,
+   "total": 2813,
    "pct": 72.4
   },
   "ou": {
    "over": 1375,
-   "under": 1427,
+   "under": 1428,
    "push": 0,
-   "model_correct": 1404,
-   "model_gradeable": 2802,
+   "model_correct": 1405,
+   "model_gradeable": 2803,
    "model_pct": 50.1
   },
   "by_confidence": {
@@ -167,7 +167,7 @@
    },
    "medium": {
     "w": 952,
-    "l": 791,
+    "l": 792,
     "p": 0,
     "pct": 54.6
    },
@@ -197,7 +197,7 @@
    "beat_or_matched_pct": 78.5
   },
   "calibration": {
-   "n": 2802,
+   "n": 2803,
    "model_mae": 10.0,
    "market_mae": 9.3,
    "intercept": -0.11,
@@ -211,7 +211,7 @@
     },
     "2-4": {
      "w": 383,
-     "l": 372,
+     "l": 373,
      "pct": 50.7
     },
     "4-7": {
