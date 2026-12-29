@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-28T19:20:12.528831-05:00",
+ "generated_at": "2026-12-28T20:38:38.985287-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-29",
@@ -129,7 +129,7 @@
    },
    "market": {
     "spread_home": -23.5,
-    "total": 158.5,
+    "total": 156.5,
     "favorite": "OKST -23.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -137,7 +137,7 @@
    "closing": null,
    "edge": {
     "spread": -3.0,
-    "total": 1.6,
+    "total": 3.6,
     "value_rating": 3.0,
     "is_best_bet": false
    },
@@ -524,29 +524,37 @@
     "home_score": 71.0,
     "away_score": 63.4,
     "home_win_prob": 75.5,
-    "confidence": 50.0,
+    "confidence": 71.6,
     "tempo": 67.7,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Brown Bears",
      "abbr": "BRWN",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -10.5,
+    "total": 135.5,
+    "favorite": "BRWN -10.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -2.9,
+    "total": -1.0,
+    "value_rating": 2.9,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 10.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401918093",
@@ -723,7 +731,7 @@
    },
    "market": {
     "spread_home": -24.5,
-    "total": 141.5,
+    "total": 140.5,
     "favorite": "SC -24.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -731,7 +739,7 @@
    "closing": null,
    "edge": {
     "spread": -2.9,
-    "total": -3.5,
+    "total": -2.5,
     "value_rating": 2.9,
     "is_best_bet": false
    },
@@ -1218,7 +1226,7 @@
    },
    "market": {
     "spread_home": 1.5,
-    "total": 128.5,
+    "total": 126.5,
     "favorite": "MRST -1.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -1226,7 +1234,7 @@
    "closing": null,
    "edge": {
     "spread": -1.1,
-    "total": 0.9,
+    "total": 2.9,
     "value_rating": 1.1,
     "is_best_bet": false
    },
@@ -1354,7 +1362,7 @@
    },
    "market": {
     "spread_home": 4.5,
-    "total": 140.5,
+    "total": 139.5,
     "favorite": "DRKE -4.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -1362,7 +1370,7 @@
    "closing": null,
    "edge": {
     "spread": 2.5,
-    "total": 1.9,
+    "total": 2.9,
     "value_rating": 2.5,
     "is_best_bet": false
    },
@@ -1480,7 +1488,7 @@
     "home_score": 78.8,
     "away_score": 80.9,
     "home_win_prob": 42.5,
-    "confidence": 69.7,
+    "confidence": 65.7,
     "tempo": 73.2,
     "confidence_tier": "medium",
     "pick": {
@@ -1490,22 +1498,22 @@
     }
    },
    "market": {
-    "spread_home": 4.5,
-    "total": 164.5,
-    "favorite": "SIE -4.5",
+    "spread_home": 3.5,
+    "total": 165.5,
+    "favorite": "SIE -3.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": 2.4,
-    "total": -4.9,
-    "value_rating": 2.4,
+    "spread": 1.4,
+    "total": -5.9,
+    "value_rating": 1.4,
     "is_best_bet": false
    },
    "bet": {
     "side": "home",
-    "cover_line": -4.5
+    "cover_line": -3.5
    },
    "result": null,
    "tags": [
@@ -1809,7 +1817,7 @@
    },
    "market": {
     "spread_home": -16.5,
-    "total": 145.5,
+    "total": 144.5,
     "favorite": "COLO -16.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -1817,7 +1825,7 @@
    "closing": null,
    "edge": {
     "spread": -2.0,
-    "total": 1.2,
+    "total": 2.2,
     "value_rating": 2.0,
     "is_best_bet": false
    },
@@ -1984,7 +1992,7 @@
     "home_score": 79.6,
     "away_score": 64.7,
     "home_win_prob": 91.3,
-    "confidence": 69.3,
+    "confidence": 65.3,
     "tempo": 69.2,
     "confidence_tier": "medium",
     "pick": {
@@ -1994,28 +2002,25 @@
     }
    },
    "market": {
-    "spread_home": -18.5,
-    "total": 149.5,
-    "favorite": "KSU -18.5",
+    "spread_home": -17.5,
+    "total": 148.5,
+    "favorite": "KSU -17.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -3.6,
-    "total": -5.2,
-    "value_rating": 3.6,
-    "is_best_bet": true
+    "spread": -2.6,
+    "total": -4.2,
+    "value_rating": 2.6,
+    "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 18.5
+    "cover_line": 17.5
    },
    "result": null,
-   "tags": [
-    "best_bet",
-    "value"
-   ]
+   "tags": []
   },
   {
    "id": "cbb:401916312",
@@ -2053,7 +2058,7 @@
     "home_score": 83.7,
     "away_score": 63.9,
     "home_win_prob": 96.4,
-    "confidence": 64.8,
+    "confidence": 56.8,
     "tempo": 67.0,
     "confidence_tier": "medium",
     "pick": {
@@ -2063,28 +2068,25 @@
     }
    },
    "market": {
-    "spread_home": -23.5,
+    "spread_home": -21.5,
     "total": 147.5,
-    "favorite": "MINN -23.5",
+    "favorite": "MINN -21.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -3.7,
+    "spread": -1.7,
     "total": 0.2,
-    "value_rating": 3.7,
-    "is_best_bet": true
+    "value_rating": 1.7,
+    "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 23.5
+    "cover_line": 21.5
    },
    "result": null,
-   "tags": [
-    "best_bet",
-    "value"
-   ]
+   "tags": []
   },
   {
    "id": "cbb:401918094",
@@ -2122,7 +2124,7 @@
     "home_score": 82.9,
     "away_score": 74.2,
     "home_win_prob": 78.6,
-    "confidence": 63.2,
+    "confidence": 67.2,
     "tempo": 68.0,
     "confidence_tier": "medium",
     "pick": {
@@ -2132,22 +2134,22 @@
     }
    },
    "market": {
-    "spread_home": -9.5,
+    "spread_home": -10.5,
     "total": 153.5,
-    "favorite": "MIA -9.5",
+    "favorite": "MIA -10.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -0.8,
+    "spread": -1.8,
     "total": 3.5,
-    "value_rating": 0.8,
+    "value_rating": 1.8,
     "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 9.5
+    "cover_line": 10.5
    },
    "result": null,
    "tags": [
@@ -2319,7 +2321,7 @@
     "home_score": 90.3,
     "away_score": 64.4,
     "home_win_prob": 99.1,
-    "confidence": 40.0,
+    "confidence": 54.0,
     "tempo": 72.2,
     "confidence_tier": "medium",
     "pick": {
@@ -2328,20 +2330,28 @@
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -36.5,
+    "total": 161.5,
+    "favorite": "TA&M -36.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
+    "spread": -10.5,
+    "total": -6.8,
+    "value_rating": 10.5,
     "is_best_bet": false
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "away",
+    "cover_line": 36.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "value"
+   ]
   },
   {
    "id": "cbb:401921190",
@@ -2379,7 +2389,7 @@
     "home_score": 85.5,
     "away_score": 67.0,
     "home_win_prob": 95.3,
-    "confidence": 70.2,
+    "confidence": 74.0,
     "tempo": 70.0,
     "confidence_tier": "high",
     "pick": {
@@ -2389,26 +2399,25 @@
     }
    },
    "market": {
-    "spread_home": -23.5,
+    "spread_home": -24.5,
     "total": 151.5,
-    "favorite": "MSU -23.5",
+    "favorite": "MSU -24.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -5.1,
+    "spread": -6.1,
     "total": 1.0,
-    "value_rating": 5.1,
-    "is_best_bet": true
+    "value_rating": 6.1,
+    "is_best_bet": false
    },
    "bet": {
     "side": "away",
-    "cover_line": 23.5
+    "cover_line": 24.5
    },
    "result": null,
    "tags": [
-    "best_bet",
     "value",
     "high_confidence"
    ]
@@ -2588,7 +2597,7 @@
    },
    "market": {
     "spread_home": -12.5,
-    "total": 151.5,
+    "total": 149.5,
     "favorite": "MUR -12.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -2596,7 +2605,7 @@
    "closing": null,
    "edge": {
     "spread": -1.0,
-    "total": -3.3,
+    "total": -1.3,
     "value_rating": 1.0,
     "is_best_bet": false
    },
@@ -2831,7 +2840,7 @@
     "home_score": 83.7,
     "away_score": 65.2,
     "home_win_prob": 95.3,
-    "confidence": 62.1,
+    "confidence": 66.1,
     "tempo": 67.9,
     "confidence_tier": "medium",
     "pick": {
@@ -2841,22 +2850,22 @@
     }
    },
    "market": {
-    "spread_home": -21.5,
-    "total": 152.5,
-    "favorite": "USU -21.5",
+    "spread_home": -22.5,
+    "total": 153.5,
+    "favorite": "USU -22.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -3.0,
-    "total": -3.6,
-    "value_rating": 3.0,
+    "spread": -4.0,
+    "total": -4.6,
+    "value_rating": 4.0,
     "is_best_bet": true
    },
    "bet": {
     "side": "away",
-    "cover_line": 21.5
+    "cover_line": 22.5
    },
    "result": null,
    "tags": [
@@ -3166,7 +3175,7 @@
     "home_score": 92.3,
     "away_score": 70.8,
     "home_win_prob": 97.5,
-    "confidence": 69.7,
+    "confidence": 65.7,
     "tempo": 70.3,
     "confidence_tier": "medium",
     "pick": {
@@ -3176,22 +3185,22 @@
     }
    },
    "market": {
-    "spread_home": -26.5,
-    "total": 169.5,
-    "favorite": "ALA -26.5",
+    "spread_home": -25.5,
+    "total": 168.5,
+    "favorite": "ALA -25.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -4.9,
-    "total": -6.4,
-    "value_rating": 4.9,
+    "spread": -3.9,
+    "total": -5.4,
+    "value_rating": 3.9,
     "is_best_bet": true
    },
    "bet": {
     "side": "away",
-    "cover_line": 26.5
+    "cover_line": 25.5
    },
    "result": null,
    "tags": [
@@ -3301,7 +3310,7 @@
     "home_score": 83.4,
     "away_score": 68.2,
     "home_win_prob": 91.6,
-    "confidence": 59.2,
+    "confidence": 63.2,
     "tempo": 68.0,
     "confidence_tier": "medium",
     "pick": {
@@ -3311,25 +3320,28 @@
     }
    },
    "market": {
-    "spread_home": -17.5,
+    "spread_home": -18.5,
     "total": 149.5,
-    "favorite": "NEV -17.5",
+    "favorite": "NEV -18.5",
     "bookmaker": "espn",
     "captured_at": null
    },
    "closing": null,
    "edge": {
-    "spread": -2.3,
+    "spread": -3.3,
     "total": 2.1,
-    "value_rating": 2.3,
-    "is_best_bet": false
+    "value_rating": 3.3,
+    "is_best_bet": true
    },
    "bet": {
     "side": "away",
-    "cover_line": 17.5
+    "cover_line": 18.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value"
+   ]
   },
   {
    "id": "cbb:401917591",
@@ -3512,7 +3524,7 @@
    },
    "market": {
     "spread_home": -6.5,
-    "total": 133.5,
+    "total": 132.5,
     "favorite": "SF -6.5",
     "bookmaker": "espn",
     "captured_at": null
@@ -3520,7 +3532,7 @@
    "closing": null,
    "edge": {
     "spread": -0.7,
-    "total": -1.6,
+    "total": -0.6,
     "value_rating": 0.7,
     "is_best_bet": false
    },
