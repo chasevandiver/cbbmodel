@@ -7,7 +7,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-30T16:42:47.100565-05:00",
+ "generated_at": "2026-12-30T18:26:32.566700-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "files": {
@@ -26,8 +26,8 @@
    "label": "2026-27",
    "file": "season-2027.json",
    "records": 2198,
-   "final": 2157,
-   "pending": 36,
+   "final": 2161,
+   "pending": 32,
    "no_result": 5
   },
   {
@@ -43,40 +43,40 @@
  "slate": {
   "date": "2026-12-30",
   "total_games": 43,
-  "pending": 36
+  "pending": 32
  },
  "summary": {
-  "total_graded": 2157,
-  "ats_graded": 1807,
+  "total_graded": 2161,
+  "ats_graded": 1810,
   "ats": {
-   "w": 967,
-   "l": 840,
+   "w": 968,
+   "l": 842,
    "p": 0,
    "pct": 53.5
   },
   "su": {
-   "correct": 1623,
-   "total": 2157,
+   "correct": 1626,
+   "total": 2161,
    "pct": 75.2
   },
   "ou": {
-   "over": 1058,
-   "under": 1099,
+   "over": 1061,
+   "under": 1100,
    "push": 0,
-   "model_correct": 1071,
-   "model_gradeable": 2157,
+   "model_correct": 1075,
+   "model_gradeable": 2161,
    "model_pct": 49.7
   },
   "by_confidence": {
    "high": {
     "w": 167,
-    "l": 173,
+    "l": 174,
     "p": 0,
-    "pct": 49.1
+    "pct": 49.0
    },
    "medium": {
-    "w": 800,
-    "l": 667,
+    "w": 801,
+    "l": 668,
     "p": 0,
     "pct": 54.5
    },
@@ -106,22 +106,22 @@
    "beat_or_matched_pct": 78.5
   },
   "calibration": {
-   "n": 2157,
-   "model_mae": 9.72,
-   "market_mae": 9.44,
-   "intercept": -0.42,
+   "n": 2161,
+   "model_mae": 9.71,
+   "market_mae": 9.43,
+   "intercept": -0.4,
    "model_weight": 0.118,
    "market_weight": 0.911,
    "ats_by_edge": {
     "0-2": {
-     "w": 422,
+     "w": 423,
      "l": 318,
-     "pct": 57.0
+     "pct": 57.1
     },
     "2-4": {
      "w": 297,
-     "l": 297,
-     "pct": 50.0
+     "l": 299,
+     "pct": 49.8
     },
     "4-7": {
      "w": 185,
@@ -137,37 +137,37 @@
   }
  },
  "all_time": {
-  "total_graded": 2875,
-  "ats_graded": 2413,
+  "total_graded": 2879,
+  "ats_graded": 2416,
   "ats": {
-   "w": 1275,
-   "l": 1138,
+   "w": 1276,
+   "l": 1140,
    "p": 0,
    "pct": 52.8
   },
   "su": {
-   "correct": 2091,
-   "total": 2875,
+   "correct": 2094,
+   "total": 2879,
    "pct": 72.7
   },
   "ou": {
-   "over": 1408,
-   "under": 1457,
+   "over": 1411,
+   "under": 1458,
    "push": 0,
-   "model_correct": 1428,
-   "model_gradeable": 2865,
-   "model_pct": 49.8
+   "model_correct": 1432,
+   "model_gradeable": 2869,
+   "model_pct": 49.9
   },
   "by_confidence": {
    "high": {
     "w": 267,
-    "l": 278,
+    "l": 279,
     "p": 0,
-    "pct": 49.0
+    "pct": 48.9
    },
    "medium": {
-    "w": 967,
-    "l": 813,
+    "w": 968,
+    "l": 814,
     "p": 0,
     "pct": 54.3
    },
@@ -197,22 +197,22 @@
    "beat_or_matched_pct": 78.5
   },
   "calibration": {
-   "n": 2865,
+   "n": 2869,
    "model_mae": 10.0,
    "market_mae": 9.31,
-   "intercept": -0.12,
+   "intercept": -0.11,
    "model_weight": 0.007,
    "market_weight": 0.992,
    "ats_by_edge": {
     "0-2": {
-     "w": 536,
+     "w": 537,
      "l": 440,
-     "pct": 54.9
+     "pct": 55.0
     },
     "2-4": {
      "w": 392,
-     "l": 377,
-     "pct": 51.0
+     "l": 379,
+     "pct": 50.8
     },
     "4-7": {
      "w": 223,
