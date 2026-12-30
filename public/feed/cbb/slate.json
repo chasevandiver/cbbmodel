@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-30T18:26:32.566700-05:00",
+ "generated_at": "2026-12-30T18:58:59.603357-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-30",
@@ -910,7 +910,7 @@
    "game_id": "401924926",
    "game_id_source": "espn",
    "start_time": "2026-12-30T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
@@ -963,7 +963,19 @@
     "side": "home",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 78,
+    "margin_home": -10,
+    "total": 146,
+    "winner": "American University Eagles",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
