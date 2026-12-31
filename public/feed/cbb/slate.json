@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T18:19:28.188771-05:00",
+ "generated_at": "2026-12-31T18:52:44.091909-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-31",
@@ -2008,7 +2008,7 @@
    "game_id": "401911547",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
@@ -2061,7 +2061,19 @@
     "side": "home",
     "cover_line": -4.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 88,
+    "margin_home": -24,
+    "total": 152,
+    "winner": "Southeast Missouri State Redhawks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2076,7 +2088,7 @@
    "game_id": "401905604",
    "game_id_source": "espn",
    "start_time": "2026-12-31T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
@@ -2129,7 +2141,19 @@
     "side": "none",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 62,
+    "away_score": 61,
+    "margin_home": 1,
+    "total": 123,
+    "winner": "Jacksonville State Gamecocks",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
