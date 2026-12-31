@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T16:37:47.118517-05:00",
+ "generated_at": "2026-12-31T18:19:28.188771-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-31",
@@ -900,7 +900,7 @@
    "game_id": "401911958",
    "game_id_source": "espn",
    "start_time": "2026-12-31T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
@@ -953,7 +953,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 86,
+    "margin_home": -18,
+    "total": 154,
+    "winner": "Louisiana Tech Bulldogs",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -968,7 +980,7 @@
    "game_id": "401911959",
    "game_id_source": "espn",
    "start_time": "2026-12-31T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
@@ -1021,7 +1033,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 74,
+    "margin_home": 3,
+    "total": 151,
+    "winner": "Georgia Southern Eagles",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1036,7 +1060,7 @@
    "game_id": "401917911",
    "game_id_source": "espn",
    "start_time": "2026-12-31T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
@@ -1089,7 +1113,19 @@
     "side": "none",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 83,
+    "away_score": 74,
+    "margin_home": 9,
+    "total": 157,
+    "winner": "Lipscomb Bisons",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1102,7 +1138,7 @@
    "game_id": "401920885",
    "game_id_source": "espn",
    "start_time": "2026-12-31T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
@@ -1155,7 +1191,19 @@
     "side": "away",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 65,
+    "away_score": 76,
+    "margin_home": -11,
+    "total": 141,
+    "winner": "Jacksonville Dolphins",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -1168,7 +1216,7 @@
    "game_id": "401905606",
    "game_id_source": "espn",
    "start_time": "2026-12-31T20:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
@@ -1221,7 +1269,19 @@
     "side": "away",
     "cover_line": 15.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 76,
+    "margin_home": -6,
+    "total": 146,
+    "winner": "Missouri State Bears",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1236,7 +1296,7 @@
    "game_id": "401905211",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Charleston Cougars",
     "abbr": "COFC",
@@ -1289,7 +1349,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 102,
+    "away_score": 79,
+    "margin_home": 23,
+    "total": 181,
+    "winner": "Charleston Cougars",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1304,7 +1376,7 @@
    "game_id": "401905603",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
@@ -1357,7 +1429,19 @@
     "side": "none",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 71,
+    "away_score": 82,
+    "margin_home": -11,
+    "total": 153,
+    "winner": "Florida International Panthers",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1372,7 +1456,7 @@
    "game_id": "401911962",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
@@ -1425,7 +1509,19 @@
     "side": "none",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 73,
+    "margin_home": -3,
+    "total": 143,
+    "winner": "South Alabama Jaguars",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1440,7 +1536,7 @@
    "game_id": "401913429",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Montana State Bobcats",
     "abbr": "MTST",
@@ -1493,7 +1589,19 @@
     "side": "away",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 79,
+    "away_score": 74,
+    "margin_home": 5,
+    "total": 153,
+    "winner": "Montana State Bobcats",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1508,7 +1616,7 @@
    "game_id": "401913430",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Weber State Wildcats",
     "abbr": "WEB",
@@ -1561,7 +1669,19 @@
     "side": "home",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 67,
+    "away_score": 81,
+    "margin_home": -14,
+    "total": 148,
+    "winner": "Northern Arizona Lumberjacks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "high_confidence",
     "conference"
@@ -1577,7 +1697,7 @@
    "game_id": "401917390",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
@@ -1630,7 +1750,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 64,
+    "margin_home": 13,
+    "total": 141,
+    "winner": "Utah Valley Wolverines",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -1645,7 +1777,7 @@
    "game_id": "401917391",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
@@ -1698,7 +1830,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 66,
+    "away_score": 81,
+    "margin_home": -15,
+    "total": 147,
+    "winner": "Cal State Northridge Matadors",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -1716,7 +1860,7 @@
    "game_id": "401917975",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
@@ -1769,7 +1913,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 76,
+    "margin_home": -7,
+    "total": 145,
+    "winner": "North Florida Ospreys",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
