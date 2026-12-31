@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T06:41:30.942253-05:00",
+ "generated_at": "2026-12-31T13:38:31.538961-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-31",
@@ -2459,74 +2459,6 @@
    ]
   },
   {
-   "id": "cbb:401913427",
-   "sport": "cbb",
-   "league": "NCAAM",
-   "season": 2027,
-   "season_label": "2026-27",
-   "slate_date": "2026-12-31",
-   "game_id": "401913427",
-   "game_id_source": "espn",
-   "start_time": "2027-01-01T01:00Z",
-   "status": "pending",
-   "home": {
-    "name": "Idaho Vandals",
-    "abbr": "IDHO",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "record": "6-8",
-    "rank": null
-   },
-   "away": {
-    "name": "Utah Tech Trailblazers",
-    "abbr": "UTU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
-    "record": "7-7",
-    "rank": null
-   },
-   "venue": "ICCU Arena",
-   "neutral_site": false,
-   "conference_game": true,
-   "broadcast": "ESPN+",
-   "model": {
-    "version": "4.1.0",
-    "spread_home": -6.5,
-    "total": 150.6,
-    "home_score": 78.5,
-    "away_score": 72.1,
-    "home_win_prob": 72.2,
-    "confidence": 60.1,
-    "tempo": 68.2,
-    "confidence_tier": "medium",
-    "pick": {
-     "team": "Idaho Vandals",
-     "abbr": "IDHO",
-     "side": "home"
-    }
-   },
-   "market": {
-    "spread_home": -6.5,
-    "total": 155.5,
-    "favorite": "IDHO -6.5",
-    "bookmaker": "espn",
-    "captured_at": null
-   },
-   "closing": null,
-   "edge": {
-    "spread": 0.0,
-    "total": -4.9,
-    "value_rating": 0.0,
-    "is_best_bet": false
-   },
-   "bet": {
-    "side": "none",
-    "cover_line": 6.5
-   },
-   "result": null,
-   "tags": [
-    "conference"
-   ]
-  },
-  {
    "id": "cbb:401924727",
    "sport": "cbb",
    "league": "NCAAM",
@@ -2725,6 +2657,74 @@
    "bet": {
     "side": "none",
     "cover_line": -8.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401913427",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2026-12-31",
+   "game_id": "401913427",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T02:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Idaho Vandals",
+    "abbr": "IDHO",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+    "record": "6-8",
+    "rank": null
+   },
+   "away": {
+    "name": "Utah Tech Trailblazers",
+    "abbr": "UTU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+    "record": "7-7",
+    "rank": null
+   },
+   "venue": "ICCU Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -6.5,
+    "total": 150.6,
+    "home_score": 78.5,
+    "away_score": 72.1,
+    "home_win_prob": 72.2,
+    "confidence": 60.1,
+    "tempo": 68.2,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Idaho Vandals",
+     "abbr": "IDHO",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -6.5,
+    "total": 155.5,
+    "favorite": "IDHO -6.5",
+    "bookmaker": "espn",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.0,
+    "total": -4.9,
+    "value_rating": 0.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": 6.5
    },
    "result": null,
    "tags": [
