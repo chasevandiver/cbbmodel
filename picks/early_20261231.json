@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:55:10.756221-05:00",
+  "generated_at": "2026-12-30T21:00:40.322923-05:00",
   "date": "20261231",
   "total_games": 41,
   "model_version": "4.1.0",
@@ -156,14 +156,14 @@
       },
       "market": {
         "spread": -3.5,
-        "over_under": 161.5,
+        "over_under": 160.5,
         "spread_holder": "JMU -3.5",
         "bookmaker": "espn"
       },
       "value_rating": 2.9,
       "model_vs_market": {
         "spread_edge": 2.9,
-        "total_edge": -5.4
+        "total_edge": -4.4
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -372,14 +372,14 @@
       },
       "market": {
         "spread": 4.5,
-        "over_under": 140.5,
+        "over_under": 141.5,
         "spread_holder": "SEMO -4.5",
         "bookmaker": "espn"
       },
       "value_rating": 2.2,
       "model_vs_market": {
         "spread_edge": -2.2,
-        "total_edge": 6.5
+        "total_edge": 5.5
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -426,14 +426,14 @@
       },
       "market": {
         "spread": -1.5,
-        "over_under": 149.5,
+        "over_under": 148.5,
         "spread_holder": "CREI -1.5",
         "bookmaker": "espn"
       },
       "value_rating": 2.0,
       "model_vs_market": {
         "spread_edge": 2.0,
-        "total_edge": -3.8
+        "total_edge": -2.8
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -596,6 +596,60 @@
       "model_vs_market": {
         "spread_edge": -1.6,
         "total_edge": 2.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false
+    },
+    {
+      "game_id": "401911963",
+      "date": "2026-12-31T19:00Z",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "UL Monroe Warhawks",
+      "home_abbr": "ODU",
+      "away_abbr": "ULM",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "11-4",
+      "away_record": "3-12",
+      "home_location": "Old Dominion",
+      "away_location": "UL Monroe",
+      "home_rating_team": "Old Dominion",
+      "away_rating_team": "Louisiana Monroe",
+      "home_adj_em": 1.01,
+      "away_adj_em": -13.25,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Chartway Arena",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": 12.6,
+      "predicted_total": 142.1,
+      "home_projected_score": 77.4,
+      "away_projected_score": 64.8,
+      "home_win_prob": 87.4,
+      "away_win_prob": 12.6,
+      "confidence": 66.5,
+      "pick": "Old Dominion Monarchs",
+      "pick_abbr": "ODU",
+      "is_home_pick": true,
+      "projected_tempo": 65.6,
+      "factors": {
+        "efficiency_margin": 9.36,
+        "home_court": 3.26
+      },
+      "market": {
+        "spread": -15.5,
+        "over_under": 140.5,
+        "spread_holder": "ODU -15.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.9,
+      "model_vs_market": {
+        "spread_edge": -2.9,
+        "total_edge": 1.6
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -804,14 +858,14 @@
       },
       "market": {
         "spread": -8.5,
-        "over_under": 151.5,
+        "over_under": 152.5,
         "spread_holder": "UNCW -8.5",
         "bookmaker": "espn"
       },
       "value_rating": 1.2,
       "model_vs_market": {
         "spread_edge": 1.2,
-        "total_edge": 6.7
+        "total_edge": 5.7
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1182,14 +1236,14 @@
       },
       "market": {
         "spread": -9.5,
-        "over_under": 146.5,
+        "over_under": 145.5,
         "spread_holder": "WICH -9.5",
         "bookmaker": "espn"
       },
       "value_rating": 2.0,
       "model_vs_market": {
         "spread_edge": 2.0,
-        "total_edge": -3.2
+        "total_edge": -2.2
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1244,60 +1298,6 @@
       "model_vs_market": {
         "spread_edge": -0.7,
         "total_edge": -10.1
-      },
-      "is_best_bet": false,
-      "is_tournament_game": false
-    },
-    {
-      "game_id": "401911963",
-      "date": "2026-12-31T19:00Z",
-      "home_team": "Old Dominion Monarchs",
-      "away_team": "UL Monroe Warhawks",
-      "home_abbr": "ODU",
-      "away_abbr": "ULM",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_record": "11-4",
-      "away_record": "3-12",
-      "home_location": "Old Dominion",
-      "away_location": "UL Monroe",
-      "home_rating_team": "Old Dominion",
-      "away_rating_team": "Louisiana Monroe",
-      "home_adj_em": 1.01,
-      "away_adj_em": -13.25,
-      "home_rest_days": null,
-      "away_rest_days": null,
-      "venue": "Chartway Arena",
-      "neutral_site": false,
-      "conference_game": true,
-      "broadcast": "ESPN+",
-      "predicted_spread": 12.6,
-      "predicted_total": 142.1,
-      "home_projected_score": 77.4,
-      "away_projected_score": 64.8,
-      "home_win_prob": 87.4,
-      "away_win_prob": 12.6,
-      "confidence": 62.5,
-      "pick": "Old Dominion Monarchs",
-      "pick_abbr": "ODU",
-      "is_home_pick": true,
-      "projected_tempo": 65.6,
-      "factors": {
-        "efficiency_margin": 9.36,
-        "home_court": 3.26
-      },
-      "market": {
-        "spread": -14.5,
-        "over_under": 141.5,
-        "spread_holder": "ODU -14.5",
-        "bookmaker": "espn"
-      },
-      "value_rating": 1.9,
-      "model_vs_market": {
-        "spread_edge": -1.9,
-        "total_edge": 0.6
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -1776,14 +1776,14 @@
       },
       "market": {
         "spread": -15.5,
-        "over_under": 144.5,
+        "over_under": 143.5,
         "spread_holder": "SHSU -15.5",
         "bookmaker": "espn"
       },
       "value_rating": 1.1,
       "model_vs_market": {
         "spread_edge": -1.1,
-        "total_edge": -3.5
+        "total_edge": -2.5
       },
       "is_best_bet": false,
       "is_tournament_game": false
@@ -2226,7 +2226,7 @@
     "high_confidence": 3,
     "medium_confidence": 38,
     "low_confidence": 0,
-    "avg_confidence": 62.4,
+    "avg_confidence": 62.5,
     "value_plays": 2,
     "best_bets": 1,
     "with_market_line": 34,
