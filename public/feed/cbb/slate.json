@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-30T22:49:16.007596-05:00",
+ "generated_at": "2026-12-31T02:16:07.446867-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-30",
@@ -3244,7 +3244,7 @@
    "game_id": "401911563",
    "game_id_source": "espn",
    "start_time": "2026-12-31T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
@@ -3297,7 +3297,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 74,
+    "away_score": 62,
+    "margin_home": 12,
+    "total": 136,
+    "winner": "SIU Edwardsville Cougars",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -3312,7 +3324,7 @@
    "game_id": "401911577",
    "game_id_source": "espn",
    "start_time": "2026-12-31T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
@@ -3365,7 +3377,19 @@
     "side": "away",
     "cover_line": 10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 67,
+    "margin_home": 17,
+    "total": 151,
+    "winner": "UT Martin Skyhawks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -3383,7 +3407,7 @@
    "game_id": "401927749",
    "game_id_source": "espn",
    "start_time": "2026-12-31T02:30Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Memphis Tigers",
     "abbr": "MEM",
@@ -3436,7 +3460,19 @@
     "side": "away",
     "cover_line": 18.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 73,
+    "margin_home": 16,
+    "total": 162,
+    "winner": "Memphis Tigers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]

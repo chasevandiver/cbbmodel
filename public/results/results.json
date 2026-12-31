@@ -204869,26 +204869,230 @@
       "ou_result": "O",
       "model_ou_call": "U",
       "ou_model_correct": false
+    },
+    {
+      "game_id": "401911563",
+      "date": "2026-12-31T02:00Z",
+      "home_team": "SIU Edwardsville Cougars",
+      "away_team": "Lindenwood Lions",
+      "home_abbr": "SIUE",
+      "away_abbr": "LIN",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-8",
+      "away_record": "6-9",
+      "home_location": "SIU Edwardsville",
+      "away_location": "Lindenwood",
+      "home_rating_team": "SIU Edwardsville",
+      "away_rating_team": "Lindenwood",
+      "home_adj_em": -9.25,
+      "away_adj_em": -10.51,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "First Community Arena",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPNU",
+      "predicted_spread": 4.2,
+      "predicted_total": 132.9,
+      "home_projected_score": 68.6,
+      "away_projected_score": 64.3,
+      "home_win_prob": 65.0,
+      "away_win_prob": 35.0,
+      "confidence": 69.1,
+      "pick": "SIU Edwardsville Cougars",
+      "pick_abbr": "SIUE",
+      "is_home_pick": true,
+      "projected_tempo": 69.1,
+      "factors": {
+        "efficiency_margin": 0.87,
+        "home_court": 3.36
+      },
+      "market": {
+        "spread": -6.5,
+        "over_under": 137.5,
+        "spread_holder": "SIUE -6.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.3,
+      "model_vs_market": {
+        "spread_edge": -2.3,
+        "total_edge": -4.6
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 6.5,
+      "clv": null,
+      "actual_home_score": 74,
+      "actual_away_score": 62,
+      "actual_margin": 12,
+      "actual_total": 136,
+      "actual_winner": "SIU Edwardsville Cougars",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401911577",
+      "date": "2026-12-31T02:00Z",
+      "home_team": "UT Martin Skyhawks",
+      "away_team": "Morehead State Eagles",
+      "home_abbr": "UTM",
+      "away_abbr": "MORE",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "9-7",
+      "away_record": "7-8",
+      "home_location": "UT Martin",
+      "away_location": "Morehead State",
+      "home_rating_team": "Tennessee Martin",
+      "away_rating_team": "Morehead St.",
+      "home_adj_em": -3.66,
+      "away_adj_em": -10.04,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "Kathleen and Tom Elam Center",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": 7.4,
+      "predicted_total": 144.9,
+      "home_projected_score": 76.2,
+      "away_projected_score": 68.8,
+      "home_win_prob": 74.9,
+      "away_win_prob": 25.1,
+      "confidence": 72.4,
+      "pick": "UT Martin Skyhawks",
+      "pick_abbr": "UTM",
+      "is_home_pick": true,
+      "projected_tempo": 66.3,
+      "factors": {
+        "efficiency_margin": 4.23,
+        "home_court": 3.17
+      },
+      "market": {
+        "spread": -10.5,
+        "over_under": 141.5,
+        "spread_holder": "UTM -10.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 3.1,
+      "model_vs_market": {
+        "spread_edge": -3.1,
+        "total_edge": 3.4
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 10.5,
+      "clv": null,
+      "actual_home_score": 84,
+      "actual_away_score": 67,
+      "actual_margin": 17,
+      "actual_total": 151,
+      "actual_winner": "UT Martin Skyhawks",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401927749",
+      "date": "2026-12-31T02:30Z",
+      "home_team": "Memphis Tigers",
+      "away_team": "East Carolina Pirates",
+      "home_abbr": "MEM",
+      "away_abbr": "ECU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "8-5",
+      "away_record": "5-8",
+      "home_location": "Memphis",
+      "away_location": "East Carolina",
+      "home_rating_team": "Memphis",
+      "away_rating_team": "East Carolina",
+      "home_adj_em": 13.26,
+      "away_adj_em": -6.49,
+      "home_rest_days": null,
+      "away_rest_days": null,
+      "venue": "FedExForum",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN",
+      "predicted_spread": 17.6,
+      "predicted_total": 155.2,
+      "home_projected_score": 86.4,
+      "away_projected_score": 68.8,
+      "home_win_prob": 94.5,
+      "away_win_prob": 5.5,
+      "confidence": 53.8,
+      "pick": "Memphis Tigers",
+      "pick_abbr": "MEM",
+      "is_home_pick": true,
+      "projected_tempo": 71.2,
+      "factors": {
+        "efficiency_margin": 14.07,
+        "home_court": 3.49
+      },
+      "market": {
+        "spread": -18.5,
+        "over_under": 158.5,
+        "spread_holder": "MEM -18.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 0.9,
+      "model_vs_market": {
+        "spread_edge": -0.9,
+        "total_edge": -3.3
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 18.5,
+      "clv": null,
+      "actual_home_score": 89,
+      "actual_away_score": 73,
+      "actual_margin": 16,
+      "actual_total": 162,
+      "actual_winner": "Memphis Tigers",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 2190,
+      "n": 2193,
       "model_mae": 9.69,
       "market_mae": 9.41,
-      "intercept": -0.41,
-      "model_weight": 0.119,
-      "market_weight": 0.91,
+      "intercept": -0.4,
+      "model_weight": 0.117,
+      "market_weight": 0.912,
       "ats_by_edge": {
         "0-2": {
-          "w": 427,
+          "w": 428,
           "l": 329,
           "pct": 56.5
         },
         "2-4": {
           "w": 302,
-          "l": 303,
-          "pct": 49.9
+          "l": 305,
+          "pct": 49.8
         },
         "4-7": {
           "w": 185,
@@ -204925,37 +205129,37 @@
         "n": 0
       }
     },
-    "total_graded": 2190,
-    "ats_graded": 1834,
+    "total_graded": 2193,
+    "ats_graded": 1837,
     "ats": {
-      "w": 977,
-      "l": 857,
+      "w": 978,
+      "l": 859,
       "p": 0,
-      "pct": 53.3
+      "pct": 53.2
     },
     "su": {
-      "correct": 1645,
-      "total": 2190,
+      "correct": 1648,
+      "total": 2193,
       "pct": 75.1
     },
     "ou": {
-      "over": 1079,
-      "under": 1111,
+      "over": 1081,
+      "under": 1112,
       "push": 0,
-      "model_correct": 1096,
-      "model_gradeable": 2190,
-      "model_pct": 50.0
+      "model_correct": 1098,
+      "model_gradeable": 2193,
+      "model_pct": 50.1
     },
     "by_confidence": {
       "high": {
         "w": 170,
-        "l": 177,
+        "l": 178,
         "p": 0,
-        "pct": 49.0
+        "pct": 48.9
       },
       "medium": {
-        "w": 807,
-        "l": 680,
+        "w": 808,
+        "l": 681,
         "p": 0,
         "pct": 54.3
       },
@@ -204968,36 +205172,36 @@
     },
     "value_plays": {
       "w": 372,
-      "l": 336,
+      "l": 337,
       "p": 0,
       "pct": 52.5
     },
     "best_bets": {
       "w": 249,
-      "l": 230,
+      "l": 231,
       "p": 0,
-      "pct": 52.0
+      "pct": 51.9
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2898,
+        "n": 2901,
         "model_mae": 9.98,
         "market_mae": 9.29,
-        "intercept": -0.12,
+        "intercept": -0.11,
         "model_weight": 0.007,
         "market_weight": 0.992,
         "ats_by_edge": {
           "0-2": {
-            "w": 541,
+            "w": 542,
             "l": 451,
-            "pct": 54.5
+            "pct": 54.6
           },
           "2-4": {
             "w": 397,
-            "l": 383,
-            "pct": 50.9
+            "l": 385,
+            "pct": 50.8
           },
           "4-7": {
             "w": 223,
@@ -205034,37 +205238,37 @@
           "n": 0
         }
       },
-      "total_graded": 2908,
-      "ats_graded": 2440,
+      "total_graded": 2911,
+      "ats_graded": 2443,
       "ats": {
-        "w": 1285,
-        "l": 1155,
+        "w": 1286,
+        "l": 1157,
         "p": 0,
-        "pct": 52.7
+        "pct": 52.6
       },
       "su": {
-        "correct": 2113,
-        "total": 2908,
+        "correct": 2116,
+        "total": 2911,
         "pct": 72.7
       },
       "ou": {
-        "over": 1429,
-        "under": 1469,
+        "over": 1431,
+        "under": 1470,
         "push": 0,
-        "model_correct": 1453,
-        "model_gradeable": 2898,
-        "model_pct": 50.1
+        "model_correct": 1455,
+        "model_gradeable": 2901,
+        "model_pct": 50.2
       },
       "by_confidence": {
         "high": {
           "w": 270,
-          "l": 282,
+          "l": 283,
           "p": 0,
-          "pct": 48.9
+          "pct": 48.8
         },
         "medium": {
-          "w": 974,
-          "l": 826,
+          "w": 975,
+          "l": 827,
           "p": 0,
           "pct": 54.1
         },
@@ -205077,17 +205281,17 @@
       },
       "value_plays": {
         "w": 517,
-        "l": 466,
+        "l": 467,
         "p": 0,
-        "pct": 52.6
+        "pct": 52.5
       },
       "best_bets": {
         "w": 286,
-        "l": 261,
+        "l": 262,
         "p": 0,
-        "pct": 52.3
+        "pct": 52.2
       }
     }
   },
-  "generated_at": "2026-12-30T22:49:15.764135-05:00"
+  "generated_at": "2026-12-31T02:16:07.243510-05:00"
 }
