@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T15:54:54.460136-05:00",
+ "generated_at": "2026-12-31T16:37:47.118517-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -182218,7 +182218,7 @@
    "game_id": "401905212",
    "game_id_source": "espn",
    "start_time": "2026-12-31T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
@@ -182271,7 +182271,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 56,
+    "away_score": 54,
+    "margin_home": 2,
+    "total": 110,
+    "winner": "Stony Brook Seawolves",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182286,7 +182298,7 @@
    "game_id": "401911957",
    "game_id_source": "espn",
    "start_time": "2026-12-31T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "App State Mountaineers",
     "abbr": "APP",
@@ -182339,7 +182351,19 @@
     "side": "none",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 75,
+    "away_score": 85,
+    "margin_home": -10,
+    "total": 160,
+    "winner": "Troy Trojans",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182354,7 +182378,7 @@
    "game_id": "401911960",
    "game_id_source": "espn",
    "start_time": "2026-12-31T18:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Georgia State Panthers",
     "abbr": "GAST",
@@ -182407,7 +182431,19 @@
     "side": "home",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 64,
+    "margin_home": 18,
+    "total": 146,
+    "winner": "Georgia State Panthers",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182422,7 +182458,7 @@
    "game_id": "401905213",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "William & Mary Tribe",
     "abbr": "W&M",
@@ -182475,7 +182511,19 @@
     "side": "away",
     "cover_line": 9.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 76,
+    "margin_home": 14,
+    "total": 166,
+    "winner": "William & Mary Tribe",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182490,7 +182538,7 @@
    "game_id": "401905214",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Elon Phoenix",
     "abbr": "ELON",
@@ -182543,7 +182591,19 @@
     "side": "none",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 65,
+    "away_score": 74,
+    "margin_home": -9,
+    "total": 139,
+    "winner": "North Carolina A&T Aggies",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182558,7 +182618,7 @@
    "game_id": "401905215",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
@@ -182611,7 +182671,19 @@
     "side": "home",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 85,
+    "away_score": 78,
+    "margin_home": 7,
+    "total": 163,
+    "winner": "UNC Wilmington Seahawks",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182626,7 +182698,7 @@
    "game_id": "401911961",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "James Madison Dukes",
     "abbr": "JMU",
@@ -182679,7 +182751,19 @@
     "side": "home",
     "cover_line": 2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 96,
+    "away_score": 93,
+    "margin_home": 3,
+    "total": 189,
+    "winner": "James Madison Dukes",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "best_bet",
     "value",
@@ -182697,7 +182781,7 @@
    "game_id": "401911963",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
@@ -182750,7 +182834,19 @@
     "side": "away",
     "cover_line": 13.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 61,
+    "margin_home": 7,
+    "total": 129,
+    "winner": "Old Dominion Monarchs",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -182765,7 +182861,7 @@
    "game_id": "401917947",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
@@ -182818,7 +182914,19 @@
     "side": "none",
     "cover_line": 7.5
    },
-   "result": null,
+   "result": {
+    "home_score": 64,
+    "away_score": 67,
+    "margin_home": -3,
+    "total": 131,
+    "winner": "Florida Gulf Coast Eagles",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -182831,7 +182939,7 @@
    "game_id": "401917960",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Queens University Royals",
     "abbr": "QUC",
@@ -182884,7 +182992,19 @@
     "side": "away",
     "cover_line": 6.5
    },
-   "result": null,
+   "result": {
+    "home_score": 86,
+    "away_score": 70,
+    "margin_home": 16,
+    "total": 156,
+    "winner": "Queens University Royals",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": []
   },
   {
@@ -182897,7 +183017,7 @@
    "game_id": "401921113",
    "game_id_source": "espn",
    "start_time": "2026-12-31T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Bellarmine Knights",
     "abbr": "BELL",
@@ -182950,7 +183070,19 @@
     "side": "none",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 63,
+    "away_score": 73,
+    "margin_home": -10,
+    "total": 136,
+    "winner": "North Alabama Lions",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": []
   },
   {
