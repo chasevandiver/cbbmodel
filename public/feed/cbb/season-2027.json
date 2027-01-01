@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T22:56:40.930470-05:00",
+ "generated_at": "2027-01-01T02:35:57.900828-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -185428,7 +185428,7 @@
    "game_id": "401917389",
    "game_id_source": "espn",
    "start_time": "2027-01-01T02:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "California Baptist Lancers",
     "abbr": "CBU",
@@ -185487,7 +185487,19 @@
     "side": "away",
     "cover_line": -8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 57,
+    "away_score": 64,
+    "margin_home": -7,
+    "total": 121,
+    "winner": "UC Santa Barbara Gauchos",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": 1.0
+   },
    "tags": [
     "conference"
    ]
