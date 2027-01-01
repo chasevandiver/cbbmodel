@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2027-01-01T16:18:41.007301-05:00",
+ "generated_at": "2027-01-01T16:52:09.804350-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -185514,7 +185514,7 @@
    "game_id": "401920284",
    "game_id_source": "espn",
    "start_time": "2027-01-01T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Marist Red Foxes",
     "abbr": "MRST",
@@ -185567,7 +185567,19 @@
     "side": "away",
     "cover_line": 12.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 54,
+    "margin_home": 28,
+    "total": 136,
+    "winner": "Marist Red Foxes",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -185582,7 +185594,7 @@
    "game_id": "401924032",
    "game_id_source": "espn",
    "start_time": "2027-01-01T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Winthrop Eagles",
     "abbr": "WIN",
@@ -185635,7 +185647,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 90,
+    "away_score": 72,
+    "margin_home": 18,
+    "total": 162,
+    "winner": "Winthrop Eagles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -185650,7 +185674,7 @@
    "game_id": "401924034",
    "game_id_source": "espn",
    "start_time": "2027-01-01T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
@@ -185703,7 +185727,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 76,
+    "away_score": 68,
+    "margin_home": 8,
+    "total": 144,
+    "winner": "South Carolina Upstate Spartans",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -185718,7 +185754,7 @@
    "game_id": "401924783",
    "game_id_source": "espn",
    "start_time": "2027-01-01T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
@@ -185771,7 +185807,19 @@
     "side": "none",
     "cover_line": -3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 68,
+    "away_score": 72,
+    "margin_home": -4,
+    "total": 140,
+    "winner": "Merrimack Warriors",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -185786,7 +185834,7 @@
    "game_id": "401924849",
    "game_id_source": "espn",
    "start_time": "2027-01-01T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
@@ -185839,7 +185887,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 89,
+    "away_score": 72,
+    "margin_home": 17,
+    "total": 161,
+    "winner": "Sacred Heart Pioneers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -185854,7 +185914,7 @@
    "game_id": "401924865",
    "game_id_source": "espn",
    "start_time": "2027-01-01T19:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
@@ -185907,7 +185967,19 @@
     "side": "home",
     "cover_line": 3.5
    },
-   "result": null,
+   "result": {
+    "home_score": 61,
+    "away_score": 60,
+    "margin_home": 1,
+    "total": 121,
+    "winner": "Quinnipiac Bobcats",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -185922,7 +185994,7 @@
    "game_id": "401921197",
    "game_id_source": "espn",
    "start_time": "2027-01-01T20:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Siena Saints",
     "abbr": "SIE",
@@ -185975,7 +186047,19 @@
     "side": "away",
     "cover_line": 8.5
    },
-   "result": null,
+   "result": {
+    "home_score": 84,
+    "away_score": 71,
+    "margin_home": 13,
+    "total": 155,
+    "winner": "Siena Saints",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -186168,7 +186252,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 1.5,
+    "total": 133.5,
+    "favorite": "UIC Flames",
+    "bookmaker": "fanduel",
+    "captured_at": "2027-01-01T16:51:54.543963-05:00"
+   },
    "edge": {
     "spread": 3.5,
     "total": 2.0,
@@ -186239,7 +186329,13 @@
     "bookmaker": "betmgm",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -4.5,
+    "total": 162.5,
+    "favorite": "Longwood Lancers",
+    "bookmaker": "betmgm",
+    "captured_at": "2027-01-01T16:51:54.543963-05:00"
+   },
    "edge": {
     "spread": 3.5,
     "total": -4.9,
@@ -186310,7 +186406,13 @@
     "bookmaker": "fanduel",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 9.5,
+    "total": 138.5,
+    "favorite": "Fairfield Stags",
+    "bookmaker": "fanduel",
+    "captured_at": "2027-01-01T16:51:54.543963-05:00"
+   },
    "edge": {
     "spread": 2.0,
     "total": 2.1,
