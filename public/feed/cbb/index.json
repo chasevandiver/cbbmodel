@@ -7,7 +7,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T20:15:38.894648-05:00",
+ "generated_at": "2026-12-31T21:17:33.613541-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "files": {
@@ -26,8 +26,8 @@
    "label": "2026-27",
    "file": "season-2027.json",
    "records": 2239,
-   "final": 2227,
-   "pending": 7,
+   "final": 2228,
+   "pending": 6,
    "no_result": 5
   },
   {
@@ -43,10 +43,10 @@
  "slate": {
   "date": "2026-12-31",
   "total_games": 41,
-  "pending": 7
+  "pending": 6
  },
  "summary": {
-  "total_graded": 2227,
+  "total_graded": 2228,
   "ats_graded": 1861,
   "ats": {
    "w": 989,
@@ -56,16 +56,16 @@
   },
   "su": {
    "correct": 1667,
-   "total": 2227,
-   "pct": 74.9
+   "total": 2228,
+   "pct": 74.8
   },
   "ou": {
-   "over": 1096,
+   "over": 1097,
    "under": 1131,
    "push": 0,
-   "model_correct": 1112,
-   "model_gradeable": 2227,
-   "model_pct": 49.9
+   "model_correct": 1113,
+   "model_gradeable": 2228,
+   "model_pct": 50.0
   },
   "by_confidence": {
    "high": {
@@ -106,7 +106,7 @@
    "beat_or_matched_pct": 78.5
   },
   "calibration": {
-   "n": 2227,
+   "n": 2228,
    "model_mae": 9.68,
    "market_mae": 9.4,
    "intercept": -0.48,
@@ -137,7 +137,7 @@
   }
  },
  "all_time": {
-  "total_graded": 2945,
+  "total_graded": 2946,
   "ats_graded": 2467,
   "ats": {
    "w": 1297,
@@ -147,15 +147,15 @@
   },
   "su": {
    "correct": 2135,
-   "total": 2945,
+   "total": 2946,
    "pct": 72.5
   },
   "ou": {
-   "over": 1446,
+   "over": 1447,
    "under": 1489,
    "push": 0,
-   "model_correct": 1469,
-   "model_gradeable": 2935,
+   "model_correct": 1470,
+   "model_gradeable": 2936,
    "model_pct": 50.1
   },
   "by_confidence": {
@@ -197,10 +197,10 @@
    "beat_or_matched_pct": 78.5
   },
   "calibration": {
-   "n": 2935,
+   "n": 2936,
    "model_mae": 9.97,
    "market_mae": 9.28,
-   "intercept": -0.18,
+   "intercept": -0.17,
    "model_weight": 0.005,
    "market_weight": 0.995,
    "ats_by_edge": {

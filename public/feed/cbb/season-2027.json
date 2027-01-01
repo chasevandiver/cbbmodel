@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T20:15:38.894648-05:00",
+ "generated_at": "2026-12-31T21:17:33.613541-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -184935,7 +184935,7 @@
    "game_id": "401927752",
    "game_id_source": "espn",
    "start_time": "2026-12-31T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
@@ -184988,7 +184988,19 @@
     "side": "none",
     "cover_line": -2.5
    },
-   "result": null,
+   "result": {
+    "home_score": 82,
+    "away_score": 77,
+    "margin_home": 5,
+    "total": 159,
+    "winner": "Florida Atlantic Owls",
+    "su_correct": false,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
