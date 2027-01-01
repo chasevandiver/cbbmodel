@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2027-01-01T16:52:09.804350-05:00",
+ "generated_at": "2027-01-01T18:25:51.499432-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2027-01-01",
@@ -583,7 +583,7 @@
    "game_id": "401922526",
    "game_id_source": "espn",
    "start_time": "2027-01-01T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Murray State Racers",
     "abbr": "MUR",
@@ -636,7 +636,19 @@
     "side": "away",
     "cover_line": 16.5
    },
-   "result": null,
+   "result": {
+    "home_score": 88,
+    "away_score": 67,
+    "margin_home": 21,
+    "total": 155,
+    "winner": "Murray State Racers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -651,7 +663,7 @@
    "game_id": "401924033",
    "game_id_source": "espn",
    "start_time": "2027-01-01T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Radford Highlanders",
     "abbr": "RAD",
@@ -704,7 +716,19 @@
     "side": "none",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 77,
+    "away_score": 69,
+    "margin_home": 8,
+    "total": 146,
+    "winner": "Radford Highlanders",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "O",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -920,7 +944,7 @@
     "total": 138.5,
     "favorite": "Fairfield Stags",
     "bookmaker": "fanduel",
-    "captured_at": "2027-01-01T16:51:54.543963-05:00"
+    "captured_at": "2027-01-01T18:25:50.630924-05:00"
    },
    "edge": {
     "spread": 2.0,
