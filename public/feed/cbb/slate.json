@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2026-12-31T18:52:44.091909-05:00",
+ "generated_at": "2026-12-31T20:15:38.894648-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2026-12-31",
@@ -1940,7 +1940,7 @@
    "game_id": "401922259",
    "game_id_source": "espn",
    "start_time": "2026-12-31T21:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "West Florida Argonauts",
     "abbr": "UWF",
@@ -1993,7 +1993,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 69,
+    "away_score": 70,
+    "margin_home": -1,
+    "total": 139,
+    "winner": "Eastern Kentucky Colonels",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "high_confidence"
    ]
@@ -2168,7 +2180,7 @@
    "game_id": "401913426",
    "game_id_source": "espn",
    "start_time": "2026-12-31T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
@@ -2221,7 +2233,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 93,
+    "away_score": 84,
+    "margin_home": 9,
+    "total": 177,
+    "winner": "Eastern Washington Eagles",
+    "su_correct": true,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2236,7 +2260,7 @@
    "game_id": "401917386",
    "game_id_source": "espn",
    "start_time": "2026-12-31T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
@@ -2289,7 +2313,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 70,
+    "away_score": 73,
+    "margin_home": -3,
+    "total": 143,
+    "winner": "Cal Poly Mustangs",
+    "su_correct": false,
+    "ats": "W",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2304,7 +2340,7 @@
    "game_id": "401917387",
    "game_id_source": "espn",
    "start_time": "2026-12-31T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
@@ -2357,7 +2393,19 @@
     "side": "home",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 92,
+    "away_score": 101,
+    "margin_home": -9,
+    "total": 193,
+    "winner": "UC San Diego Tritons",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2372,7 +2420,7 @@
    "game_id": "401920582",
    "game_id_source": "espn",
    "start_time": "2026-12-31T22:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Creighton Bluejays",
     "abbr": "CREI",
@@ -2425,7 +2473,19 @@
     "side": "away",
     "cover_line": 1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 91,
+    "away_score": 81,
+    "margin_home": 10,
+    "total": 172,
+    "winner": "Creighton Bluejays",
+    "su_correct": false,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2440,7 +2500,7 @@
    "game_id": "401905605",
    "game_id_source": "espn",
    "start_time": "2026-12-31T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
@@ -2493,7 +2553,19 @@
     "side": "home",
     "cover_line": -1.5
    },
-   "result": null,
+   "result": {
+    "home_score": 61,
+    "away_score": 65,
+    "margin_home": -4,
+    "total": 126,
+    "winner": "Western Kentucky Hilltoppers",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "U",
+    "ou_correct": true,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2508,7 +2580,7 @@
    "game_id": "401913428",
    "game_id_source": "espn",
    "start_time": "2026-12-31T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Montana Grizzlies",
     "abbr": "MONT",
@@ -2561,7 +2633,19 @@
     "side": "away",
     "cover_line": 5.5
    },
-   "result": null,
+   "result": {
+    "home_score": 80,
+    "away_score": 71,
+    "margin_home": 9,
+    "total": 151,
+    "winner": "Montana Grizzlies",
+    "su_correct": true,
+    "ats": "L",
+    "ou_call": "U",
+    "ou_result": "O",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2576,7 +2660,7 @@
    "game_id": "401917388",
    "game_id_source": "espn",
    "start_time": "2026-12-31T23:00Z",
-   "status": "pending",
+   "status": "final",
    "home": {
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
@@ -2629,7 +2713,19 @@
     "side": "none",
     "cover_line": -10.5
    },
-   "result": null,
+   "result": {
+    "home_score": 51,
+    "away_score": 59,
+    "margin_home": -8,
+    "total": 110,
+    "winner": "UC Irvine Anteaters",
+    "su_correct": true,
+    "ats": null,
+    "ou_call": "O",
+    "ou_result": "U",
+    "ou_correct": false,
+    "clv": null
+   },
    "tags": [
     "conference"
    ]
@@ -2959,7 +3055,13 @@
     "bookmaker": "espn",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 9.5,
+    "total": 150.5,
+    "favorite": "Tennessee St Tigers",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-31T20:15:23.467553-05:00"
+   },
    "edge": {
     "spread": 0.6,
     "total": -7.5,
@@ -3027,7 +3129,13 @@
     "bookmaker": "espn",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": -5.5,
+    "total": 155.5,
+    "favorite": "Idaho Vandals",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-31T20:15:23.467553-05:00"
+   },
    "edge": {
     "spread": 0.0,
     "total": -4.9,
@@ -3095,7 +3203,13 @@
     "bookmaker": "espn",
     "captured_at": null
    },
-   "closing": null,
+   "closing": {
+    "spread_home": 9.5,
+    "total": 139.5,
+    "favorite": "UC Santa Barbara Gauchos",
+    "bookmaker": "fanduel",
+    "captured_at": "2026-12-31T20:15:23.467553-05:00"
+   },
    "edge": {
     "spread": -1.1,
     "total": -0.4,
