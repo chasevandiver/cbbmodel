@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2027-01-01T04:58:56.628292-05:00",
+ "generated_at": "2027-01-01T06:41:30.660046-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "records": [
@@ -185500,6 +185500,828 @@
     "ou_correct": true,
     "clv": 1.0
    },
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401920284",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401920284",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Marist Red Foxes",
+    "abbr": "MRST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+    "record": "4-9",
+    "rank": null
+   },
+   "away": {
+    "name": "Canisius Golden Griffins",
+    "abbr": "CAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+    "record": "4-10",
+    "rank": null
+   },
+   "venue": "McCann Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -10.6,
+    "total": 136.7,
+    "home_score": 73.7,
+    "away_score": 63.1,
+    "home_win_prob": 83.2,
+    "confidence": 62.7,
+    "tempo": 67.6,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Marist Red Foxes",
+     "abbr": "MRST",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -12.5,
+    "total": 130.5,
+    "favorite": "Marist Red Foxes",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.9,
+    "total": 6.2,
+    "value_rating": 1.9,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 12.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924032",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924032",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Winthrop Eagles",
+    "abbr": "WIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+    "record": "5-11",
+    "rank": null
+   },
+   "away": {
+    "name": "Gardner-Webb Runnin' Bulldogs",
+    "abbr": "GWEB",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+    "record": "4-11",
+    "rank": null
+   },
+   "venue": "Winthrop Coliseum",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -7.4,
+    "total": 159.0,
+    "home_score": 83.2,
+    "away_score": 75.8,
+    "home_win_prob": 75.0,
+    "confidence": 67.7,
+    "tempo": 70.1,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Winthrop Eagles",
+     "abbr": "WIN",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 156.5,
+    "favorite": "Winthrop Eagles",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 1.9,
+    "total": 2.5,
+    "value_rating": 1.9,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": 5.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924034",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924034",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "South Carolina Upstate Spartans",
+    "abbr": "UPST",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+    "record": "5-10",
+    "rank": null
+   },
+   "away": {
+    "name": "UNC Asheville Bulldogs",
+    "abbr": "UNCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+    "record": "6-10",
+    "rank": null
+   },
+   "venue": "G.B. Hodge Center",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 0.9,
+    "total": 140.9,
+    "home_score": 70.0,
+    "away_score": 70.9,
+    "home_win_prob": 46.6,
+    "confidence": 69.8,
+    "tempo": 68.3,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "UNC Asheville Bulldogs",
+     "abbr": "UNCA",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": -1.5,
+    "total": 143.5,
+    "favorite": "South Carolina Upstate Spartans",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -2.4,
+    "total": -2.6,
+    "value_rating": 2.4,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 1.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924783",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924783",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Manhattan Jaspers",
+    "abbr": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
+    "record": "7-7",
+    "rank": null
+   },
+   "away": {
+    "name": "Merrimack Warriors",
+    "abbr": "MRMK",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+    "record": "6-8",
+    "rank": null
+   },
+   "venue": "Draddy Gymnasium",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 3.5,
+    "total": 139.7,
+    "home_score": 68.1,
+    "away_score": 71.6,
+    "home_win_prob": 37.4,
+    "confidence": 60.1,
+    "tempo": 65.4,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Merrimack Warriors",
+     "abbr": "MRMK",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 3.5,
+    "total": 133.5,
+    "favorite": "Merrimack Warriors",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.0,
+    "total": 6.2,
+    "value_rating": 0.0,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": -3.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924849",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924849",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Sacred Heart Pioneers",
+    "abbr": "SHU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
+    "record": "4-10",
+    "rank": null
+   },
+   "away": {
+    "name": "Niagara Purple Eagles",
+    "abbr": "NIA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
+    "record": "6-7",
+    "rank": null
+   },
+   "venue": "William H. Pitt Center",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -4.1,
+    "total": 159.3,
+    "home_score": 81.7,
+    "away_score": 77.6,
+    "home_win_prob": 64.4,
+    "confidence": 65.7,
+    "tempo": 69.7,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Sacred Heart Pioneers",
+     "abbr": "SHU",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 152.5,
+    "favorite": "Sacred Heart Pioneers",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.4,
+    "total": 6.8,
+    "value_rating": 1.4,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 5.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924865",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924865",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T19:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Quinnipiac Bobcats",
+    "abbr": "QUIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+    "record": "5-9",
+    "rank": null
+   },
+   "away": {
+    "name": "Saint Peter's Peacocks",
+    "abbr": "SPU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2612.png",
+    "record": "3-9",
+    "rank": null
+   },
+   "venue": "M&T Bank Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -5.1,
+    "total": 132.9,
+    "home_score": 69.0,
+    "away_score": 63.9,
+    "home_win_prob": 67.8,
+    "confidence": 66.3,
+    "tempo": 65.8,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Quinnipiac Bobcats",
+     "abbr": "QUIN",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -3.5,
+    "total": 130.5,
+    "favorite": "Quinnipiac Bobcats",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 1.6,
+    "total": 2.4,
+    "value_rating": 1.6,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": 3.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401921197",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401921197",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T20:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Siena Saints",
+    "abbr": "SIE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+    "record": "11-4",
+    "rank": null
+   },
+   "away": {
+    "name": "Iona Gaels",
+    "abbr": "IONA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+    "record": "6-9",
+    "rank": null
+   },
+   "venue": "MVP Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -7.1,
+    "total": 154.8,
+    "home_score": 80.9,
+    "away_score": 73.9,
+    "home_win_prob": 74.0,
+    "confidence": 65.7,
+    "tempo": 71.9,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Siena Saints",
+     "abbr": "SIE",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -8.5,
+    "total": 162.5,
+    "favorite": "Siena Saints",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -1.4,
+    "total": -7.7,
+    "value_rating": 1.4,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 8.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401922526",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401922526",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Murray State Racers",
+    "abbr": "MUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+    "record": "14-1",
+    "rank": null
+   },
+   "away": {
+    "name": "Drake Bulldogs",
+    "abbr": "DRKE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+    "record": "8-7",
+    "rank": null
+   },
+   "venue": "CFSB Center",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -15.8,
+    "total": 152.7,
+    "home_score": 84.3,
+    "away_score": 68.4,
+    "home_win_prob": 92.5,
+    "confidence": 52.6,
+    "tempo": 70.0,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Murray State Racers",
+     "abbr": "MUR",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -16.5,
+    "total": 153.5,
+    "favorite": "Murray St Racers",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": -0.7,
+    "total": -0.8,
+    "value_rating": 0.7,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "away",
+    "cover_line": 16.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924033",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924033",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T21:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Radford Highlanders",
+    "abbr": "RAD",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+    "record": "7-9",
+    "rank": null
+   },
+   "away": {
+    "name": "Presbyterian Blue Hose",
+    "abbr": "PRES",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
+    "record": "7-8",
+    "rank": null
+   },
+   "venue": "The Dedmon Center",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -1.7,
+    "total": 144.8,
+    "home_score": 73.3,
+    "away_score": 71.6,
+    "home_win_prob": 56.2,
+    "confidence": 60.8,
+    "tempo": 67.8,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Radford Highlanders",
+     "abbr": "RAD",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -1.5,
+    "total": 139.5,
+    "favorite": "Radford Highlanders",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 0.2,
+    "total": 5.3,
+    "value_rating": 0.2,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "none",
+    "cover_line": 1.5
+   },
+   "result": null,
+   "tags": [
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401922527",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401922527",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Belmont Bruins",
+    "abbr": "BEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+    "record": "9-6",
+    "rank": null
+   },
+   "away": {
+    "name": "UIC Flames",
+    "abbr": "UIC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+    "record": "10-5",
+    "rank": null
+   },
+   "venue": "Curb Event Center Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -1.9,
+    "total": 138.5,
+    "home_score": 70.2,
+    "away_score": 68.3,
+    "home_win_prob": 57.0,
+    "confidence": 73.8,
+    "tempo": 66.2,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Belmont Bruins",
+     "abbr": "BEL",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": 1.5,
+    "total": 136.5,
+    "favorite": "UIC Flames",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 3.4,
+    "total": 2.0,
+    "value_rating": 3.4,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -1.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence",
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924031",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924031",
+   "game_id_source": "espn",
+   "start_time": "2027-01-01T22:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Longwood Lancers",
+    "abbr": "LONG",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
+    "record": "9-7",
+    "rank": null
+   },
+   "away": {
+    "name": "Charleston Southern Buccaneers",
+    "abbr": "CHSO",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
+    "record": "7-9",
+    "rank": null
+   },
+   "venue": "Joan Perry Brock Center",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": -6.0,
+    "total": 156.7,
+    "home_score": 81.3,
+    "away_score": 75.3,
+    "home_win_prob": 70.8,
+    "confidence": 74.0,
+    "tempo": 70.9,
+    "confidence_tier": "high",
+    "pick": {
+     "team": "Longwood Lancers",
+     "abbr": "LONG",
+     "side": "home"
+    }
+   },
+   "market": {
+    "spread_home": -2.5,
+    "total": 161.5,
+    "favorite": "Longwood Lancers",
+    "bookmaker": "betmgm",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 3.5,
+    "total": -4.8,
+    "value_rating": 3.5,
+    "is_best_bet": true
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": 2.5
+   },
+   "result": null,
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence",
+    "conference"
+   ]
+  },
+  {
+   "id": "cbb:401924768",
+   "sport": "cbb",
+   "league": "NCAAM",
+   "season": 2027,
+   "season_label": "2026-27",
+   "slate_date": "2027-01-01",
+   "game_id": "401924768",
+   "game_id_source": "espn",
+   "start_time": "2027-01-02T00:00Z",
+   "status": "pending",
+   "home": {
+    "name": "Rider Broncs",
+    "abbr": "RID",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+    "record": "3-11",
+    "rank": null
+   },
+   "away": {
+    "name": "Fairfield Stags",
+    "abbr": "FAIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+    "record": "9-5",
+    "rank": null
+   },
+   "venue": "Canastra Hammer Arena",
+   "neutral_site": false,
+   "conference_game": true,
+   "broadcast": "ESPN+",
+   "model": {
+    "version": "4.1.0",
+    "spread_home": 7.4,
+    "total": 141.6,
+    "home_score": 67.1,
+    "away_score": 74.5,
+    "home_win_prob": 25.0,
+    "confidence": 68.3,
+    "tempo": 67.6,
+    "confidence_tier": "medium",
+    "pick": {
+     "team": "Fairfield Stags",
+     "abbr": "FAIR",
+     "side": "away"
+    }
+   },
+   "market": {
+    "spread_home": 9.5,
+    "total": 139.5,
+    "favorite": "Fairfield Stags",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
+   "closing": null,
+   "edge": {
+    "spread": 2.1,
+    "total": 2.1,
+    "value_rating": 2.1,
+    "is_best_bet": false
+   },
+   "bet": {
+    "side": "home",
+    "cover_line": -9.5
+   },
+   "result": null,
    "tags": [
     "conference"
    ]
