@@ -207453,25 +207453,379 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401920583",
+      "date": "2027-01-01T00:00Z",
+      "home_team": "Butler Bulldogs",
+      "away_team": "UConn Huskies",
+      "home_abbr": "BTLR",
+      "away_abbr": "CONN",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+      "home_rank": 99,
+      "away_rank": 21,
+      "home_record": "8-6",
+      "away_record": "9-4",
+      "home_location": "Butler",
+      "away_location": "UConn",
+      "home_rating_team": "Butler",
+      "away_rating_team": "Connecticut",
+      "home_adj_em": 10.97,
+      "away_adj_em": 25.82,
+      "home_rest_days": 8,
+      "away_rest_days": 8,
+      "venue": "Hinkle Fieldhouse",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "FS1",
+      "predicted_spread": -6.8,
+      "predicted_total": 149.9,
+      "home_projected_score": 71.6,
+      "away_projected_score": 78.4,
+      "home_win_prob": 26.8,
+      "away_win_prob": 73.2,
+      "confidence": 66.7,
+      "pick": "UConn Huskies",
+      "pick_abbr": "CONN",
+      "is_home_pick": false,
+      "projected_tempo": 68.6,
+      "factors": {
+        "efficiency_margin": -10.18,
+        "home_court": 3.37
+      },
+      "market": {
+        "spread": 8.5,
+        "over_under": 144.5,
+        "spread_holder": "CONN -8.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 1.7,
+      "model_vs_market": {
+        "spread_edge": -1.7,
+        "total_edge": 5.4
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -8.5,
+      "clv": null,
+      "actual_home_score": 60,
+      "actual_away_score": 72,
+      "actual_margin": -12,
+      "actual_total": 132,
+      "actual_winner": "UConn Huskies",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "O",
+      "ou_model_correct": false
+    },
+    {
+      "game_id": "401924727",
+      "date": "2027-01-01T01:00Z",
+      "home_team": "Gonzaga Bulldogs",
+      "away_team": "Cornell Big Red",
+      "home_abbr": "GONZ",
+      "away_abbr": "COR",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "7-5",
+      "away_record": "8-6",
+      "home_location": "Gonzaga",
+      "away_location": "Cornell",
+      "home_rating_team": "Gonzaga",
+      "away_rating_team": "Cornell",
+      "home_adj_em": 25.03,
+      "away_adj_em": -4.49,
+      "home_rest_days": 12,
+      "away_rest_days": 3,
+      "venue": "McCarthey Athletic Center",
+      "neutral_site": false,
+      "conference_game": false,
+      "broadcast": "CW",
+      "predicted_spread": 25.4,
+      "predicted_total": 157.1,
+      "home_projected_score": 91.3,
+      "away_projected_score": 65.9,
+      "home_win_prob": 99.0,
+      "away_win_prob": 1.0,
+      "confidence": 74.0,
+      "pick": "Gonzaga Bulldogs",
+      "pick_abbr": "GONZ",
+      "is_home_pick": true,
+      "projected_tempo": 71.5,
+      "factors": {
+        "efficiency_margin": 21.11,
+        "home_court": 4.29
+      },
+      "market": {
+        "spread": -32.5,
+        "over_under": 166.5,
+        "spread_holder": "GONZ -32.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 7.1,
+      "model_vs_market": {
+        "spread_edge": -7.1,
+        "total_edge": -9.5
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "away",
+      "cover_line": 32.5,
+      "clv": null,
+      "actual_home_score": 112,
+      "actual_away_score": 66,
+      "actual_margin": 46,
+      "actual_total": 178,
+      "actual_winner": "Gonzaga Bulldogs",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
+    },
+    {
+      "game_id": "401927753",
+      "date": "2027-01-01T01:00Z",
+      "home_team": "Wichita State Shockers",
+      "away_team": "North Texas Mean Green",
+      "home_abbr": "WICH",
+      "away_abbr": "UNT",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "11-3",
+      "away_record": "9-5",
+      "home_location": "Wichita State",
+      "away_location": "North Texas",
+      "home_rating_team": "Wichita St.",
+      "away_rating_team": "North Texas",
+      "home_adj_em": 14.09,
+      "away_adj_em": 1.78,
+      "home_rest_days": 10,
+      "away_rest_days": 11,
+      "venue": "Charles Koch Arena",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPNU",
+      "predicted_spread": 11.6,
+      "predicted_total": 143.3,
+      "home_projected_score": 77.4,
+      "away_projected_score": 65.9,
+      "home_win_prob": 85.3,
+      "away_win_prob": 14.7,
+      "confidence": 63.0,
+      "pick": "Wichita State Shockers",
+      "pick_abbr": "WICH",
+      "is_home_pick": true,
+      "projected_tempo": 68.5,
+      "factors": {
+        "efficiency_margin": 8.44,
+        "home_court": 3.13
+      },
+      "market": {
+        "spread": -9.5,
+        "over_under": 146.5,
+        "spread_holder": "WICH -9.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 2.0,
+      "model_vs_market": {
+        "spread_edge": 2.0,
+        "total_edge": -3.1
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": 9.5,
+      "clv": null,
+      "actual_home_score": 80,
+      "actual_away_score": 78,
+      "actual_margin": 2,
+      "actual_total": 158,
+      "actual_winner": "Wichita State Shockers",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
+    },
+    {
+      "game_id": "401911711",
+      "date": "2027-01-01T01:30Z",
+      "home_team": "Southern Indiana Screaming Eagles",
+      "away_team": "Tennessee State Tigers",
+      "home_abbr": "USI",
+      "away_abbr": "TNST",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-9",
+      "away_record": "7-4",
+      "home_location": "Southern Indiana",
+      "away_location": "Tennessee State",
+      "home_rating_team": "Southern Indiana",
+      "away_rating_team": "Tennessee St.",
+      "home_adj_em": -14.52,
+      "away_adj_em": 0.92,
+      "home_rest_days": 13,
+      "away_rest_days": 12,
+      "venue": "Liberty Arena (IN)",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": -7.9,
+      "predicted_total": 142.0,
+      "home_projected_score": 67.0,
+      "away_projected_score": 74.9,
+      "home_win_prob": 23.5,
+      "away_win_prob": 76.5,
+      "confidence": 62.2,
+      "pick": "Tennessee State Tigers",
+      "pick_abbr": "TNST",
+      "is_home_pick": false,
+      "projected_tempo": 70.6,
+      "factors": {
+        "efficiency_margin": -10.9,
+        "home_court": 2.97
+      },
+      "market": {
+        "spread": 8.5,
+        "over_under": 149.5,
+        "spread_holder": "TNST -8.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 0.5,
+      "model_vs_market": {
+        "spread_edge": -0.5,
+        "total_edge": -7.6
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": 9.5,
+        "over_under": 150.5,
+        "spread_holder": "Tennessee St Tigers",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-31T20:15:23.467553-05:00"
+      },
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -8.5,
+      "clv": -1.0,
+      "actual_home_score": 67,
+      "actual_away_score": 80,
+      "actual_margin": -13,
+      "actual_total": 147,
+      "actual_winner": "Tennessee State Tigers",
+      "model_correct_winner": true,
+      "ats_result": "L",
+      "ou_result": "U",
+      "model_ou_call": "U",
+      "ou_model_correct": true
+    },
+    {
+      "game_id": "401913427",
+      "date": "2027-01-01T02:00Z",
+      "home_team": "Idaho Vandals",
+      "away_team": "Utah Tech Trailblazers",
+      "home_abbr": "IDHO",
+      "away_abbr": "UTU",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "6-8",
+      "away_record": "7-7",
+      "home_location": "Idaho",
+      "away_location": "Utah Tech",
+      "home_rating_team": "Idaho",
+      "away_rating_team": "Utah Tech",
+      "home_adj_em": -3.31,
+      "away_adj_em": -8.46,
+      "home_rest_days": 8,
+      "away_rest_days": 11,
+      "venue": "ICCU Arena",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": 6.5,
+      "predicted_total": 150.6,
+      "home_projected_score": 78.6,
+      "away_projected_score": 72.1,
+      "home_win_prob": 72.2,
+      "away_win_prob": 27.8,
+      "confidence": 60.1,
+      "pick": "Idaho Vandals",
+      "pick_abbr": "IDHO",
+      "is_home_pick": true,
+      "projected_tempo": 68.2,
+      "factors": {
+        "efficiency_margin": 3.51,
+        "home_court": 2.96
+      },
+      "market": {
+        "spread": -6.5,
+        "over_under": 155.5,
+        "spread_holder": "IDHO -6.5",
+        "bookmaker": "espn"
+      },
+      "value_rating": 0.0,
+      "model_vs_market": {
+        "spread_edge": -0.0,
+        "total_edge": -4.9
+      },
+      "is_best_bet": false,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": -5.5,
+        "over_under": 155.5,
+        "spread_holder": "Idaho Vandals",
+        "bookmaker": "fanduel",
+        "captured_at": "2026-12-31T20:15:23.467553-05:00"
+      },
+      "graded": true,
+      "bet_side": "none",
+      "cover_line": 6.5,
+      "clv": null,
+      "actual_home_score": 94,
+      "actual_away_score": 76,
+      "actual_margin": 18,
+      "actual_total": 170,
+      "actual_winner": "Idaho Vandals",
+      "model_correct_winner": true,
+      "ats_result": null,
+      "ou_result": "O",
+      "model_ou_call": "U",
+      "ou_model_correct": false
     }
   ],
   "summary": {
     "calibration": {
-      "n": 2228,
+      "n": 2233,
       "model_mae": 9.68,
       "market_mae": 9.4,
       "intercept": -0.48,
-      "model_weight": 0.104,
-      "market_weight": 0.925,
+      "model_weight": 0.101,
+      "market_weight": 0.928,
       "ats_by_edge": {
         "0-2": {
           "w": 436,
-          "l": 335,
-          "pct": 56.5
+          "l": 337,
+          "pct": 56.4
         },
         "2-4": {
           "w": 305,
-          "l": 312,
+          "l": 313,
           "pct": 49.4
         },
         "4-7": {
@@ -207481,16 +207835,16 @@
         },
         "7+": {
           "w": 63,
-          "l": 67,
-          "pct": 48.5
+          "l": 68,
+          "pct": 48.1
         }
       }
     },
     "clv": {
-      "n": 1066,
+      "n": 1067,
       "avg": 0.18,
       "beat_close_pct": 31.4,
-      "beat_or_matched_pct": 78.5
+      "beat_or_matched_pct": 78.4
     },
     "clv_by_confidence": {
       "high": {
@@ -207500,48 +207854,48 @@
         "beat_or_matched_pct": 81.0
       },
       "medium": {
-        "n": 887,
+        "n": 888,
         "avg": 0.18,
         "beat_close_pct": 30.4,
-        "beat_or_matched_pct": 78.0
+        "beat_or_matched_pct": 77.9
       },
       "low": {
         "n": 0
       }
     },
-    "total_graded": 2228,
-    "ats_graded": 1861,
+    "total_graded": 2233,
+    "ats_graded": 1865,
     "ats": {
       "w": 989,
-      "l": 872,
+      "l": 876,
       "p": 0,
-      "pct": 53.1
+      "pct": 53.0
     },
     "su": {
-      "correct": 1667,
-      "total": 2228,
-      "pct": 74.8
+      "correct": 1672,
+      "total": 2233,
+      "pct": 74.9
     },
     "ou": {
-      "over": 1097,
-      "under": 1131,
+      "over": 1100,
+      "under": 1133,
       "push": 0,
-      "model_correct": 1113,
-      "model_gradeable": 2228,
-      "model_pct": 50.0
+      "model_correct": 1114,
+      "model_gradeable": 2233,
+      "model_pct": 49.9
     },
     "by_confidence": {
       "high": {
         "w": 173,
-        "l": 180,
+        "l": 181,
         "p": 0,
-        "pct": 49.0
+        "pct": 48.9
       },
       "medium": {
         "w": 816,
-        "l": 692,
+        "l": 695,
         "p": 0,
-        "pct": 54.1
+        "pct": 54.0
       },
       "low": {
         "w": 0,
@@ -207552,9 +207906,9 @@
     },
     "value_plays": {
       "w": 373,
-      "l": 338,
+      "l": 339,
       "p": 0,
-      "pct": 52.5
+      "pct": 52.4
     },
     "best_bets": {
       "w": 250,
@@ -207566,22 +207920,22 @@
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2936,
+        "n": 2941,
         "model_mae": 9.97,
         "market_mae": 9.28,
-        "intercept": -0.17,
+        "intercept": -0.18,
         "model_weight": 0.005,
-        "market_weight": 0.995,
+        "market_weight": 0.996,
         "ats_by_edge": {
           "0-2": {
             "w": 550,
-            "l": 457,
-            "pct": 54.6
+            "l": 459,
+            "pct": 54.5
           },
           "2-4": {
             "w": 400,
-            "l": 392,
-            "pct": 50.5
+            "l": 393,
+            "pct": 50.4
           },
           "4-7": {
             "w": 223,
@@ -207590,16 +207944,16 @@
           },
           "7+": {
             "w": 124,
-            "l": 129,
-            "pct": 49.0
+            "l": 130,
+            "pct": 48.8
           }
         }
       },
       "clv": {
-        "n": 1066,
+        "n": 1067,
         "avg": 0.18,
         "beat_close_pct": 31.4,
-        "beat_or_matched_pct": 78.5
+        "beat_or_matched_pct": 78.4
       },
       "clv_by_confidence": {
         "high": {
@@ -207609,48 +207963,48 @@
           "beat_or_matched_pct": 81.0
         },
         "medium": {
-          "n": 887,
+          "n": 888,
           "avg": 0.18,
           "beat_close_pct": 30.4,
-          "beat_or_matched_pct": 78.0
+          "beat_or_matched_pct": 77.9
         },
         "low": {
           "n": 0
         }
       },
-      "total_graded": 2946,
-      "ats_graded": 2467,
+      "total_graded": 2951,
+      "ats_graded": 2471,
       "ats": {
         "w": 1297,
-        "l": 1170,
+        "l": 1174,
         "p": 0,
-        "pct": 52.6
+        "pct": 52.5
       },
       "su": {
-        "correct": 2135,
-        "total": 2946,
+        "correct": 2140,
+        "total": 2951,
         "pct": 72.5
       },
       "ou": {
-        "over": 1447,
-        "under": 1489,
+        "over": 1450,
+        "under": 1491,
         "push": 0,
-        "model_correct": 1470,
-        "model_gradeable": 2936,
-        "model_pct": 50.1
+        "model_correct": 1471,
+        "model_gradeable": 2941,
+        "model_pct": 50.0
       },
       "by_confidence": {
         "high": {
           "w": 273,
-          "l": 285,
+          "l": 286,
           "p": 0,
-          "pct": 48.9
+          "pct": 48.8
         },
         "medium": {
           "w": 983,
-          "l": 838,
+          "l": 841,
           "p": 0,
-          "pct": 54.0
+          "pct": 53.9
         },
         "low": {
           "w": 41,
@@ -207661,7 +208015,7 @@
       },
       "value_plays": {
         "w": 518,
-        "l": 468,
+        "l": 469,
         "p": 0,
         "pct": 52.5
       },
@@ -207673,5 +208027,5 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:17:33.432328-05:00"
+  "generated_at": "2026-12-31T22:56:40.671550-05:00"
 }
