@@ -8,7 +8,7 @@
   "name": "courtside-edge",
   "version": "4.1.0"
  },
- "generated_at": "2027-01-02T06:41:14.793189-05:00",
+ "generated_at": "2027-01-02T12:22:33.796631-05:00",
  "season": 2027,
  "season_label": "2026-27",
  "slate_date": "2027-01-02",
@@ -2448,29 +2448,39 @@
     "home_score": 77.4,
     "away_score": 71.9,
     "home_win_prob": 69.3,
-    "confidence": 50.0,
+    "confidence": 72.2,
     "tempo": 67.9,
-    "confidence_tier": "medium",
+    "confidence_tier": "high",
     "pick": {
      "team": "Bellarmine Knights",
      "abbr": "BELL",
      "side": "home"
     }
    },
-   "market": null,
+   "market": {
+    "spread_home": -2.5,
+    "total": 144.5,
+    "favorite": "Bellarmine Knights",
+    "bookmaker": "fanduel",
+    "captured_at": null
+   },
    "closing": null,
    "edge": {
-    "spread": null,
-    "total": null,
-    "value_rating": null,
-    "is_best_bet": false
+    "spread": 3.0,
+    "total": 4.8,
+    "value_rating": 3.0,
+    "is_best_bet": true
    },
    "bet": {
-    "side": "none",
-    "cover_line": null
+    "side": "home",
+    "cover_line": 2.5
    },
    "result": null,
-   "tags": []
+   "tags": [
+    "best_bet",
+    "value",
+    "high_confidence"
+   ]
   },
   {
    "id": "cbb:401917961",
