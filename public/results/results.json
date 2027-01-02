@@ -208494,16 +208494,91 @@
       "ou_result": "O",
       "model_ou_call": "O",
       "ou_model_correct": true
+    },
+    {
+      "game_id": "401922527",
+      "date": "2027-01-01T22:00Z",
+      "home_team": "Belmont Bruins",
+      "away_team": "UIC Flames",
+      "home_abbr": "BEL",
+      "away_abbr": "UIC",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_record": "9-6",
+      "away_record": "10-5",
+      "home_location": "Belmont",
+      "away_location": "UIC",
+      "home_rating_team": "Belmont",
+      "away_rating_team": "Illinois Chicago",
+      "home_adj_em": 0.86,
+      "away_adj_em": 2.57,
+      "home_rest_days": 3,
+      "away_rest_days": 3,
+      "venue": "Curb Event Center Arena",
+      "neutral_site": false,
+      "conference_game": true,
+      "broadcast": "ESPN+",
+      "predicted_spread": 2.0,
+      "predicted_total": 138.5,
+      "home_projected_score": 70.2,
+      "away_projected_score": 68.2,
+      "home_win_prob": 57.1,
+      "away_win_prob": 42.9,
+      "confidence": 73.8,
+      "pick": "Belmont Bruins",
+      "pick_abbr": "BEL",
+      "is_home_pick": true,
+      "projected_tempo": 66.2,
+      "factors": {
+        "efficiency_margin": -1.13,
+        "home_court": 3.1
+      },
+      "market": {
+        "spread": 1.5,
+        "over_under": 136.5,
+        "spread_holder": "UIC Flames",
+        "bookmaker": "fanduel"
+      },
+      "value_rating": 3.4,
+      "model_vs_market": {
+        "spread_edge": 3.4,
+        "total_edge": 2.0
+      },
+      "is_best_bet": true,
+      "is_tournament_game": false,
+      "closing_line": {
+        "spread": 1.5,
+        "over_under": 133.5,
+        "spread_holder": "UIC Flames",
+        "bookmaker": "fanduel",
+        "captured_at": "2027-01-01T16:51:54.543963-05:00"
+      },
+      "graded": true,
+      "bet_side": "home",
+      "cover_line": -1.5,
+      "clv": 0.0,
+      "actual_home_score": 78,
+      "actual_away_score": 66,
+      "actual_margin": 12,
+      "actual_total": 144,
+      "actual_winner": "Belmont Bruins",
+      "model_correct_winner": true,
+      "ats_result": "W",
+      "ou_result": "O",
+      "model_ou_call": "O",
+      "ou_model_correct": true
     }
   ],
   "summary": {
     "calibration": {
-      "n": 2243,
+      "n": 2244,
       "model_mae": 9.67,
       "market_mae": 9.38,
-      "intercept": -0.45,
-      "model_weight": 0.1,
-      "market_weight": 0.929,
+      "intercept": -0.44,
+      "model_weight": 0.103,
+      "market_weight": 0.926,
       "ats_by_edge": {
         "0-2": {
           "w": 437,
@@ -208511,9 +208586,9 @@
           "pct": 56.0
         },
         "2-4": {
-          "w": 305,
+          "w": 306,
           "l": 314,
-          "pct": 49.3
+          "pct": 49.4
         },
         "4-7": {
           "w": 185,
@@ -208528,17 +208603,17 @@
       }
     },
     "clv": {
-      "n": 1068,
+      "n": 1069,
       "avg": 0.18,
-      "beat_close_pct": 31.5,
+      "beat_close_pct": 31.4,
       "beat_or_matched_pct": 78.5
     },
     "clv_by_confidence": {
       "high": {
-        "n": 179,
+        "n": 180,
         "avg": 0.2,
-        "beat_close_pct": 36.3,
-        "beat_or_matched_pct": 81.0
+        "beat_close_pct": 36.1,
+        "beat_or_matched_pct": 81.1
       },
       "medium": {
         "n": 889,
@@ -208550,33 +208625,33 @@
         "n": 0
       }
     },
-    "total_graded": 2243,
-    "ats_graded": 1873,
+    "total_graded": 2244,
+    "ats_graded": 1874,
     "ats": {
-      "w": 990,
+      "w": 991,
       "l": 883,
       "p": 0,
       "pct": 52.9
     },
     "su": {
-      "correct": 1681,
-      "total": 2243,
-      "pct": 74.9
+      "correct": 1682,
+      "total": 2244,
+      "pct": 75.0
     },
     "ou": {
-      "over": 1107,
+      "over": 1108,
       "under": 1136,
       "push": 0,
-      "model_correct": 1121,
-      "model_gradeable": 2243,
+      "model_correct": 1122,
+      "model_gradeable": 2244,
       "model_pct": 50.0
     },
     "by_confidence": {
       "high": {
-        "w": 173,
+        "w": 174,
         "l": 181,
         "p": 0,
-        "pct": 48.9
+        "pct": 49.0
       },
       "medium": {
         "w": 817,
@@ -208592,26 +208667,26 @@
       }
     },
     "value_plays": {
-      "w": 373,
+      "w": 374,
       "l": 339,
       "p": 0,
-      "pct": 52.4
+      "pct": 52.5
     },
     "best_bets": {
-      "w": 250,
+      "w": 251,
       "l": 232,
       "p": 0,
-      "pct": 51.9
+      "pct": 52.0
     },
     "season": 2027,
     "season_label": "2026-27",
     "all_time": {
       "calibration": {
-        "n": 2951,
+        "n": 2952,
         "model_mae": 9.96,
         "market_mae": 9.27,
-        "intercept": -0.16,
-        "model_weight": 0.004,
+        "intercept": -0.15,
+        "model_weight": 0.005,
         "market_weight": 0.996,
         "ats_by_edge": {
           "0-2": {
@@ -208620,7 +208695,7 @@
             "pct": 54.2
           },
           "2-4": {
-            "w": 400,
+            "w": 401,
             "l": 394,
             "pct": 50.4
           },
@@ -208637,17 +208712,17 @@
         }
       },
       "clv": {
-        "n": 1068,
+        "n": 1069,
         "avg": 0.18,
-        "beat_close_pct": 31.5,
+        "beat_close_pct": 31.4,
         "beat_or_matched_pct": 78.5
       },
       "clv_by_confidence": {
         "high": {
-          "n": 179,
+          "n": 180,
           "avg": 0.2,
-          "beat_close_pct": 36.3,
-          "beat_or_matched_pct": 81.0
+          "beat_close_pct": 36.1,
+          "beat_or_matched_pct": 81.1
         },
         "medium": {
           "n": 889,
@@ -208659,33 +208734,33 @@
           "n": 0
         }
       },
-      "total_graded": 2961,
-      "ats_graded": 2479,
+      "total_graded": 2962,
+      "ats_graded": 2480,
       "ats": {
-        "w": 1298,
+        "w": 1299,
         "l": 1181,
         "p": 0,
         "pct": 52.4
       },
       "su": {
-        "correct": 2149,
-        "total": 2961,
+        "correct": 2150,
+        "total": 2962,
         "pct": 72.6
       },
       "ou": {
-        "over": 1457,
+        "over": 1458,
         "under": 1494,
         "push": 0,
-        "model_correct": 1478,
-        "model_gradeable": 2951,
+        "model_correct": 1479,
+        "model_gradeable": 2952,
         "model_pct": 50.1
       },
       "by_confidence": {
         "high": {
-          "w": 273,
+          "w": 274,
           "l": 286,
           "p": 0,
-          "pct": 48.8
+          "pct": 48.9
         },
         "medium": {
           "w": 984,
@@ -208701,18 +208776,18 @@
         }
       },
       "value_plays": {
-        "w": 518,
+        "w": 519,
         "l": 469,
         "p": 0,
         "pct": 52.5
       },
       "best_bets": {
-        "w": 287,
+        "w": 288,
         "l": 263,
         "p": 0,
-        "pct": 52.2
+        "pct": 52.3
       }
     }
   },
-  "generated_at": "2027-01-01T18:25:51.321581-05:00"
+  "generated_at": "2027-01-01T19:05:38.067099-05:00"
 }
